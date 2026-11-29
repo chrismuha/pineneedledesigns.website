@@ -27,8 +27,8 @@ try {
     result[name] = await mongoose.connection.db.collection(name).find({}).toArray();
   }
   result._auditEvents = await mongoose.connection.db.collection('catalogauditevents').find({}, {
-    projection: { _id: 1, type: 1, targets: 1, reason: 1, startedAt: 1, completedAt: 1, status: 1 }
-  }).sort({ startedAt: 1 }).toArray();
+    projection: { _id: 1, type: 1, targets: 1, changes: 1, reason: 1, startedAt: 1, completedAt: 1, status: 1 }
+  }).sort({ startedAt: 1, _id: 1 }).toArray();
   const mediaFiles = [];
   async function listFiles(directory, prefix = '/uploads') {
     let entries;
@@ -308,7 +308,9 @@ def track_removals(root, catalog, stamp):
             item['status'] = 'present'
     items = previous['items'] if previous else {}
     current = inventory(catalog)
-    audit = catalog.get('_auditEvents', [])
+    catalog_audit = catalog.get('_auditEvents', [])
+    audit = [event for event in catalog_audit
+             if event.get('type') in (None, 'catalog-removed', 'media-removed')]
     events = []
     for key, item in current.items():
         old = items.get(key, {})
@@ -390,6 +392,7 @@ def track_removals(root, catalog, stamp):
     write_json(state_file, {'checkedAt': checked, 'items': items})
     write_json(root / 'removed-items.json', {'checkedAt': checked, 'items': removed})
     write_json(root / 'website-deletion-audit.json', audit)
+    write_json(root / 'website-catalog-audit.json', catalog_audit)
     if events:
         with (root / 'removal-history.jsonl').open('a') as history:
             for event in events:

@@ -142,6 +142,12 @@ on `main` remains unchanged. To download the daily copy, clone or check out
   retained recovery paths. Existing recovery files stay in their original folders.
 - `removal-history.jsonl` appends observed removals and reappearances without repeating
   the same absence every day. `removal-state.json` preserves last-seen observations.
+- `website-catalog-audit.json` archives dashboard product, collection, and sub-collection
+  actions with UTC timestamps. Creates retain the saved catalog record, edits retain
+  changed fields with their before and after values, and deletes retain the prior
+  catalog record. The audit includes collection changes that detach or promote a
+  product placement. Audit intent is saved before the action. Pending and failed
+  events identify actions that may need review after an interruption.
 - `website-deletion-audit.json` contains catalog/media deletion audit records from the
   website. New dashboard product, collection (including cascades), subcollection, and
   product-media deletions record UTC start/completion times in MongoDB. Automatic video

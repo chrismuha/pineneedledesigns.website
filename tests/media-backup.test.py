@@ -24,11 +24,16 @@ class MediaBackupTests(unittest.TestCase):
                 {'status': 'completed', 'startedAt': '2026-10-25T12:00:00Z',
                  'completedAt': '2026-10-25T12:00:01Z', 'reason': 'Product deleted',
                  'targets': [{'key': 'media:/uploads/gone.webp', 'name': '/uploads/gone.webp'}]},
-                {'status': 'failed', 'targets': [{'key': 'products:failed', 'name': 'Failed'}]}]}
+                {'status': 'failed', 'targets': [{'key': 'products:failed', 'name': 'Failed'}]},
+                {'type': 'catalog-updated', 'status': 'completed', 'reason': 'Product updated',
+                 'targets': [{'key': 'products:edited', 'name': 'Edited'}],
+                 'changes': {'photos': {'before': ['/uploads/previous.webp'], 'after': []}}}]}
             self.assertEqual(backup.media_paths(catalog), set())
             backup.track_removals(root, catalog, '20261026T060000000000Z')
             state = json.loads((root / 'removed-items.json').read_text())['items']
             self.assertEqual(list(state), ['media:/uploads/gone.webp'])
+            self.assertEqual(json.loads((root / 'website-catalog-audit.json').read_text()), catalog['_auditEvents'])
+            self.assertEqual(json.loads((root / 'website-deletion-audit.json').read_text()), catalog['_auditEvents'][:2])
             self.assertIsNone(state['media:/uploads/gone.webp']['lastSeenAt'])
             self.assertIsNone(state['media:/uploads/gone.webp']['backupPath'])
             event = json.loads((root / 'removal-history.jsonl').read_text())

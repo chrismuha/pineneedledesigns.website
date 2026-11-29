@@ -15,7 +15,44 @@ mock.module('../backend/src/models/CatalogAuditEvent.js', {
   } },
 });
 mock.module('../backend/src/config/index.js', { namedExports: { config: { uploadsDir: '/tmp/pine-test-uploads' } } });
-const { auditedRemoval, removeUploadedMedia } = await import('../backend/src/services/catalogAudit.js');
+const { auditedCatalogCreate, auditedCatalogUpdate, auditedRemoval, catalogSnapshot, removeUploadedMedia } =
+  await import('../backend/src/services/catalogAudit.js');
+
+test('catalog edits retain each previous collection placement even between backups', async () => {
+  const product = { _id: 'one', name: 'Adeline', collectionId: 'denim', subCollectionId: 'denim-bracelets' };
+  for (const collectionId of ['bracelets', 'denim']) {
+    const before = catalogSnapshot(product);
+    product.collectionId = collectionId;
+    product.subCollectionId = null;
+    await auditedCatalogUpdate('products', product, before, 'Product updated', async () => {
+      assert.equal(events.at(-1).status, 'pending');
+    });
+  }
+  assert.deepEqual(events.at(-2).changes, {
+    collectionId: { before: 'denim', after: 'bracelets' },
+    subCollectionId: { before: 'denim-bracelets', after: null },
+  });
+  assert.deepEqual(events.at(-1).changes, { collectionId: { before: 'bracelets', after: 'denim' } });
+  assert.equal(events.at(-1).status, 'completed');
+  const count = events.length;
+  await auditedCatalogUpdate('products', product, catalogSnapshot(product), 'Product updated', async () => {});
+  assert.equal(events.length, count);
+});
+
+test('catalog creation records the saved ID and fields and rejects a write if audit storage is unavailable', async () => {
+  const model = { create: async (fields) => ({ ...fields, hidden: false, updatedAt: new Date() }) };
+  const record = await auditedCatalogCreate('collections', model, { name: 'Bracelets' }, 'Collection created');
+  const event = events.at(-1);
+  assert.equal(event.targets[0].key, `collections:${record._id}`);
+  assert.deepEqual(event.changes, { before: null, after: { _id: String(record._id), name: 'Bracelets', hidden: false } });
+  unavailable = true;
+  try {
+    const before = catalogSnapshot(record);
+    record.hidden = true;
+    await assert.rejects(auditedCatalogUpdate('collections', record, before, 'Collection updated',
+      () => assert.fail('Audit must precede the database write')), /audit unavailable/);
+  } finally { unavailable = false; }
+});
 
 test('audit intent precedes removal and completion has its own timestamp', async () => {
   const result = await auditedRemoval({ targets: [{ key: 'products:one', name: 'One' }], reason: 'Product deleted' }, async () => {

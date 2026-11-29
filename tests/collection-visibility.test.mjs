@@ -1,5 +1,9 @@
 import test, { mock } from 'node:test';
 import assert from 'node:assert/strict';
+mock.module('../backend/src/models/CatalogAuditEvent.js', { namedExports: { CatalogAuditEvent: {
+  create: async (event) => ({ ...event, _id: 'audit' }),
+  updateOne: async () => {},
+} } });
 let saves = 0;
 let invalidations = 0;
 let subSaves = 0;

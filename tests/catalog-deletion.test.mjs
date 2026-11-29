@@ -10,7 +10,7 @@ const collection = { _id: '507f1f77bcf86cd799439012', name: 'Test collection',
   deleteOne: async () => actions.push('collection deleted') };
 const subcollection = { _id: '507f1f77bcf86cd799439013', name: 'Test filter',
   deleteOne: async () => actions.push('subcollection deleted') };
-const query = (value) => ({ select: () => ({ lean: async () => value }) });
+const query = (value) => ({ select: () => query(value), lean: async () => value });
 mock.module('../backend/src/models/Product.js', { namedExports: { Product: {
   findById: async () => product,
   find: (filter) => query(filter.$or ? assignedProducts : []),
@@ -29,7 +29,10 @@ mock.module('../backend/src/services/storefrontCatalog.js', { namedExports: {
   invalidateStorefrontCatalog: () => {},
 } });
 mock.module('../backend/src/services/catalogAudit.js', { namedExports: {
-  catalogTarget: (kind, record) => ({ key: `${kind}:${record._id}`, name: record.name }),
+  catalogRemovalTarget: (kind, record) => ({ key: `${kind}:${record._id}`, name: record.name }),
+  catalogSnapshot: (record) => ({ ...record }),
+  auditedCatalogCreate: async () => { throw new Error('No creation expected'); },
+  auditedCatalogUpdate: async (_kind, _record, _before, _reason, action) => action(),
   auditedRemoval: async (event, action) => { actions.push(event); return action(); },
   removeUploadedMedia: async () => { throw new Error('No media expected'); },
 } });

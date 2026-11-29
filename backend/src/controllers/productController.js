@@ -1,5 +1,7 @@
 import { membershipQuery, productMemberships, referenceId } from '../utils/collectionMemberships.js';
-import { auditedRemoval, catalogTarget, removeUploadedMedia } from '../services/catalogAudit.js';
+import {
+  auditedCatalogCreate, auditedCatalogUpdate, auditedRemoval, catalogRemovalTarget, catalogSnapshot, removeUploadedMedia,
+} from '../services/catalogAudit.js';
 import { Collection } from '../models/Collection.js';
 import { Product } from '../models/Product.js';
 import { Subcollection } from '../models/Subcollection.js';
@@ -469,7 +471,7 @@ export const createProduct = async (req, res) => {
   if (additionalResult.error) return res.status(400).json({ error: additionalResult.error });
 
   const maxSort = await Product.findOne({ collectionId: collection._id }).sort({ sortOrder: -1 }).select('sortOrder');
-  const product = await Product.create({
+  const product = await auditedCatalogCreate('products', Product, {
     name: data.name,
     description: data.description,
     collectionId: collection._id,
@@ -505,7 +507,7 @@ export const createProduct = async (req, res) => {
     shoeTypes: data.shoeTypes || [],
     imageWrapper: data.imageWrapper,
     optionPlaceholders: data.optionPlaceholders,
-  });
+  }, 'Product created');
 
   // Fire-and-forget: any videos too large to safely transcode inline were
   // saved raw (see middleware/upload.js). Kick off background transcoding
@@ -526,6 +528,7 @@ export const updateProduct = async (req, res) => {
     return res.status(404).json({ error: 'Product not found.' });
   }
 
+  const before = catalogSnapshot(product);
   const body = parseRequestBody(req.body);
   const previousPhotos = [...(product.photos || [])];
   const previousVideos = [...(product.videos || [])];
@@ -634,7 +637,7 @@ export const updateProduct = async (req, res) => {
     ));
   }
 
-  await product.save();
+  await auditedCatalogUpdate('products', product, before, 'Product updated');
   invalidateStorefrontCatalog('product updated');
 
   // Fire-and-forget, same as createProduct: large videos were saved raw so
@@ -683,7 +686,7 @@ export const deleteProduct = async (req, res) => {
     return res.status(404).json({ error: 'Product not found.' });
   }
 
-  await auditedRemoval({ targets: [catalogTarget('products', product)], reason: 'Product deleted' },
+  await auditedRemoval({ targets: [catalogRemovalTarget('products', product)], reason: 'Product deleted' },
     () => product.deleteOne());
 
   const uploadedMedia = [...(product.photos || []), ...(product.videos || [])]

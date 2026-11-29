@@ -1,5 +1,9 @@
 import test, { mock } from 'node:test';
 import assert from 'node:assert/strict';
+mock.module('../backend/src/models/CatalogAuditEvent.js', { namedExports: { CatalogAuditEvent: {
+  create: async (event) => ({ ...event, _id: 'audit' }),
+  updateOne: async () => {},
+} } });
 const id = (n) => n.toString(16).padStart(24, '0');
 const collections = [{ _id: id(1), name: 'Shirts' }, { _id: id(2), name: 'Seasonal' }, { _id: id(3), isSystem: true }];
 const subs = [{ _id: id(11), collectionId: id(1) }, { _id: id(21), collectionId: id(2) }, { _id: id(22), collectionId: id(2) }];

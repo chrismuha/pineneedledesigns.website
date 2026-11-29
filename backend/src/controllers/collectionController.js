@@ -1,5 +1,7 @@
 import { membershipQuery, referenceId } from '../utils/collectionMemberships.js';
-import { auditedRemoval, catalogTarget, removeUploadedMedia } from '../services/catalogAudit.js';
+import {
+  auditedCatalogCreate, auditedCatalogUpdate, auditedRemoval, catalogRemovalTarget, catalogSnapshot, removeUploadedMedia,
+} from '../services/catalogAudit.js';
 import { Collection } from '../models/Collection.js';
 import { Product } from '../models/Product.js';
 import { Subcollection } from '../models/Subcollection.js';
@@ -21,11 +23,11 @@ export const createCollection = async (req, res) => {
     const maxSort = await Collection.findOne({ isSystem: false }).sort({ sortOrder: -1 }).select('sortOrder');
     const slug = await createUniqueSlug(Collection, name);
 
-    const collection = await Collection.create({
+    const collection = await auditedCatalogCreate('collections', Collection, {
       name,
       slug,
       sortOrder: (maxSort?.sortOrder ?? -1) + 1,
-    });
+    }, 'Collection created');
 
     invalidateStorefrontCatalog('collection created');
 
@@ -56,6 +58,7 @@ export const updateCollection = async (req, res) => {
     if (req.body?.name === undefined && req.body?.hidden === undefined) {
       return res.status(400).json({ error: 'Collection name or website visibility is required.' });
     }
+    const before = catalogSnapshot(collection);
     if (req.body?.name !== undefined) {
       const name = String(req.body.name || '').trim();
       if (!name) return res.status(400).json({ error: 'Collection name is required.' });
@@ -63,7 +66,7 @@ export const updateCollection = async (req, res) => {
       collection.slug = await createUniqueSlug(Collection, name, collection._id);
     }
     if (req.body?.hidden !== undefined) collection.hidden = req.body.hidden;
-    await collection.save();
+    await auditedCatalogUpdate('collections', collection, before, 'Collection updated');
     invalidateStorefrontCatalog('collection updated');
 
     res.json(collection);
@@ -92,23 +95,22 @@ export const deleteCollection = async (req, res) => {
     });
   }
 
-  const assignedProducts = await Product.find(membershipQuery(collection._id))
-    .select('name photos collectionId subCollectionId additionalCollections').lean();
+  const assignedProducts = await Product.find(membershipQuery(collection._id)).lean();
   const products = assignedProducts.filter((product) => (
     referenceId(product.collectionId) === String(collection._id)
     && !(product.additionalCollections || []).some((entry) => referenceId(entry.collectionId) !== String(collection._id))
   ));
   const retainedProducts = assignedProducts.filter((product) => !products.includes(product));
-  const subcollections = await Subcollection.find({ collectionId: collection._id }).select('name').lean();
+  const subcollections = await Subcollection.find({ collectionId: collection._id }).lean();
   const productIds = products.map((product) => product._id);
   const uploadedPhotos = products
     .flatMap((product) => product.photos || [])
     .filter((photo) => String(photo).startsWith('/uploads/'));
 
   await auditedRemoval({
-    targets: [catalogTarget('collections', collection),
-      ...products.map((product) => catalogTarget('products', product)),
-      ...subcollections.map((item) => catalogTarget('subcollections', item))],
+    targets: [catalogRemovalTarget('collections', collection),
+      ...products.map((product) => catalogRemovalTarget('products', product)),
+      ...subcollections.map((item) => catalogRemovalTarget('subcollections', item))],
     reason: `Collection deleted; ${products.length} exclusive products deleted; ${retainedProducts.length} shared products retained`,
   }, async () => {
     // Detach first so a shared product never loses its other placements or stock.
@@ -121,7 +123,9 @@ export const deleteCollection = async (req, res) => {
         update.collectionId = promoted.collectionId;
         update.subCollectionId = promoted.subCollectionId || null;
       }
-      await Product.updateOne({ _id: product._id }, { $set: update });
+      await auditedCatalogUpdate('products', { ...product, ...update }, catalogSnapshot(product),
+        'Product placements updated during collection deletion',
+        () => Product.updateOne({ _id: product._id }, { $set: update }));
     }
     await Product.deleteMany({ _id: { $in: productIds } });
     await Subcollection.deleteMany({ collectionId: collection._id });
