@@ -1,0 +1,67 @@
+{
+  "_id": "6a4ffc84f950512905f2314f",
+  "legacyId": 13,
+  "__v": 3,
+  "bagTypes": [],
+  "collectionId": "6a4ffc98f950512905f2316b",
+  "color": "",
+  "createdAt": "2026-07-09T19:54:43.946Z",
+  "customProperties": [],
+  "description": "This bunny is picture perfect with her resting in the woods of the Adirondacks wearing her crown of gold and rhinestones. 2 gold flower brooches popping out. Chain of gold leaves and rainbow crystals shine down on her. Rust embroidery travel around the denim vest. Lace and pearls outline the hem and neck. 2 front pockets are trimmed in either pearls and lace or stamped ink trees and a chain of leaves and crystals. One of a kind Country Chic or Whimsical Fairy.",
+  "filters": [
+    "Vests"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $77",
+    "Size: M/L",
+    "Free shipping"
+  ],
+  "name": "The Crowned Hare Vest",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
+  "photos": [
+    "/uploads/the-crowned-hare-vest-picture-01.webp",
+    "/uploads/the-crowned-hare-vest-picture-02.webp",
+    "/uploads/the-crowned-hare-vest-picture-03.webp",
+    "/uploads/the-crowned-hare-vest-picture-04.webp",
+    "/uploads/the-crowned-hare-vest-picture-05.webp",
+    "/uploads/the-crowned-hare-vest-picture-06.webp",
+    "/uploads/the-crowned-hare-vest-picture-07.webp",
+    "/uploads/the-crowned-hare-vest-picture-08.webp",
+    "/uploads/the-crowned-hare-vest-picture-09.webp"
+  ],
+  "price": 77,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "M/L",
+  "sortOrder": 0,
+  "subCollectionId": null,
+  "updatedAt": "2026-11-29T18:41:35.637Z",
+  "videoPosters": [
+    "/uploads/the-crowned-hare-vest-video-poster-01.webp"
+  ],
+  "videos": [
+    "/uploads/the-crowned-hare-vest-video-01.webm"
+  ],
+  "quantity": 1,
+  "beltSize": "",
+  "blingPrice": null,
+  "hasBlingOptions": false,
+  "sizePrices": {},
+  "sweatshirtSize": "",
+  "shoeSize": "",
+  "hidden": false,
+  "additionalCollections": [
+    {
+      "collectionId": "6a4ffc82f950512905f2314c",
+      "subCollectionId": "6a4ffc82f950512905f2314d"
+    }
+  ],
+  "comfortColors": [],
+  "generalDescription": ""
+}

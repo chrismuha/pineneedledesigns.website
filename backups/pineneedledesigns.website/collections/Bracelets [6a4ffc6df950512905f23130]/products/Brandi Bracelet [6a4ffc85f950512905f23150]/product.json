@@ -1,0 +1,58 @@
+{
+  "_id": "6a4ffc85f950512905f23150",
+  "legacyId": 14,
+  "__v": 2,
+  "bagTypes": [],
+  "collectionId": "6a4ffc6df950512905f23130",
+  "color": "",
+  "createdAt": "2026-07-09T19:54:44.886Z",
+  "customProperties": [],
+  "description": "Brandi is a bracelet with a denim band. She is trimmed in lace flowers and has an ivory floral brooch with 3 large pearls and scattered rhinestones. Attached is bridal leaf lace with a triple circle and tiny rhinestones.",
+  "filters": [
+    "Bracelets"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $29",
+    "Size: 7 to 7.5\"",
+    "Free shipping"
+  ],
+  "name": "Brandi Bracelet",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
+  "photos": [
+    "/uploads/brandi-bracelet-picture-01.webp",
+    "/uploads/brandi-bracelet-picture-02.webp",
+    "/uploads/brandi-bracelet-picture-03.webp",
+    "/uploads/brandi-bracelet-picture-04.webp",
+    "/uploads/brandi-bracelet-picture-05.webp"
+  ],
+  "price": 29,
+  "shippingCost": 5,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 1,
+  "subCollectionId": null,
+  "updatedAt": "2026-11-29T18:40:55.246Z",
+  "videoPosters": [
+    "/uploads/brandi-bracelet-video-poster-01.webp"
+  ],
+  "videos": [
+    "/uploads/brandi-bracelet-video-01.webm"
+  ],
+  "quantity": 1,
+  "beltSize": "",
+  "blingPrice": null,
+  "hasBlingOptions": false,
+  "sizePrices": {},
+  "sweatshirtSize": "",
+  "comfortColors": [],
+  "generalDescription": "",
+  "shoeSize": "",
+  "hidden": false,
+  "additionalCollections": []
+}

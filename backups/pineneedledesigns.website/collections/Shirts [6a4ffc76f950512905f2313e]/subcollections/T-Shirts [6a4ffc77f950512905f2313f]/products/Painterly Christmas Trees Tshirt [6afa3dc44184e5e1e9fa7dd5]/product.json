@@ -7,6 +7,10 @@
     {
       "collectionId": "6af47d7ef950512905f231c1",
       "subCollectionId": null
+    },
+    {
+      "collectionId": "6af47d7ff950512905f231c7",
+      "subCollectionId": "6af47d7ff950512905f231c8"
     }
   ],
   "hidden": false,
@@ -44,6 +48,6 @@
   "shoeTypes": [],
   "imageWrapper": "",
   "createdAt": "2026-11-15T23:18:28.315Z",
-  "updatedAt": "2026-11-15T23:34:41.245Z",
-  "__v": 0
+  "updatedAt": "2026-11-29T18:41:58.561Z",
+  "__v": 1
 }

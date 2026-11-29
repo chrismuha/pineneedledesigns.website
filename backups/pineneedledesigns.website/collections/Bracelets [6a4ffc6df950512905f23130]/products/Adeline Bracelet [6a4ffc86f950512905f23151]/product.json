@@ -1,0 +1,62 @@
+{
+  "_id": "6a4ffc86f950512905f23151",
+  "legacyId": 15,
+  "__v": 2,
+  "bagTypes": [],
+  "collectionId": "6a4ffc6df950512905f23130",
+  "color": "",
+  "createdAt": "2026-07-09T19:54:45.847Z",
+  "customProperties": [],
+  "description": "Adeline is a country chic bracelet. Denim, lace, pink chiffon, and a matching rose colored cameo. Trimmed in gold boucle ribbon and a string of pearls. Fastens in the back with a pearl flower and centered rhinestone. Closure is a corded elastic. Adeline stretches to 8\".",
+  "filters": [
+    "Bracelets"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $32",
+    "Size: 7-8\"",
+    "Stretches to 8\"",
+    "Free shipping"
+  ],
+  "name": "Adeline Bracelet",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
+  "photos": [
+    "/uploads/adeline-bracelet-picture-01.webp",
+    "/uploads/adeline-bracelet-picture-05.webp",
+    "/uploads/adeline-bracelet-picture-06.webp",
+    "/uploads/adeline-bracelet-picture-07.webp",
+    "/uploads/adeline-bracelet-picture-08.webp",
+    "/uploads/adeline-bracelet-picture-09.webp"
+  ],
+  "price": 32,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 2,
+  "subCollectionId": null,
+  "updatedAt": "2026-11-29T18:40:35.056Z",
+  "videoPosters": [
+    "/uploads/adeline-bracelet-video-poster-01.webp",
+    "/uploads/adeline-bracelet-video-poster-02.webp"
+  ],
+  "videos": [
+    "/uploads/adeline-bracelet-video-01.webm",
+    "/uploads/adeline-bracelet-video-02.webm"
+  ],
+  "quantity": 1,
+  "beltSize": "",
+  "blingPrice": null,
+  "hasBlingOptions": false,
+  "sizePrices": {},
+  "sweatshirtSize": "",
+  "comfortColors": [],
+  "generalDescription": "",
+  "shoeSize": "",
+  "hidden": false,
+  "additionalCollections": []
+}
