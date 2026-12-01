@@ -15,8 +15,8 @@ class AccessibleCatalogEmails(unittest.TestCase):
         with patch.dict('os.environ', {'RESEND_API_KEY': 'test-only'}), patch.object(monitor.urllib.request, 'urlopen', return_value=MagicMock()) as send:
             monitor.send_email(events)
         payload = json.loads(send.call_args.args[0].data)
-        self.assertIn('font-size:22px', payload['html'])
-        self.assertIn('font-size:34px', payload['html'])
+        self.assertIn('font-size:16.5pt', payload['html'])
+        self.assertIn('font-size:25.5pt', payload['html'])
         self.assertIn('<strong>/uploads/&lt;photo&gt;.png</strong>', payload['html'])
         self.assertIn('Pillow &amp; blanket', payload['html'])
         self.assertIn('Files deleted', payload['html'])

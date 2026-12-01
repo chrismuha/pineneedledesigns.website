@@ -177,7 +177,7 @@ onMounted(() => {
 
 <style scoped>
 .home-intro { padding-top: 24px; padding-bottom: 12px; text-align: center; }
-.home-intro h1 { font-size: clamp(1.35rem, 3vw, 2rem); }
+.home-intro h1 { font-size: clamp(16.2pt, 3vw, 24pt); }
 .home-intro__service-area { max-width: 900px; margin: 8px auto 0; line-height: 1.6; }
 
 .dashboard-signin {

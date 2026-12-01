@@ -65,7 +65,7 @@ watch(() => props.modelValue.map((entry) => entry.collectionId), (ids) => {
 
 <style scoped>
 .additional-collections { border: 1px solid var(--dashboard-items-subcollection-panel-border); border-radius: 12px; padding: 16px; margin: 8px 0 20px; min-width: 0; }
-legend { float: none; width: auto; padding: 0 6px; font-size: 1.05rem; font-weight: 700; }
+legend { float: none; width: auto; padding: 0 6px; font-size: 12.6pt; font-weight: 700; }
 p { margin: 0 0 12px; line-height: 1.5; }
 .placement { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin: 12px 0; }
 .placement-field { flex: 1 1 190px; min-width: 0; }

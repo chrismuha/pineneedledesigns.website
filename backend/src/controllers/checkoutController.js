@@ -179,27 +179,27 @@ export const captureOrder = async (req, res) => {
     `).join('');
 
     const html = `
-      <div style="font-family:Arial,Helvetica,sans-serif;font-size:22px;line-height:1.6;color:#17212b;overflow-wrap:anywhere;word-break:break-word;background:${emailColors.pageSurface};padding:20px;">
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:16.5pt;line-height:1.6;color:#17212b;overflow-wrap:anywhere;word-break:break-word;background:${emailColors.pageSurface};padding:20px;">
         <div style="max-width:900px;margin:auto;background:${emailColors.cardSurface};padding:20px;border-radius:10px;">
-          <h1 style="font-size:34px;line-height:1.3;margin:0;">🧾 New Order Received</h1>
+          <h1 style="font-size:25.5pt;line-height:1.3;margin:0;">🧾 New Order Received</h1>
           <p style="color:${emailColors.secondaryText};">Order ID: <b>${order.id}</b></p>
           <hr>
-          <h2 style="font-size:28px;line-height:1.35;">👤 Customer</h2>
+          <h2 style="font-size:21pt;line-height:1.35;">👤 Customer</h2>
           <p><strong>Type:</strong> ${customer.type}<br><strong>Email:</strong> ${customer.email}<br><strong>Phone:</strong> ${customer.phone}</p>
-          <h2 style="font-size:28px;line-height:1.35;">📦 Billing Address</h2>
+          <h2 style="font-size:21pt;line-height:1.35;">📦 Billing Address</h2>
           <p>${billingAddress.name}<br>${billingAddress.address1}<br>${billingAddress.address2 || ''}<br>${billingAddress.city}, ${billingAddress.state} ${billingAddress.zip}</p>
-          <h2 style="font-size:28px;line-height:1.35;">🚚 Shipping Address</h2>
+          <h2 style="font-size:21pt;line-height:1.35;">🚚 Shipping Address</h2>
           <p>${shippingAddress.name}<br>${shippingAddress.address1}<br>${shippingAddress.address2 || ''}<br>${shippingAddress.city}, ${shippingAddress.state} ${shippingAddress.zip}</p>
           ${discountCode ? `<p><b>Discount Code:</b> ${discountCode}</p>` : ''}
           <hr>
-          <h2 style="font-size:28px;line-height:1.35;">📦 Items (PayPal)</h2>
-          <table aria-label="Order items" width="100%" cellpadding="0" cellspacing="0" style="font-size:22px;line-height:1.6;"><thead><tr><th scope="col" style="text-align:left;padding:8px;font-size:22px;">Item</th><th scope="col" style="text-align:left;padding:8px;font-size:22px;">Quantity</th><th scope="col" style="text-align:left;padding:8px;font-size:22px;">Unit price</th><th scope="col" style="text-align:left;padding:8px;font-size:22px;">Total</th></tr></thead><tbody>${itemsHtml}</tbody></table>
+          <h2 style="font-size:21pt;line-height:1.35;">📦 Items (PayPal)</h2>
+          <table aria-label="Order items" width="100%" cellpadding="0" cellspacing="0" style="font-size:16.5pt;line-height:1.6;"><thead><tr><th scope="col" style="text-align:left;padding:8px;font-size:16.5pt;">Item</th><th scope="col" style="text-align:left;padding:8px;font-size:16.5pt;">Quantity</th><th scope="col" style="text-align:left;padding:8px;font-size:16.5pt;">Unit price</th><th scope="col" style="text-align:left;padding:8px;font-size:16.5pt;">Total</th></tr></thead><tbody>${itemsHtml}</tbody></table>
           <hr>
-          <h2 style="font-size:28px;line-height:1.35;">📊 Full Order Breakdown</h2>
-          <table aria-label="Order items" width="100%" cellpadding="0" cellspacing="0" style="font-size:22px;line-height:1.6;"><thead><tr><th scope="col" style="text-align:left;padding:8px;font-size:22px;">Item</th><th scope="col" style="text-align:left;padding:8px;font-size:22px;">Quantity</th><th scope="col" style="text-align:left;padding:8px;font-size:22px;">Subtotal</th><th scope="col" style="text-align:left;padding:8px;font-size:22px;">Discount</th><th scope="col" style="text-align:left;padding:8px;font-size:22px;">Tax</th><th scope="col" style="text-align:left;padding:8px;font-size:22px;">Total</th></tr></thead><tbody>${lineItemsHtml}</tbody></table>
+          <h2 style="font-size:21pt;line-height:1.35;">📊 Full Order Breakdown</h2>
+          <table aria-label="Order items" width="100%" cellpadding="0" cellspacing="0" style="font-size:16.5pt;line-height:1.6;"><thead><tr><th scope="col" style="text-align:left;padding:8px;font-size:16.5pt;">Item</th><th scope="col" style="text-align:left;padding:8px;font-size:16.5pt;">Quantity</th><th scope="col" style="text-align:left;padding:8px;font-size:16.5pt;">Subtotal</th><th scope="col" style="text-align:left;padding:8px;font-size:16.5pt;">Discount</th><th scope="col" style="text-align:left;padding:8px;font-size:16.5pt;">Tax</th><th scope="col" style="text-align:left;padding:8px;font-size:16.5pt;">Total</th></tr></thead><tbody>${lineItemsHtml}</tbody></table>
           <hr>
-          <h2 style="font-size:28px;line-height:1.35;">💰 Summary</h2>
-          <p><strong>Subtotal:</strong> <b>${money(summary.subtotal)}</b><br><strong>Discount:</strong> <b>-${money(summary.discount)}</b><br><strong>Shipping:</strong> <b>${money(summary.shipping)}</b><br><strong>Tax:</strong> <b>${money(summary.tax)}</b><br><b style="font-size:28px;">Final Total: ${money(summary.finalTotal)}</b></p>
+          <h2 style="font-size:21pt;line-height:1.35;">💰 Summary</h2>
+          <p><strong>Subtotal:</strong> <b>${money(summary.subtotal)}</b><br><strong>Discount:</strong> <b>-${money(summary.discount)}</b><br><strong>Shipping:</strong> <b>${money(summary.shipping)}</b><br><strong>Tax:</strong> <b>${money(summary.tax)}</b><br><b style="font-size:21pt;">Final Total: ${money(summary.finalTotal)}</b></p>
         </div>
       </div>
     `;
@@ -207,16 +207,16 @@ export const captureOrder = async (req, res) => {
     const text = `NEW ORDER RECEIVED\nOrder ID: ${order.id}\n\nCUSTOMER\nType: ${customer.type}\nEmail: ${customer.email}\nPhone: ${customer.phone}`;
 
     const customerReceiptHtml = `
-      <div style="font-family:Arial,Helvetica,sans-serif;font-size:22px;line-height:1.6;color:#17212b;overflow-wrap:anywhere;word-break:break-word;background:${emailColors.pageSurface};padding:20px;">
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:16.5pt;line-height:1.6;color:#17212b;overflow-wrap:anywhere;word-break:break-word;background:${emailColors.pageSurface};padding:20px;">
         <div style="max-width:700px;margin:auto;background:${emailColors.cardSurface};padding:30px;border-radius:10px;">
-          <h1 style="font-size:34px;line-height:1.3;margin-top:0;">Thank you for your order!</h1>
+          <h1 style="font-size:25.5pt;line-height:1.3;margin-top:0;">Thank you for your order!</h1>
           <p>Hi ${shippingAddress.name},</p>
           <p>Your payment has been successfully received. Below is your receipt.</p>
           <hr>
           <p><strong>Order ID:</strong> ${order.id}<br><strong>Email:</strong> ${customer.email}</p>
-          <h2 style="font-size:28px;line-height:1.35;">Items</h2>
-          <table width="100%" cellpadding="8" cellspacing="0" style="border-collapse:collapse;font-size:22px;line-height:1.6;" aria-label="Order items">
-            <thead><tr><th scope="col" style="text-align:left;padding:8px;font-size:22px;">Item</th><th scope="col" style="text-align:left;padding:8px;font-size:22px;">Quantity</th><th scope="col" style="text-align:left;padding:8px;font-size:22px;">Total</th></tr></thead><tbody>
+          <h2 style="font-size:21pt;line-height:1.35;">Items</h2>
+          <table width="100%" cellpadding="8" cellspacing="0" style="border-collapse:collapse;font-size:16.5pt;line-height:1.6;" aria-label="Order items">
+            <thead><tr><th scope="col" style="text-align:left;padding:8px;font-size:16.5pt;">Item</th><th scope="col" style="text-align:left;padding:8px;font-size:16.5pt;">Quantity</th><th scope="col" style="text-align:left;padding:8px;font-size:16.5pt;">Total</th></tr></thead><tbody>
               ${items.map((item) => `
                 <tr>
                   <td><strong>${item.name}</strong></td>
@@ -227,10 +227,10 @@ export const captureOrder = async (req, res) => {
             </tbody>
           </table>
           <hr>
-          <h2 style="font-size:28px;line-height:1.35;">Summary</h2>
+          <h2 style="font-size:21pt;line-height:1.35;">Summary</h2>
           <p><strong>Subtotal:</strong> $${Number(summary.subtotal || 0).toFixed(2)}<br><strong>Discount:</strong> -$${Number(summary.discount || 0).toFixed(2)}<br><strong>Shipping:</strong> $${Number(summary.shipping || 0).toFixed(2)}<br><strong>Tax:</strong> $${Number(summary.tax || 0).toFixed(2)}<br><strong>Total Paid: $${Number(summary.finalTotal || 0).toFixed(2)}</strong></p>
           <hr>
-          <h2 style="font-size:28px;line-height:1.35;">Shipping Address</h2>
+          <h2 style="font-size:21pt;line-height:1.35;">Shipping Address</h2>
           <p>${shippingAddress.name}<br>${shippingAddress.address1}<br>${shippingAddress.address2 || ''}<br>${shippingAddress.city}, ${shippingAddress.state} ${shippingAddress.zip}</p>
           <p style="margin-top:20px;">If you have any questions, call (315) 272-8928</p>
           <p>— Pine Needle Designs</p>

@@ -18,10 +18,10 @@ defineProps({ release: { type: Object, required: true } })
 </template>
 
 <style scoped>
-.release-date { color: var(--notes-muted); font-size: .9rem; margin: 0 0 8px; }
-h3 { font-size: 1.15rem; line-height: 1.5; margin: 0 0 24px; color: var(--notes-ink); font-weight: 600; }
+.release-date { color: var(--notes-muted); font-size: 10.8pt; margin: 0 0 8px; }
+h3 { font-size: 13.8pt; line-height: 1.5; margin: 0 0 24px; color: var(--notes-ink); font-weight: 600; }
 .release-category + .release-category { margin-top: 22px; }
-h4 { display: flex; gap: 10px; align-items: center; color: var(--notes-ink); font-size: 1rem; font-weight: 700; margin: 0 0 10px; }
+h4 { display: flex; gap: 10px; align-items: center; color: var(--notes-ink); font-size: 12pt; font-weight: 700; margin: 0 0 10px; }
 h4 i { color: var(--notes-accent); }
 ul { padding-left: 1.4em; margin: 0; }
 li { padding-left: 4px; line-height: 1.7; overflow-wrap: anywhere; }

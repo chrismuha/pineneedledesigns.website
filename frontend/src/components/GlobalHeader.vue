@@ -201,9 +201,9 @@ watch(
 
 .nav-entry { display: flex; flex-direction: column; }
 .nav-children { display: flex; flex-direction: column; }
-.mobile-nav .nav-children a { padding-left: 32px; font-size: 0.9rem; letter-spacing: 0.06em; }
+.mobile-nav .nav-children a { padding-left: 32px; font-size: 10.8pt; letter-spacing: 0.06em; }
 .mobile-nav .nav-entry:has(.nav-children) > a { font-weight: 800; background: var(--black-08); }
-.nav-main .nav-children a { font-size: 1rem; }
+.nav-main .nav-children a { font-size: 12pt; }
 
 .mobile-nav {
   max-height: calc(100dvh - 36px);

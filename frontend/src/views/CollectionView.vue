@@ -557,11 +557,11 @@ const addToCart = async (product) => {
 .purchase-options h2 { padding-right: 24px; }
 .purchase-options__eyebrow { color: var(--accent-2); font-weight: 700; }
 .purchase-options__fields { display: grid; gap: 16px; }
-.purchase-options__price { font-size: 1.25rem; font-weight: 700; }
+.purchase-options__price { font-size: 15pt; font-weight: 700; }
 .purchase-options__close {
   position: absolute; top: 12px; right: 12px;
   width: 40px; height: 40px; border: 0; border-radius: 50%;
-  background: var(--muted); color: var(--ink); font-size: 28px; cursor: pointer;
+  background: var(--muted); color: var(--ink); font-size: 21pt; cursor: pointer;
 }
 
 .collection-status {

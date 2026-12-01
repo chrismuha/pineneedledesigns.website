@@ -28,7 +28,7 @@ def send_email(events):
         text.extend((f'- {name} ({key})' for key, name in items.items()) if isinstance(items, dict)
                     else ('- ' + value for value in items))
         text.append('')
-        html.append('<h2 style="font-size:28px;line-height:1.35;">' + escape(labels[event['type']]) + f' ({len(items)})</h2>')
+        html.append('<h2 style="font-size:21pt;line-height:1.35;">' + escape(labels[event['type']]) + f' ({len(items)})</h2>')
         html.append('<p><strong>Detected:</strong> ' + escape(event.get('detectedAt', '')) + '</p><ul>')
         values = (f'{name} ({key})' for key, name in items.items()) if isinstance(items, dict) else items
         html.extend('<li style="margin-bottom:16px;"><strong>' + escape(str(value)) + '</strong></li>' for value in values)
@@ -38,8 +38,8 @@ def send_email(events):
                'to': ['muhachris297@gmail.com'],
                'subject': 'Pine Needle: catalog and file activity alert', 'text': '\n'.join(text)}
     payload['html'] = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Catalog and file activity alert</title></head>'
-                       '<body style="margin:0;background:#fff;color:#17212b;"><main style="max-width:800px;margin:auto;padding:24px;font-family:Arial,Helvetica,sans-serif;font-size:22px;line-height:1.6;overflow-wrap:anywhere;word-break:break-word;">'
-                       '<h1 style="font-size:34px;line-height:1.3;">Pine Needle catalog and file activity</h1>'
+                       '<body style="margin:0;background:#fff;color:#17212b;"><main style="max-width:800px;margin:auto;padding:24px;font-family:Arial,Helvetica,sans-serif;font-size:16.5pt;line-height:1.6;overflow-wrap:anywhere;word-break:break-word;">'
+                       '<h1 style="font-size:25.5pt;line-height:1.3;">Pine Needle catalog and file activity</h1>'
                        + ''.join(html) + '<p>' + escape(text[-1]) + '</p></main></body></html>')
     request = urllib.request.Request('https://api.resend.com/emails', data=json.dumps(payload).encode(),
                                      headers={'Authorization': 'Bearer ' + os.environ['RESEND_API_KEY'],

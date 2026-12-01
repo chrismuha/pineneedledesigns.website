@@ -160,9 +160,9 @@ onMounted(load)
 <style scoped>
 .arrivals-settings { padding: clamp(18px, 4vw, 26px); margin-bottom: 24px; border: 1px solid var(--dashboard-settings-setting-field-border); border-radius: 18px; background: var(--dashboard-settings-settings-card-surface); color: var(--dashboard-settings-setting-field-label-text); }
 .arrivals-heading { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 20px; }
-.arrivals-heading > i { color: var(--dashboard-primary-action-color); font-size: 1.8rem; }
+.arrivals-heading > i { color: var(--dashboard-primary-action-color); font-size: 21.6pt; }
 h2, h3, p { margin: 0 0 12px; }
-h2 { font-size: 1.5rem; } h3 { font-size: 1.05rem; margin-top: 20px; }
+h2 { font-size: 18pt; } h3 { font-size: 12.6pt; margin-top: 20px; }
 fieldset { min-width: 0; padding: 0; margin: 0; border: 0; }
 .arrivals-toggle { display: flex; align-items: center; gap: 10px; font-weight: 700; margin-bottom: 20px; }
 input { accent-color: var(--dashboard-primary-action-color); }
@@ -171,7 +171,7 @@ input { accent-color: var(--dashboard-primary-action-color); }
 .arrivals-modes label { display: flex; align-items: flex-start; gap: 8px; border: 1px solid var(--dashboard-settings-setting-field-border); border-radius: 12px; padding: 14px; cursor: pointer; }
 .arrivals-modes .selected { border-color: var(--dashboard-primary-action-color); background: var(--dashboard-primary-action-soft-surface); }
 strong, small { display: block; overflow-wrap: anywhere; }
-small, .arrivals-help, .arrivals-heading p { font-size: .9rem; line-height: 1.5; color: var(--dashboard-settings-setting-field-p-text); }
+small, .arrivals-help, .arrivals-heading p { font-size: 10.8pt; line-height: 1.5; color: var(--dashboard-settings-setting-field-p-text); }
 .arrivals-counts { display: flex; align-items: end; flex-wrap: wrap; gap: 16px; }
 .arrivals-counts label { display: grid; gap: 6px; font-weight: 700; }
 .arrivals-counts input { width: 90px; }

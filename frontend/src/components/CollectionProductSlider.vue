@@ -249,7 +249,7 @@ watch(
 .collection-product-slider__quick-controls button {
   width: 52px;
   height: 52px;
-  font-size: 28px;
+  font-size: 21pt;
 }
 
 .collection-product-slider__all::before {

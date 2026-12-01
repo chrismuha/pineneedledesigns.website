@@ -911,7 +911,7 @@ header {
     background: #165f3d;
     color: var(--white);
     box-shadow: 0 4px 14px #00000040;
-    font-size: 32px;
+    font-size: 24pt;
     line-height: 1;
     cursor: pointer;
     appearance: none;
@@ -932,7 +932,7 @@ header {
     .slider-arrow {
         width: 52px;
         height: 52px;
-        font-size: 28px;
+        font-size: 21pt;
     }
 }
 

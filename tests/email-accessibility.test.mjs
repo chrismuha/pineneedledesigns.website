@@ -5,8 +5,8 @@ import { sendAlert } from '../scripts/uptime-monitor.mjs';
 
 test('text-only booking and backup notices gain large readable HTML without interpreting their contents', () => {
   const html = textEmailHtml('Backup <alert>', 'Name: A & B\n\n- /uploads/<photo>.png');
-  assert.match(html, /font-size:22px/);
-  assert.match(html, /font-size:34px/);
+  assert.match(html, /font-size:16.5pt/);
+  assert.match(html, /font-size:25.5pt/);
   assert.match(html, /<strong>Name:<\/strong> A &amp; B/);
   assert.match(html, /<strong>- \/uploads\/&lt;photo&gt;.png<\/strong>/);
   assert.doesNotMatch(html, /<photo>/);
@@ -22,7 +22,7 @@ test('outage, recovery and monitor confirmation payloads retain text and accessi
       payload = JSON.parse(options.body); return { ok: true };
     });
     assert.match(payload.html, /Health check results<\/h2>/);
-    assert.match(payload.html, /font-size:22px/);
+    assert.match(payload.html, /font-size:16.5pt/);
     assert.match(payload.html, /FAILED/);
     assert.match(payload.html, /OK/);
     assert.match(payload.html, /&lt;script&gt;/);
@@ -41,7 +41,7 @@ test('order receipts and every order event use readable headings, item labels an
   const order = { orderNumber: '42', customer: { email: 'buyer@example.com' }, lineItems: [{ title: 'Pillow', quantity: 1, lineTotal: 25 }], summary: { finalTotal: 25 } };
   await sendOrderConfirmationEmails(order);
   for (const mail of sent) {
-    assert.match(mail.html, /font-size:22px/);
+    assert.match(mail.html, /font-size:16.5pt/);
     assert.match(mail.html, /<h1 /);
     assert.match(mail.html, /<strong>Pillow<\/strong>/);
     assert.match(mail.html, /<th scope="col"/);
@@ -52,7 +52,7 @@ test('order receipts and every order event use readable headings, item labels an
     await sendOrderEventEmails(order, { kind, amount: 5 });
     assert.equal(sent.length, 2);
     for (const mail of sent) {
-      assert.match(mail.html, /font-size:22px/);
+      assert.match(mail.html, /font-size:16.5pt/);
       assert.match(mail.html, /<h1 /);
       assert.ok(mail.text);
     }
@@ -69,7 +69,7 @@ test('backend sender adds HTML to booking and backup mail for the Resend transpo
   // A fresh import bypasses the order-template test's mailer mock.
   const { sendEmail } = await import('../backend/src/services/mailer.js?accessibility-test');
   await sendEmail({ to: ['owner@example.com'], subject: 'Booking deposit', text: 'Name: A & B\nAmount: $25' });
-  assert.match(payload.html, /font-size:22px/);
+  assert.match(payload.html, /font-size:16.5pt/);
   assert.match(payload.html, /<strong>Name:<\/strong> A &amp; B/);
   assert.equal(payload.text, 'Name: A & B\nAmount: $25');
 });

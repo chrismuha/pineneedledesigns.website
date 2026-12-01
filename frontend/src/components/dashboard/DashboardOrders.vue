@@ -845,7 +845,7 @@ watch(
   background: var(--dashboard-orders-badge-paid-surface);
 }
 
-.unpaid-notice { margin-bottom: 20px; border: 3px solid #b91c1c; border-radius: 10px; background: #fef2f2; color: #7f1d1d; padding: 14px 16px; font-weight: 900; font-size: 1.05rem; }
+.unpaid-notice { margin-bottom: 20px; border: 3px solid #b91c1c; border-radius: 10px; background: #fef2f2; color: #7f1d1d; padding: 14px 16px; font-weight: 900; font-size: 12.6pt; }
 .refunded-notice { margin-bottom: 20px; border: 2px solid #2563eb; border-radius: 10px; background: #eff6ff; color: #1e3a8a; padding: 14px 16px; font-weight: 800; }
 .payment-verification-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
 

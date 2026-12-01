@@ -37,12 +37,12 @@ const openInfo = () => dialog.value?.showModal()
 .stock-status__explain:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 .stock-status__info { margin-left: 12px; display: inline-grid; place-items: center; width: 23px; height: 23px; border: 1.5px solid currentColor; border-radius: 50%; font-weight: 700; font-family: Georgia, serif; }
 .stock-status__control { padding-right: 43px; }
-.stock-status__hint { margin: 4px 0 0; font-size: 15px; line-height: 1.5; }
+.stock-status__hint { margin: 4px 0 0; font-size: 11.25pt; line-height: 1.5; }
 .stock-status-dialog { width: min(520px, calc(100vw - 32px)); max-height: calc(100dvh - 48px); box-sizing: border-box; overflow-y: auto; border: 0; padding: 24px; border-radius: 14px; background: var(--dashboard-confirm-dialog-dashboard-confirm-surface); color: var(--dashboard-confirm-dialog-h2-text); box-shadow: 0 18px 55px var(--dashboard-confirm-dialog-dashboard-confirm-shadow); }
 .stock-status-dialog::backdrop { background: var(--dashboard-confirm-dialog-overlay-surface); }
-.stock-status-dialog h2 { margin: 0 0 12px; font-size: 24px; }
-.stock-status-dialog p { font-size: 16px; line-height: 1.6; }
-.stock-status-dialog__icon { font-size: 28px; margin-bottom: 12px; }
+.stock-status-dialog h2 { margin: 0 0 12px; font-size: 18pt; }
+.stock-status-dialog p { font-size: 12pt; line-height: 1.6; }
+.stock-status-dialog__icon { font-size: 21pt; margin-bottom: 12px; }
 .stock-status-dialog form { display: flex; justify-content: end; margin-top: 20px; }
 .stock-status-dialog button { min-height: 44px; min-width: 120px; }
 </style>

@@ -54,19 +54,19 @@ const [latest, ...history] = dashboardReleases
 .release-notes-dialog[open] { display: flex; flex-direction: column; }
 .release-notes-dialog::backdrop { background: rgba(0, 0, 0, .5); }
 header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 24px; border-bottom: 1px solid var(--notes-border); }
-header h2 { margin: 4px 0; font-size: 1.8rem; font-weight: 600; color: var(--notes-ink); }
+header h2 { margin: 4px 0; font-size: 21.6pt; font-weight: 600; color: var(--notes-ink); }
 header p { margin: 0; color: var(--notes-muted); }
-.notes-eyebrow { display: block; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: var(--notes-accent); margin: 0 0 12px; }
-.notes-close { width: 48px; height: 48px; flex-shrink: 0; border: 1px solid var(--notes-border); border-radius: 12px; background: var(--notes-surface); color: var(--notes-ink); font-size: 1.8rem; }
+.notes-eyebrow { display: block; font-size: 9.6pt; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: var(--notes-accent); margin: 0 0 12px; }
+.notes-close { width: 48px; height: 48px; flex-shrink: 0; border: 1px solid var(--notes-border); border-radius: 12px; background: var(--notes-surface); color: var(--notes-ink); font-size: 21.6pt; }
 .notes-content { overflow-y: auto; overscroll-behavior: contain; min-height: 0; padding: 24px; }
 .latest-release { border-left: 4px solid var(--notes-accent); padding-left: 20px; }
 .release-history { margin-top: 36px; }
-.release-history > h2 { font-size: 1.3rem; font-weight: 600; color: var(--notes-ink); }
+.release-history > h2 { font-size: 15.6pt; font-weight: 600; color: var(--notes-ink); }
 .history-intro { color: var(--notes-muted); line-height: 1.7; }
 details { border: 1px solid var(--notes-border); border-radius: 12px; margin-top: 12px; }
 summary { cursor: pointer; padding: 18px; }
 summary time { font-weight: 700; }
-summary small { display: block; font-size: .9rem; margin-top: 6px; color: var(--notes-muted); line-height: 1.5; }
+summary small { display: block; font-size: 10.8pt; margin-top: 6px; color: var(--notes-muted); line-height: 1.5; }
 .history-entry { padding: 8px 20px 24px; }
 footer { display: flex; justify-content: flex-end; padding: 16px 24px; border-top: 1px solid var(--notes-border); }
 footer button { min-width: 110px; min-height: 48px; }
