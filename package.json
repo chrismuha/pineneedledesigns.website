@@ -5,8 +5,9 @@
     "backend"
   ],
   "scripts": {
-    "dev": "concurrently \"cross-env NODE_ENV=development APP_BASE_URL=http://localhost:5203 CLOVER_BOOKING_DEPOSITS_ENABLED=false npm run dev -w backend\" \"cross-env VITE_PORT=5203 npm run dev -w frontend\"",
+    "dev": "cross-env NODE_ENV=development node scripts/dev.mjs",
     "dev:full": "npm run dev",
+    "dev:local": "cross-env VITE_LIVE_STOREFRONT=false npm run dev",
     "dev:vite": "npm run dev -w frontend",
     "build": "npm run build -w frontend",
     "build:release": "npm run build:release -w frontend",
@@ -16,7 +17,6 @@
     "test": "node --experimental-test-module-mocks --test tests/*.test.mjs"
   },
   "devDependencies": {
-    "concurrently": "^10.0.7",
     "cross-env": "^10.1.0",
     "nodemailer": "^10.6.1"
   },

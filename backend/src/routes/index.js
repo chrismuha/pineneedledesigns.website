@@ -10,12 +10,14 @@ import ordersRouter from './orders.js';
 import paymentsRouter from './payments.js';
 import pushRouter from './push.js';
 import storefrontRouter from './storefront.js';
+import successStoriesRouter from './successStories.js';
 import settingsRouter from './settings.js';
 import { requireCloudflareAccess } from '../middleware/cloudflareAccess.js';
 
 const router = Router();
 
 router.use('/storefront', storefrontRouter);
+router.use('/success-stories', successStoriesRouter);
 router.use('/settings', settingsRouter);
 router.use('/collections', requireCloudflareAccess, collectionsRouter);
 router.use('/products', requireCloudflareAccess, productsRouter);

@@ -20,8 +20,12 @@ A Vue.js e-commerce website for Pine Needle Designs featuring a shopping cart wi
 
 ### Prerequisites
 
-- Node.js (v16 or higher)
+- Node.js 22.12 or later
 - npm
+- MongoDB Community on your PATH (`mongod`), an existing local MongoDB
+  instance on port 27017, or a development `MONGODB_URI`. On macOS, install
+  the server with `brew install mongodb/brew/mongodb-community@8.0 --without-mongodb-database-tools --without-mongosh`.
+- Google Chrome for the automatic macOS preview
 
 ### Installation
 
@@ -35,15 +39,26 @@ A Vue.js e-commerce website for Pine Needle Designs featuring a shopping cart wi
 
 #### Development Mode (Full Stack)
 
-Run both frontend and backend simultaneously:
+Start the full development stack:
 
 ```bash
-npm run dev:full
+npm run dev
 ```
 
-This will start:
-- Backend API server on `http://localhost:3001`
-- Frontend dev server on `http://localhost:5203`
+The command starts local MongoDB when needed, waits for the API on port 3001,
+then opens `http://127.0.0.1:5203/` in Google Chrome on macOS. A MongoDB process
+started by the command keeps its data in `~/Library/Application Support/Pine Needle Designs/mongodb`
+on macOS. Ctrl+C stops the development stack. Use `BROWSER=none npm run dev`
+to skip opening a browser. `npm run dev:full` is an alias.
+
+With the default local MongoDB, the Chrome storefront preview reads the live
+catalog, collections, prices, availability, uploaded media, and shipping
+settings from the same public endpoints as the production site. The development
+backend handles the cart, checkout, dashboard, and database writes. Use
+`npm run dev:local` when previewing local catalog edits or testing checkout with
+development data. An explicit development `MONGODB_URI` selects local catalog
+reads by default. Set `VITE_LIVE_STOREFRONT=true` to enable live storefront reads
+with that setup.
 
 #### Individual Services
 
@@ -55,7 +70,7 @@ Server runs on `http://localhost:3001`
 
 **Frontend Only:**
 ```bash
-npm run dev
+npm run dev:vite
 ```
 When started from the repository root, the dev server runs on `http://localhost:5203`.
 When started directly from the `frontend` workspace, it also defaults to `http://localhost:5203`.
@@ -77,6 +92,15 @@ files while preparing the next build. This does not change uploads or the indepe
 local/GitHub catalog and media backups.
 
 ### Production Catalog
+
+Homepage Success Stories live in the dedicated MongoDB collection
+`successstories`. Each record holds its caption, alt text, and WebP photo bytes.
+The server imports the original Halloween story once when it starts against a
+database without that record. The carousel serves published records from the
+API. The daily backup writes each Success Stories snapshot, including the image
+bytes in MongoDB Extended JSON, under `success-story-snapshots/`.
+The live storefront preview uses the production Success Stories API when it is
+available. Until then, it reads the development MongoDB collection.
 
 MongoDB is the source of truth for collections, products, and their managed media URLs. Manage
 catalog records and product media through the dashboard. New uploads use the product

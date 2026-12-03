@@ -371,7 +371,9 @@ const ensureTaxLocationData = async () => {
 
 const loadShippingSettings = async () => {
   try {
-    const response = await fetch('/api/settings', { credentials: 'include' })
+    const livePreview = import.meta.env.DEV && import.meta.env.VITE_LIVE_STOREFRONT === 'true'
+    const endpoint = livePreview ? '/api/dev-live/store-settings' : '/api/settings'
+    const response = await fetch(endpoint, { credentials: 'include' })
     if (response.ok) shippingSettings.value = await response.json()
   } catch (error) {
     console.error('Failed to load shipping settings:', error)

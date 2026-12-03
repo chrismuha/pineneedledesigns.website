@@ -1,5 +1,6 @@
 <template>
   <div class="home-page">
+    <SuccessStories />
     <section class="container home-intro">
       <h1>One-of-a-Kind Upcycled Clothing &amp; Accessories</h1>
       <p>Boho, country and Adirondack chic designs by Wende Maliani in Remsen, New York, made in the USA and shipped nationwide.</p>
@@ -129,6 +130,7 @@
 import { computed, onMounted } from 'vue'
 import CollectionProductSlider from '../components/CollectionProductSlider.vue'
 import ImageSlider from '../components/ImageSlider.vue'
+import SuccessStories from '../components/SuccessStories.vue'
 import { selectNewArrivals } from '../utils/newArrivals.js'
 import { buildCatalogSections } from '../data/collectionCategoryOrder.js'
 import { useCatalogStore } from '../stores/catalog.js'

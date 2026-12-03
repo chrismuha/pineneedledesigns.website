@@ -37,6 +37,7 @@
 
 ### Storefront
 
+- Added Success Stories below booking on the homepage, starting with a large Halloween bridal portrait. The carousel loads its stories and photos from a dedicated MongoDB collection, with previous and next arrows and automatic advance once more stories are added.
 - Corrected a spelling error in the page shown for invalid URLs.
 
 ## November 7, 2026

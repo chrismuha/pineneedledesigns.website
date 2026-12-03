@@ -17,6 +17,7 @@ const request = async (url, options = {}) => {
 
 export const catalogApi = {
   getCatalog: (options) => request('/api/storefront/catalog', { cache: 'no-store', ...options }),
+  getSuccessStories: (signal) => request('/api/success-stories', { signal }),
   getCollection: (slug) => request(`/api/storefront/collections/${slug}`),
   getSubcollections: (slug) => request(`/api/storefront/collections/${slug}/subcollections`),
   getProducts: (slug, subCollectionId = null) => {

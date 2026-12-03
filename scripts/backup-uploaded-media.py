@@ -26,6 +26,8 @@ try {
   for (const name of ['products', 'collections', 'subcollections', 'storesettings']) {
     result[name] = await mongoose.connection.db.collection(name).find({}).toArray();
   }
+  const stories = await mongoose.connection.db.collection('successstories').find({}).sort({ _id: 1 }).toArray();
+  result._successStories = mongoose.mongo.BSON.EJSON.serialize(stories, { relaxed: false });
   result._auditEvents = await mongoose.connection.db.collection('catalogauditevents').find({}, {
     projection: { _id: 1, type: 1, targets: 1, changes: 1, reason: 1, startedAt: 1, completedAt: 1, status: 1 }
   }).sort({ startedAt: 1, _id: 1 }).toArray();
@@ -500,6 +502,7 @@ def main():
         result = subprocess.run(ssh + [args.host, remote], input=REMOTE_CATALOG,
                                 text=True, capture_output=True, check=True, timeout=90)
         catalog = json.loads(result.stdout)
+        stories = catalog.pop('_successStories')
         if args.alerts != 'off':
             monitor_catalog(root, catalog, stamp)
             try:
@@ -513,6 +516,10 @@ def main():
         snapshots = root / 'catalog-snapshots'
         snapshots.mkdir(exist_ok=True)
         write_json(snapshots / (stamp + '.json'), catalog)
+        if stories:
+            story_snapshots = root / 'success-story-snapshots'
+            story_snapshots.mkdir(exist_ok=True)
+            write_json(story_snapshots / (stamp + '.json'), stories)
         uploads = root / 'site/uploads'
         uploads.mkdir(parents=True, exist_ok=True)
         sync_uploads(args.host + ':' + shlex.quote(args.remote_root + '/backend/uploads/'),

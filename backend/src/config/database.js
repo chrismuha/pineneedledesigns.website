@@ -3,6 +3,7 @@ import { ensureHolidayCatalog } from '../services/holidayCatalog.js';
 import { ensureClearanceCatalog } from '../services/clearanceCatalog.js';
 import { ensureSeasonalCatalog } from '../services/seasonalCatalog.js';
 import mongoose from 'mongoose';
+import { seedSuccessStories } from '../services/seedSuccessStories.js';
 import { config, getMongoDatabaseName, maskMongoUri } from './index.js';
 import { Collection } from '../models/Collection.js';
 import { Product } from '../models/Product.js';
@@ -594,5 +595,6 @@ export const connectDatabase = async () => {
   await ensureClearanceCatalog();
   await ensureHolidayCatalog();
   await initializeWebsiteVisibility();
+  await seedSuccessStories();
   console.log(`ℹ️ MongoDB startup checks finished in ${Date.now() - startedAt}ms.`);
 };

@@ -1,0 +1,14 @@
+import mongoose from 'mongoose';
+
+const successStorySchema = new mongoose.Schema({
+  _id: { type: String, required: true, match: /^[a-z0-9]+(?:-[a-z0-9]+)*$/ },
+  title: { type: String, required: true, trim: true },
+  description: { type: String, required: true, trim: true },
+  photoAlt: { type: String, required: true, trim: true },
+  photoWidth: { type: Number, required: true, min: 1, validate: Number.isInteger },
+  photoHeight: { type: Number, required: true, min: 1, validate: Number.isInteger },
+  photoData: { type: Buffer, required: true, select: false },
+  published: { type: Boolean, default: true },
+}, { collection: 'successstories', timestamps: true });
+
+export const SuccessStory = mongoose.model('SuccessStory', successStorySchema);
