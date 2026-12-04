@@ -2,6 +2,12 @@
 
 **Current classification:** [Two independently alphabetized media lists](MEDIA-PROVENANCE.md): first list contains original files labeled **Never lost** and Etsy files labeled **Confirmed**; second list contains only **Unconfirmed** non-Etsy recovery/replacement files. These latest labels supersede earlier blanket Confirmed labels in the dated history. The lists include exact current filenames, hashes, source evidence, and Farmer’s placeholder rationale.
 
+## Halloween bridal success story — December 3, 2026
+
+- Wende supplied `IMG_7102.jpeg` by text for the homepage Success Stories section. The original remains in Messages with SHA-256 `94f756a5e275c35f5ac2f456b22d5692df606748727361b1c0a98e984cbd1309`.
+- Created a 960 × 1440 WebP without cropping or embedded metadata, with SHA-256 `6c29f80b4f8c60741062b8a5281affdfa4a8588bac305ecb67241397f652712e`.
+- The initial import stores the photo and caption in MongoDB's `successstories` collection. The website serves the photo at `/api/success-stories/photos/halloween-bridal-alteration-picture-01.webp`. The daily backup captures the photo bytes with the story record in a dedicated snapshot.
+
 ## Automatic inventory status — November 10, 2026
 
 - Owner clarified that sold status must follow quantity: zero is sold; positive quantities are available. Dashboard status is now read-only, and sale/return/order-edit rollback paths update quantity and status atomically, then invalidate the storefront cache.
