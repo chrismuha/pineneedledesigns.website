@@ -23,7 +23,7 @@
     "express-rate-limit": "^8.7.5",
     "express-session": "^1.19.0",
     "jose": "^6.2.19",
-    "mongoose": "^9.12.2",
+    "mongoose": "^9.13.2",
     "multer": "^2.5.0",
     "nodemailer": "^10.6.3",
     "session-file-store": "^1.5.0",
