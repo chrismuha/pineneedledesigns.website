@@ -40,5 +40,85 @@
     "startedAt": "2026-11-10T15:43:48.280Z",
     "status": "completed",
     "completedAt": "2026-11-10T15:43:48.303Z"
+  },
+  {
+    "_id": "6b1de14d4f285853c0017f11",
+    "type": "catalog-updated",
+    "targets": [
+      {
+        "key": "collections:6af47d7ff950512905f231c7",
+        "name": "Holiday"
+      }
+    ],
+    "changes": {
+      "hidden": {
+        "before": false,
+        "after": true
+      }
+    },
+    "reason": "Collection updated",
+    "startedAt": "2026-12-13T00:05:33.891Z",
+    "status": "completed",
+    "completedAt": "2026-12-13T00:05:33.923Z"
+  },
+  {
+    "_id": "6b1de1534f285853c0017f12",
+    "type": "catalog-updated",
+    "targets": [
+      {
+        "key": "collections:6af47d7ff950512905f231c7",
+        "name": "Holiday"
+      }
+    ],
+    "changes": {
+      "hidden": {
+        "before": true,
+        "after": false
+      }
+    },
+    "reason": "Collection updated",
+    "startedAt": "2026-12-13T00:05:39.630Z",
+    "status": "completed",
+    "completedAt": "2026-12-13T00:05:39.648Z"
+  },
+  {
+    "_id": "6b1de1574f285853c0017f13",
+    "type": "catalog-updated",
+    "targets": [
+      {
+        "key": "collections:6af47d7ff950512905f231c7",
+        "name": "Holiday"
+      }
+    ],
+    "changes": {
+      "hidden": {
+        "before": false,
+        "after": true
+      }
+    },
+    "reason": "Collection updated",
+    "startedAt": "2026-12-13T00:05:43.614Z",
+    "status": "completed",
+    "completedAt": "2026-12-13T00:05:43.626Z"
+  },
+  {
+    "_id": "6b1de1694f285853c0017f14",
+    "type": "catalog-updated",
+    "targets": [
+      {
+        "key": "collections:6af47d7ff950512905f231c7",
+        "name": "Holiday"
+      }
+    ],
+    "changes": {
+      "hidden": {
+        "before": true,
+        "after": false
+      }
+    },
+    "reason": "Collection updated",
+    "startedAt": "2026-12-13T00:06:01.810Z",
+    "status": "completed",
+    "completedAt": "2026-12-13T00:06:01.827Z"
   }
 ]
