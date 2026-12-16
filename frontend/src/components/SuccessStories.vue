@@ -21,7 +21,7 @@
         class="success-story"
         role="group"
         aria-roledescription="carousel"
-        aria-label="Bridal alterations"
+        aria-label="Success stories"
         @pointerenter="hovered = true"
         @pointerleave="hovered = false"
         @focusin="paused = true"
@@ -63,7 +63,7 @@
           <h3>{{ currentStory.title }}</h3>
           <p>{{ currentStory.description }}</p>
           <p v-if="hasMultipleStories" class="success-story__position">
-            Story {{ currentIndex + 1 }} of {{ successStories.length }}
+            Photo {{ currentIndex + 1 }} of {{ successStories.length }}
           </p>
         </div>
       </article>
@@ -117,7 +117,10 @@ onMounted(async () => {
   updateMotionPreference(motionPreference)
   motionPreference.addEventListener('change', updateMotionPreference)
   try {
-    successStories.value = await catalogApi.getSuccessStories(storiesRequest.signal)
+    const stories = await catalogApi.getSuccessStories(storiesRequest.signal)
+    successStories.value = stories.flatMap(story => [
+      story, ...(story.pictures || []).map(photo => ({ ...story, ...photo, id: photo.photo })),
+    ])
   } catch (error) {
     if (!storiesRequest.signal.aborted) console.error('Could not load success stories:', error)
   }

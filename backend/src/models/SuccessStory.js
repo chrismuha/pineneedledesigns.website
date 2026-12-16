@@ -8,6 +8,12 @@ const successStorySchema = new mongoose.Schema({
   photoWidth: { type: Number, required: true, min: 1, validate: Number.isInteger },
   photoHeight: { type: Number, required: true, min: 1, validate: Number.isInteger },
   photoData: { type: Buffer, required: true, select: false },
+  pictures: [{
+    alt: { type: String, required: true, trim: true },
+    width: Number,
+    height: Number,
+    data: { type: Buffer, required: true, select: false },
+  }],
   published: { type: Boolean, default: true },
 }, { collection: 'successstories', timestamps: true });
 

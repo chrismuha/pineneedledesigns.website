@@ -6,7 +6,7 @@ const photoSuffix = '-picture-01.webp';
 
 router.get('/', async (_req, res) => {
   const stories = await SuccessStory.find({ published: true })
-    .select('title description photoAlt photoWidth photoHeight')
+    .select('title description photoAlt photoWidth photoHeight pictures.width pictures.height pictures.alt')
     .sort({ createdAt: -1, _id: 1 })
     .lean();
   res.json(stories.map((story) => ({
@@ -14,6 +14,9 @@ router.get('/', async (_req, res) => {
     title: story.title,
     description: story.description,
     photo: `/api/success-stories/photos/${story._id}${photoSuffix}`,
+    pictures: (story.pictures || []).map(({ alt, width, height }, index) => ({
+      photo: `/api/success-stories/photos/${story._id}-picture-${String(index + 2).padStart(2, '0')}.webp`, alt, width, height,
+    })),
     alt: story.photoAlt,
     width: story.photoWidth,
     height: story.photoHeight,
@@ -21,12 +24,16 @@ router.get('/', async (_req, res) => {
 });
 
 router.get('/photos/:filename', async (req, res) => {
-  const { filename } = req.params;
-  if (!filename.endsWith(photoSuffix)) return res.sendStatus(404);
-  const id = filename.slice(0, -photoSuffix.length);
-  const story = await SuccessStory.findOne({ _id: id, published: true }).select('+photoData');
-  if (!story?.photoData?.length) return res.sendStatus(404);
-  return res.type('image/webp').send(Buffer.from(story.photoData));
+  const match = /^([a-z0-9-]+)-picture-([0-9]{2,6})\.webp$/.exec(req.params.filename);
+  if (!match || Number(match[2]) < 1) return res.sendStatus(404);
+  const index = Number(match[2]) - 2;
+  const query = SuccessStory.findOne({ _id: match[1], published: true });
+  const story = index < 0
+    ? await query.select('+photoData -pictures')
+    : await query.select('+pictures.data').slice('pictures', [index, 1]);
+  const data = index < 0 ? story?.photoData : story?.pictures?.[0]?.data;
+  if (!data?.length) return res.sendStatus(404);
+  return res.type('image/webp').send(Buffer.from(data));
 });
 
 export default router;

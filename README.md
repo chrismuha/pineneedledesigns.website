@@ -93,6 +93,8 @@ local/GitHub catalog and media backups.
 
 ### Production Catalog
 
+On Dashboard Home, open **Success Stories • Add photos**. Select a story or enter a new title and caption. Choose one JPEG, PNG or WebP file up to 12 MB, check the preview, describe the image for screen readers and select **Publish photo to homepage**. Repeat for additional photos. The original cover stays first.
+
 Homepage Success Stories live in the dedicated MongoDB collection
 `successstories`. Each record holds its caption, alt text, and WebP photo bytes.
 The server imports the original Halloween story once when it starts against a

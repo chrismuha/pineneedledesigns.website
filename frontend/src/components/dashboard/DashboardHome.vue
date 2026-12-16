@@ -3,6 +3,7 @@ import { computed, onMounted, reactive, ref } from 'vue'
 import { useRoute } from 'vue-router'
 import { dashboardApi } from '../../api/dashboard.js'
 import { listItemDrafts } from '../../utils/itemDrafts.js'
+import DashboardStories from './DashboardStories.vue'
 import DashboardConfirmDialog from './DashboardConfirmDialog.vue'
 import { refreshDashboardApp, resetDashboardSession } from '../../api/csrf.js'
 import { showDashboardToast } from '../../utils/dashboardToast.js'
@@ -232,6 +233,7 @@ onMounted(() => {
       </RouterLink>
     </section>
 
+    <DashboardStories class="recent-section" />
     <section v-if="!loading" class="recent-section">
       <div class="section-header">
         <h2 class="section-title">

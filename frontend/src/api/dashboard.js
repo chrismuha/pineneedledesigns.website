@@ -104,6 +104,7 @@ const uploadRequest = async (url, method, formData, onProgress, successMessage, 
 };
 
 export const dashboardApi = {
+  addStoryPhoto: (body) => uploadRequest('/api/dashboard/success-stories', 'POST', body),
   getStats: () => request('/api/dashboard/stats'),
   updateNewArrivals: (settings) => request('/api/settings/new-arrivals', {
     method: 'PUT',

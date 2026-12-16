@@ -21,6 +21,10 @@ Dashboard updates and a clear history of what changed.
 
 - Dashboard Settings now includes a dated release timeline with alphabetized categories and change bullets, plus expandable history.
 
+### Success Stories
+
+- Dashboard Home lets you preview and publish photos to an existing Success Story or create a new story for the homepage slideshow.
+
 ## November 11, 2026
 
 Collection placements and website visibility.
