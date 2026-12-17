@@ -93,7 +93,11 @@ local/GitHub catalog and media backups.
 
 ### Production Catalog
 
-On Dashboard Home, open **Success Stories • Add photos**. Select a story or enter a new title and caption. Choose one JPEG, PNG or WebP file up to 12 MB, check the preview, describe the image for screen readers and select **Publish photo to homepage**. Repeat for additional photos. The original cover stays first.
+On Dashboard Home, open **Success Stories • Add photos and edit stories**. Select a story or enter a new title and caption. Choose one JPEG, PNG or WebP file up to 12 MB, check the preview, describe the image for screen readers and select **Publish photo to homepage**. Repeat for additional photos. The original cover stays first when you add photos.
+
+To edit an existing story, select it, change the title or description and choose **Save story text**. To swap a photo, choose **Replace** beneath it, select the new photo, check the preview, enter its description and choose **Publish replacement**. **Cancel replacement** keeps the original.
+
+Choose **Delete** beneath a photo and confirm **Delete photo** to remove it. Removing the cover promotes the next photo. Removing the last photo hides the story from the homepage. Its text stays in the dashboard. Select the hidden story and publish a photo to show it again.
 
 Homepage Success Stories live in the dedicated MongoDB collection
 `successstories`. Each record holds its caption, alt text, and WebP photo bytes.

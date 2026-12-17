@@ -104,6 +104,14 @@ const uploadRequest = async (url, method, formData, onProgress, successMessage, 
 };
 
 export const dashboardApi = {
+  getStories: () => request('/api/dashboard/success-stories', { cache: 'no-store' }),
+  editStory: (id, details) => request(`/api/dashboard/success-stories/${id}`, {
+    method: 'PATCH', body: JSON.stringify(details),
+  }),
+  replaceStoryPhoto: (id, index, body) => uploadRequest(`/api/dashboard/success-stories/${id}/photos/${index}`, 'PUT', body),
+  deleteStoryPhoto: (id, index, revision) => request(`/api/dashboard/success-stories/${id}/photos/${index}`, {
+    method: 'DELETE', body: JSON.stringify({ revision }),
+  }),
   addStoryPhoto: (body) => uploadRequest('/api/dashboard/success-stories', 'POST', body),
   getStats: () => request('/api/dashboard/stats'),
   updateNewArrivals: (settings) => request('/api/settings/new-arrivals', {

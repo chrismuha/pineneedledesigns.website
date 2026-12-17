@@ -21,6 +21,7 @@ export const dashboardReleases = [
       ] },
       { title: 'Success Stories', icon: 'bi-images', bullets: [
         'Dashboard Home lets you preview and publish photos to an existing Success Story or create a new story for the homepage slideshow.',
+        'Edit Success Story titles and descriptions, replace photos in place or delete them after confirmation. Stories with no photos stay in the dashboard until you add a photo.',
       ] },
     ],
   },
