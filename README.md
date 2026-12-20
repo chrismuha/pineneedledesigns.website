@@ -236,8 +236,7 @@ MongoDB types. It does not restore orders/payments or roll back existing records
 
 ## External uptime monitoring
 
-The separate `Catalog and File Monitor` workflow runs every six hours at minute 29
-UTC. It reads all catalog records (including hidden/sold products) and the actual
+The separate `Catalog and File Monitor` workflow runs once daily at 12 AM Eastern. The separate daily backup also runs at 12 AM Eastern. It reads all catalog records (including hidden/sold products) and the actual
 uploads directory through SSH, using existing repository secrets and a pinned host
 key. It emails `muhachris297@gmail.com` for new uploads, deleted/restored media, and
 added/deleted/restored product, collection, and subcollection records. Initial

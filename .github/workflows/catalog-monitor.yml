@@ -2,7 +2,8 @@ name: Catalog and File Monitor
 
 on:
   schedule:
-    - cron: '29 */6 * * *'
+    - cron: '0 0 * * *'
+      timezone: America/New_York
   workflow_dispatch:
     inputs:
       send_test_email:

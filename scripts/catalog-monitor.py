@@ -33,7 +33,7 @@ def send_email(events):
         values = (f'{name} ({key})' for key, name in items.items()) if isinstance(items, dict) else items
         html.extend('<li style="margin-bottom:16px;"><strong>' + escape(str(value)) + '</strong></li>' for value in values)
         html.append('</ul>')
-    text.append('Checks run on GitHub every six hours, independently of both Macs. Changes between checks can be missed. GitHub may delay scheduled runs. The monitor sends alerts; it does not automatically restore or back up files.')
+    text.append('Checks run on GitHub once daily at 12 AM Eastern, independently of both Macs. Changes between checks can be missed. GitHub may delay scheduled runs. The monitor sends alerts; it does not automatically restore or back up files.')
     payload = {'from': 'Pine Needle Designs <notifications@notifications.pineneedledesigns.store>',
                'to': ['muhachris297@gmail.com'],
                'subject': 'Pine Needle: catalog and file activity alert', 'text': '\n'.join(text)}
