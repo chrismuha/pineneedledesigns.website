@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { once } from 'node:events'
-import { spawn } from 'node:child_process'
+import { spawn, spawnSync } from 'node:child_process'
 import { mkdtemp, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
@@ -12,10 +12,18 @@ import sharp from 'sharp'
 import dashboard from '../backend/src/routes/dashboard.js'
 import stories from '../backend/src/routes/successStories.js'
 
-// Run with TEST_MONGOD set to the local mongod executable. Never use the app database.
-test('edit, replace, delete, hide and restore a story', { skip: !process.env.TEST_MONGOD }, async t => {
+// Discover the local server automatically; TEST_MONGOD can override its location.
+// Always start a temporary localhost database. Never use the app database.
+const mongod = process.env.TEST_MONGOD || 'mongod'
+const mongodCheck = spawnSync(mongod, ['--version'], { encoding: 'utf8' })
+const missingMongo = !process.env.TEST_MONGOD && mongodCheck.error?.code === 'ENOENT'
+test('edit, replace, delete, hide and restore a story', {
+  skip: missingMongo ? 'Install MongoDB Community or set TEST_MONGOD to its executable.' : false,
+  timeout: 60000,
+}, async t => {
+  assert.equal(mongodCheck.status, 0, mongodCheck.error?.message || mongodCheck.stderr)
   const dir = await mkdtemp(join(tmpdir(), 'stories-'))
-  const db = spawn(process.env.TEST_MONGOD, ['--dbpath', dir, '--bind_ip', '127.0.0.1', '--port', '0', '--nounixsocket'])
+  const db = spawn(mongod, ['--dbpath', dir, '--bind_ip', '127.0.0.1', '--port', '0', '--nounixsocket'])
   const exited = once(db, 'exit')
   t.after(async () => {
     await mongoose.disconnect()

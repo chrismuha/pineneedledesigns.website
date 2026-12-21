@@ -35,6 +35,20 @@ A Vue.js e-commerce website for Pine Needle Designs featuring a shopping cart wi
    npm install
    ```
 
+### Running Tests
+
+Run `npm test` for the full suite. The Success Stories database integration test
+uses `mongod` from your PATH automatically. If MongoDB is installed elsewhere,
+set `TEST_MONGOD` to its executable path. Install it on macOS with
+`brew tap mongodb/brew`, then the MongoDB Community install command above.
+
+The integration test starts its own MongoDB process on a temporary localhost
+port, stores its database in the system temporary directory, and removes that
+database after stopping the process. It does not use the application's database,
+`MONGODB_URI`, or a persistent MongoDB service. If `mongod` is missing, the test
+reports the installation requirement; an explicitly configured executable that
+cannot run fails the test.
+
 ### Running the Application
 
 #### Development Mode (Full Stack)
