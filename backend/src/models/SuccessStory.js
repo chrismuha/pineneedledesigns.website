@@ -6,15 +6,15 @@ function needsCover() {
 
 const successStorySchema = new mongoose.Schema({
   _id: { type: String, required: true, match: /^[a-z0-9]+(?:-[a-z0-9]+)*$/ },
-  title: { type: String, required: true, trim: true },
-  description: { type: String, required: true, trim: true },
+  title: { type: String, default: '', trim: true },
+  description: { type: String, default: '', trim: true },
   withoutPhoto: { type: Boolean, default: false },
-  photoAlt: { type: String, required: needsCover, trim: true },
+  photoAlt: { type: String, default: '', trim: true },
   photoWidth: { type: Number, required: needsCover, min: 1, validate: Number.isInteger },
   photoHeight: { type: Number, required: needsCover, min: 1, validate: Number.isInteger },
   photoData: { type: Buffer, required: needsCover, select: false },
   pictures: [{
-    alt: { type: String, required: true, trim: true },
+    alt: { type: String, default: '', trim: true },
     width: Number,
     height: Number,
     data: { type: Buffer, required: true, select: false },

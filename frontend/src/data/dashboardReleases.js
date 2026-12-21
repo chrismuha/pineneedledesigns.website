@@ -22,6 +22,11 @@ export const dashboardReleases = [
       { title: 'Success Stories', icon: 'bi-images', bullets: [
         'Dashboard Home lets you preview and publish photos to an existing Success Story or create a new story for the homepage slideshow.',
         'Edit Success Story titles and descriptions, replace photos in place or delete them after confirmation. Stories with no photos stay in the dashboard until you add a photo.',
+        'Photo uploads explain unsupported or oversized files and report unreadable previews before publishing.',
+        'Publish a photo with the title, story text, and photo description left blank, or choose an existing Success Story to add it there. Empty text stays blank on the homepage.',
+        'Save applies story text and photo changes together, with one button for new photos, replacements, or text-only edits.',
+        'Saving a Success Story opens its saved photo on the homepage and pauses the slideshow there; unsuccessful saves keep the editor open.',
+        'Upload notifications confirm successful Success Story saves, stay visible after returning to the homepage, and report server errors, interrupted uploads, and session failures.',
       ] },
     ],
   },

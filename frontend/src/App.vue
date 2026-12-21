@@ -31,12 +31,14 @@
     <CartSidebar />
   </template>
 
+  <DashboardNotifications />
 </template>
 
 <script setup>
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { useRoute } from 'vue-router'
 import GlobalHeader from './components/GlobalHeader.vue'
+import DashboardNotifications from './components/DashboardNotifications.vue'
 import GlobalFooter from './components/GlobalFooter.vue'
 import CartSidebar from './components/CartSidebar.vue'
 import { useCartStore } from './stores/cart'

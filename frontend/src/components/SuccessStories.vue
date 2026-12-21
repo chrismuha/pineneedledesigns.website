@@ -33,7 +33,7 @@
             <img
               :key="currentStory.id"
               :src="currentStory.photo"
-              :alt="currentStory.alt"
+              :alt="currentStory.alt || ''"
               :width="currentStory.width"
               :height="currentStory.height"
               decoding="async"
@@ -60,8 +60,8 @@
         </div>
 
         <div class="success-story__caption" :aria-live="playing ? 'off' : 'polite'">
-          <h3>{{ currentStory.title }}</h3>
-          <p>{{ currentStory.description }}</p>
+          <h3 v-if="currentStory.title">{{ currentStory.title }}</h3>
+          <p v-if="currentStory.description">{{ currentStory.description }}</p>
           <p v-if="hasMultipleStories" class="success-story__position">
             Photo {{ currentIndex + 1 }} of {{ successStories.length }}
           </p>
@@ -72,9 +72,11 @@
 </template>
 
 <script setup>
-import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { useRoute } from 'vue-router'
 import { catalogApi } from '../api/catalog.js'
 
+const route = useRoute()
 const successStories = ref([])
 const hasMultipleStories = computed(() => successStories.value.length > 1)
 const currentIndex = ref(0)
@@ -119,8 +121,19 @@ onMounted(async () => {
   try {
     const stories = await catalogApi.getSuccessStories(storiesRequest.signal)
     successStories.value = stories.flatMap(story => [
-      story, ...(story.pictures || []).map(photo => ({ ...story, ...photo, id: photo.photo })),
+      { ...story, storyId: story.id }, ...(story.pictures || []).map(photo => ({ ...story, ...photo, storyId: story.id, id: photo.photo })),
     ])
+    const savedIndex = successStories.value.findIndex(story => story.storyId === route.query.successStory)
+    if (savedIndex >= 0) {
+      const photoIndex = Number(route.query.successPhoto || 0)
+      const requested = savedIndex + (Number.isSafeInteger(photoIndex) && photoIndex >= 0 ? photoIndex : 0)
+      currentIndex.value = successStories.value[requested]?.storyId === route.query.successStory ? requested : savedIndex
+      paused.value = true
+    }
+    if (route.hash === '#success-stories') {
+      await nextTick()
+      document.getElementById('success-stories')?.scrollIntoView({ block: 'start' })
+    }
   } catch (error) {
     if (!storiesRequest.signal.aborted) console.error('Could not load success stories:', error)
   }
@@ -199,24 +212,36 @@ onBeforeUnmount(() => {
   z-index: 1;
   display: grid;
   place-items: center;
-  width: 48px;
+  width: 44px;
   height: 48px;
   padding: 0;
-  border: 2px solid var(--white);
-  border-radius: 50%;
-  background: var(--accent-3);
-  color: var(--white);
-  box-shadow: 0 2px 8px #0006;
-  font-size: 17pt;
+  border: 1px solid #ffffff80;
+  border-radius: 10px;
+  background: #ffffffeb;
+  color: #174c36;
+  box-shadow: 0 2px 8px #00000026;
+  font-size: 15pt;
+  line-height: 1;
+  cursor: pointer;
+  appearance: none;
   transform: translateY(-50%);
 }
 
-.success-story__arrow--previous { left: 10px; }
-.success-story__arrow--next { right: 10px; }
+.success-story__arrow--previous { left: 8px; }
+.success-story__arrow--next { right: 8px; }
+.success-story__arrow i { pointer-events: none; }
 
-.success-story__arrow:enabled:hover { background: var(--accent); }
-.success-story__arrow:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; }
-.success-story__arrow:disabled { opacity: 0.65; cursor: default; }
+.success-story__arrow:enabled:hover {
+  background: #174c36;
+  color: #fff;
+  border-color: #174c36;
+}
+.success-story__arrow:focus-visible {
+  outline: 3px solid #174c36;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px #fff;
+}
+.success-story__arrow:disabled { opacity: 0.5; cursor: default; }
 
 .success-story__caption h3 {
   margin: 0 0 8px;

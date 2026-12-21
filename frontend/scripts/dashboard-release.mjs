@@ -32,6 +32,7 @@ export async function dashboardReleaseId(frontendDir) {
   }
 
   await visit('src/views/DashboardView.vue')
+  await visit('src/components/DashboardNotifications.vue')
   const visitComponents = async (directory) => {
     for (const entry of await readdir(path.join(frontendDir, directory), { withFileTypes: true })) {
       const relative = path.join(directory, entry.name)

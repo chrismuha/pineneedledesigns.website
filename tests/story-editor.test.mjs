@@ -64,7 +64,7 @@ test('edit, replace, delete, hide and restore a story', { skip: !process.env.TES
   await photo('green', { id: 'autumn' })
   await photo('blue', { id: 'autumn' })
   const { revision, photo: original } = await current()
-  await send('/autumn', 'PATCH', { revision, title: ' ', description: 'New' }, 400)
+  await send('/autumn', 'PATCH', { revision, title: {}, description: 'New' }, 400)
   await send('/autumn', 'PATCH', { revision, title: 'Fall', description: 'New' })
   await send('/autumn/photos/0', 'DELETE', { revision }, 409)
   const [edited] = await get(true)

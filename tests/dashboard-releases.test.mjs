@@ -28,6 +28,7 @@ test('dashboard fingerprint ignores site-only deployments and detects dashboard 
       assert.equal((await dashboardReleaseId(fixture)) !== original, shouldChange, name)
       await writeFile(filename, before)
     }
+    await edit('src/components/DashboardNotifications.vue', (s) => `${s}\n<!-- Notification change -->`, true)
     await edit('src/views/HomeView.vue', (s) => `${s}\n<!-- Storefront change -->`, false)
     await edit('src/components/GlobalHeader.vue', (s) => `${s}\n<!-- Shopping navigation change -->`, false)
     await edit('src/router/index.js', (s) => s.replace("name: 'Home'", "name: 'Storefront'"), false)

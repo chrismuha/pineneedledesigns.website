@@ -73,3 +73,89 @@ test('publishes and appends photos without changing the cover or caption', async
     assert.equal((await sharp(Buffer.from(await response.arrayBuffer())).metadata()).format, 'webp')
   }
 })
+
+test('photo-only stories have unique IDs and accept blank metadata when adding or editing', async t => {
+  const app = express().use(express.json()).use('/dashboard', dashboard)
+  const server = app.listen(0, '127.0.0.1')
+  t.after(() => server.close())
+  await once(server, 'listening')
+  const url = `http://127.0.0.1:${server.address().port}/dashboard/success-stories`
+  const created = []
+  t.mock.method(SuccessStory, 'create', async data => {
+    const record = new SuccessStory(data)
+    await record.validate()
+    created.push(record)
+    return record
+  })
+  const updates = []
+  t.mock.method(SuccessStory, 'updateOne', async (filter, update) => {
+    updates.push(update)
+    if (update.$push) {
+      created[0].pictures.push(update.$push.pictures)
+      await created[0].validate()
+    }
+    return { matchedCount: 1 }
+  })
+  const image = await sharp({ create: { width: 20, height: 30, channels: 3, background: 'blue' } }).png().toBuffer()
+  const upload = async (fields = {}) => {
+    const form = new FormData()
+    for (const [key, value] of Object.entries(fields)) form.set(key, value)
+    form.set('photo', new Blob([image]), 'photo.png')
+    return fetch(url, { method: 'POST', body: form })
+  }
+  assert.equal((await upload()).status, 201)
+  assert.equal((await upload({ title: '  ', description: '', alt: '' })).status, 201)
+  assert.notEqual(created[0].id, created[1].id)
+  assert.equal(created[0].title, '')
+  assert.equal(created[0].description, '')
+  assert.equal(created[0].photoAlt, '')
+  assert.equal((await upload({ id: created[0].id })).status, 201)
+  assert.equal(created[0].pictures[0].alt, '')
+  const edit = await fetch(`${url}/${created[0].id}`, {
+    method: 'PATCH', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ revision: 0, title: '', description: '' }),
+  })
+  assert.equal(edit.status, 200)
+  assert.deepEqual(updates.at(-1).$set, { title: '', description: '' })
+  assert.equal((await upload({ title: 'x'.repeat(121) })).status, 400)
+  assert.equal((await upload({ alt: 'x'.repeat(301) })).status, 400)
+})
+
+test('photo publishing writes text and image together and rejects stale changes', async t => {
+  const app = express().use('/dashboard', dashboard)
+  const server = app.listen(0, '127.0.0.1')
+  t.after(() => server.close())
+  await once(server, 'listening')
+  const url = `http://127.0.0.1:${server.address().port}/dashboard/success-stories`
+  let matched = true
+  const writes = []
+  t.mock.method(SuccessStory, 'updateOne', async (filter, update) => {
+    writes.push({ filter, update })
+    return { matchedCount: matched ? 1 : 0 }
+  })
+  t.mock.method(SuccessStory, 'findOne', () => ({ select: async () => ({ photoData: Buffer.from('old'), pictures: [] }) }))
+  const image = await sharp({ create: { width: 20, height: 30, channels: 3, background: 'blue' } }).png().toBuffer()
+  const publish = (replacement = false) => {
+    const form = new FormData()
+    form.set('title', 'Changed title')
+    form.set('description', '')
+    form.set('revision', '123')
+    form.set('alt', '')
+    if (!replacement) form.set('id', 'wedding')
+    form.set('photo', new Blob([image]), 'photo.png')
+    return fetch(url + (replacement ? '/wedding/photos/0' : ''), { method: replacement ? 'PUT' : 'POST', body: form })
+  }
+  assert.equal((await publish()).status, 201)
+  assert.equal(writes.length, 1)
+  assert.deepEqual(writes[0].update.$set, { title: 'Changed title', description: '' })
+  assert.ok(writes[0].update.$push.pictures.data.length)
+  assert.equal(writes[0].filter.updatedAt.getTime(), 123)
+  assert.equal(writes[0].filter._id, 'wedding')
+  assert.equal((await publish(true)).status, 200)
+  assert.equal(writes.length, 2)
+  assert.equal(writes[1].update.$set.title, 'Changed title')
+  assert.equal(writes[1].update.$set.description, '')
+  assert.ok(writes[1].update.$set.photoData.length)
+  matched = false
+  assert.equal((await publish()).status, 409)
+})

@@ -67,7 +67,13 @@ const request = async (url, options = {}, successMessage = '') => {
 };
 
 const uploadRequest = async (url, method, formData, onProgress, successMessage, retryingExpiredToken = false) => {
-  const token = await getCsrfToken();
+  let token;
+  try {
+    token = await getCsrfToken();
+  } catch (error) {
+    showDashboardToast('The upload could not start. Refresh the page and try again.', { title: 'Upload failed' });
+    throw error;
+  }
   return new Promise((resolve, reject) => {
     const xhr = new XMLHttpRequest();
     xhr.open(method, url);
@@ -97,8 +103,12 @@ const uploadRequest = async (url, method, formData, onProgress, successMessage, 
       showDashboardToast(error.message, { title: 'Upload failed' });
       reject(error);
     });
-    xhr.addEventListener('error', () => reject(new Error('The upload was interrupted. Your local draft is still available; check the connection and retry.')));
-    xhr.addEventListener('abort', () => reject(new Error('The upload was paused. Your local draft is still available to retry.')));
+    const interrupted = (message) => {
+      showDashboardToast(message, { title: 'Upload failed' });
+      reject(new Error(message));
+    };
+    xhr.addEventListener('error', () => interrupted('The upload was interrupted. Your changes are still in the editor; check the connection and retry.'));
+    xhr.addEventListener('abort', () => interrupted('The upload was canceled. Your changes are still in the editor; please try again.'));
     xhr.send(formData);
   });
 };
@@ -107,12 +117,12 @@ export const dashboardApi = {
   getStories: () => request('/api/dashboard/success-stories', { cache: 'no-store' }),
   editStory: (id, details) => request(`/api/dashboard/success-stories/${id}`, {
     method: 'PATCH', body: JSON.stringify(details),
-  }),
-  replaceStoryPhoto: (id, index, body) => uploadRequest(`/api/dashboard/success-stories/${id}/photos/${index}`, 'PUT', body),
+  }, 'Success Story saved successfully.'),
+  replaceStoryPhoto: (id, index, body) => uploadRequest(`/api/dashboard/success-stories/${id}/photos/${index}`, 'PUT', body, undefined, 'Photo and Success Story saved successfully.'),
   deleteStoryPhoto: (id, index, revision) => request(`/api/dashboard/success-stories/${id}/photos/${index}`, {
     method: 'DELETE', body: JSON.stringify({ revision }),
   }),
-  addStoryPhoto: (body) => uploadRequest('/api/dashboard/success-stories', 'POST', body),
+  addStoryPhoto: (body) => uploadRequest('/api/dashboard/success-stories', 'POST', body, undefined, 'Photo uploaded successfully.'),
   getStats: () => request('/api/dashboard/stats'),
   updateNewArrivals: (settings) => request('/api/settings/new-arrivals', {
     method: 'PUT',

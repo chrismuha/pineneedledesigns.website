@@ -39,11 +39,17 @@
 
 - Added Success Stories below booking on the homepage, starting with a large Halloween bridal portrait. The carousel loads its stories and photos from a dedicated MongoDB collection, with previous and next arrows and automatic advance once more stories are added.
 - Corrected a spelling error in the page shown for invalid URLs.
+- Success Stories photo arrows use compact, softly rounded buttons with clear chevrons, hover contrast, and visible keyboard focus.
 
 ### Success Stories
 
 - Dashboard Home lets you preview and publish photos to an existing Success Story or create a new story for the homepage slideshow.
 - Edit Success Story titles and descriptions, replace photos in place or delete them after confirmation. Stories with no photos stay in the dashboard until you add a photo.
+- Photo uploads explain unsupported or oversized files and report unreadable previews before publishing.
+- Publish a photo with the title, story text, and photo description left blank, or choose an existing Success Story to add it there. Empty text stays blank on the homepage.
+- Save applies story text and photo changes together, with one button for new photos, replacements, or text-only edits.
+- Saving a Success Story opens its saved photo on the homepage and pauses the slideshow there; unsuccessful saves keep the editor open.
+- Upload notifications confirm successful Success Story saves, stay visible after returning to the homepage, and report server errors, interrupted uploads, and session failures.
 
 ## November 7, 2026
 

@@ -1,4 +1,5 @@
 import { Router } from 'express';
+import { randomUUID } from 'node:crypto';
 import { mediaSlug } from '../utils/mediaNames.js';
 import multer from 'multer';
 import sharp from 'sharp';
@@ -8,7 +9,7 @@ import { listStories } from './successStories.js';
 
 const router = Router();
 
-const upload = multer({ limits: { fileSize: 12 * 1024 * 1024, fields: 4, fieldSize: 5000, files: 1 } });
+const upload = multer({ limits: { fileSize: 12 * 1024 * 1024, fields: 5, fieldSize: 5000, files: 1 } });
 function readPhoto(req, res, next) {
   upload.single('photo')(req, res, (error) => {
     if (error || !req.file) return res.status(400).json({ error: 'Choose one photo up to 12 MB.' });
@@ -16,10 +17,10 @@ function readPhoto(req, res, next) {
   });
 }
 
-const valid = (text, limit) => typeof text === 'string' && text.trim() && text.length <= limit;
+const valid = (text, limit) => typeof text === 'string' && text.length <= limit;
 
 async function convertPhoto(req, res, next) {
-  if (!valid(req.body.alt, 300)) return res.status(400).json({ error: 'Describe the photo in up to 300 characters.' });
+  if (!valid(req.body.alt ?? '', 300)) return res.status(400).json({ error: 'Keep the photo description within 300 characters.' });
   let photo;
   try {
     const image = sharp(req.file.buffer, { limitInputPixels: 60000000 });
@@ -31,32 +32,50 @@ async function convertPhoto(req, res, next) {
     return res.status(400).json({ error: 'Choose a readable JPEG, PNG or WebP photo up to 60 megapixels.' });
   }
   const { data, info: { width, height } } = photo;
-  req.picture = { data, width, height, alt: req.body.alt.trim() };
+  req.picture = { data, width, height, alt: (req.body.alt ?? '').trim() };
+  next();
+}
+
+// Include supplied story text in the same database write as a photo change.
+function storyDetails(req, res, next) {
+  req.storyDetails = {};
+  for (const [field, limit] of [['title', 120], ['description', 1000]]) {
+    if (req.body[field] === undefined) continue;
+    if (!valid(req.body[field], limit)) {
+      return res.status(400).json({ error: 'Keep the title within 120 characters and the story within 1000 characters.' });
+    }
+    req.storyDetails[field] = req.body[field].trim();
+  }
+  next();
+}
+
+function optionalRevision(req, res, next) {
+  if (req.body.revision !== undefined) return currentStory(req, res, next);
   next();
 }
 
 router.get('/', (_req, res) => listStories(res, true));
 
-router.post('/', readPhoto, convertPhoto, async (req, res) => {
-  const { id = '', title, description } = req.body;
+router.post('/', readPhoto, convertPhoto, storyDetails, optionalRevision, async (req, res) => {
+  const { id = '', title = '', description = '' } = req.body;
   const { data, width, height, alt } = req.picture;
   if (typeof id !== 'string' || (!id && (!valid(title, 120) || !valid(description, 1000)))) {
-    return res.status(400).json({ error: 'Complete the story title and description.' });
+    return res.status(400).json({ error: 'Keep the title within 120 characters and the story within 1000 characters.' });
   }
   if (id) {
     // Reserve space for metadata and keep concurrent additions below MongoDB's document limit.
     const result = await SuccessStory.updateOne({
-      _id: id, published: true, withoutPhoto: { $ne: true },
+      ...req.storyFilter, _id: id, published: true, withoutPhoto: { $ne: true },
       $expr: { $lt: [{ $bsonSize: '$$ROOT' }, 15 * 1024 * 1024 - data.length] },
-    }, { $push: { pictures: { data, width, height, alt } } }, { runValidators: true });
-    if (!result.matchedCount) return res.status(409).json({ error: 'This story is full or unavailable. Choose another story or create one.' });
+    }, { $push: { pictures: { data, width, height, alt } }, $set: req.storyDetails }, { runValidators: true });
+    if (!result.matchedCount) return res.status(409).json({ error: 'This story changed, is full, or is unavailable. Reload stories before publishing again.' });
     return res.status(201).json({ id });
   }
   let slug;
   try {
     slug = mediaSlug(title);
   } catch {
-    return res.status(400).json({ error: 'Include letters or numbers in the story title.' });
+    slug = `success-story-${randomUUID()}`;
   }
   try {
     const story = await SuccessStory.create({
@@ -94,9 +113,9 @@ async function save(req, res, update) {
 }
 
 router.patch('/:id', currentStory, async (req, res) => {
-  const { title, description } = req.body;
+  const { title = '', description = '' } = req.body;
   if (!valid(title, 120) || !valid(description, 1000)) {
-    return res.status(400).json({ error: 'Enter a title and story description.' });
+    return res.status(400).json({ error: 'Keep the title within 120 characters and the story within 1000 characters.' });
   }
   return save(req, res, { $set: { title: title.trim(), description: description.trim() } });
 });
@@ -118,7 +137,7 @@ async function editPhoto(req, res) {
     if (bytes - (old?.length || 0) + picture.data.length > 15 * 1024 * 1024) {
       return res.status(413).json({ error: 'This photo would make the story too large. Choose a smaller image.' });
     }
-    return save(req, res, { $set: index ? { [`pictures.${index - 1}`]: picture } : cover(picture) });
+    return save(req, res, { $set: { ...req.storyDetails, ...(index ? { [`pictures.${index - 1}`]: picture } : cover(picture)) } });
   }
   if (index) return save(req, res, { $pull: { pictures: { _id: story.pictures[index - 1]._id } } });
   if (story.pictures.length) {
@@ -130,7 +149,7 @@ async function editPhoto(req, res) {
   });
 }
 
-router.put('/:id/photos/:index', readPhoto, currentStory, convertPhoto, editPhoto);
+router.put('/:id/photos/:index', readPhoto, currentStory, convertPhoto, storyDetails, editPhoto);
 router.delete('/:id/photos/:index', currentStory, editPhoto);
 
 export default router;

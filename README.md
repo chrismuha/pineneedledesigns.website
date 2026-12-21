@@ -93,9 +93,9 @@ local/GitHub catalog and media backups.
 
 ### Production Catalog
 
-On Dashboard Home, open **Success Stories • Add photos and edit stories**. Select a story or enter a new title and caption. Choose one JPEG, PNG or WebP file up to 12 MB, check the preview, describe the image for screen readers and select **Publish photo to homepage**. Repeat for additional photos. The original cover stays first when you add photos.
+On Dashboard Home, open **Success Stories • Add photos and edit stories**. Choose an existing story under **Add to Success Story**, or leave **Create a new story** selected. Choose one JPEG, PNG or WebP file up to 12 MB, check the preview and select **Save**. Title, story text and the screen-reader photo description are optional; blank fields stay blank on the homepage. Adding a description is helpful for screen readers. Use the same **Save** button for text-only edits or to save text together with an added or replacement photo. After a successful save, the homepage opens at the saved photo with the slideshow paused and a success notification stays visible. Failed uploads show an error notification and keep your work in the editor. Return to Dashboard Home to add another photo. The original cover stays first when you add photos. The form reports unsupported, oversized or unreadable photos. Export HEIC photos as JPEG before selecting them; wait for the preview before publishing.
 
-To edit an existing story, select it, change the title or description and choose **Save story text**. To swap a photo, choose **Replace** beneath it, select the new photo, check the preview, enter its description and choose **Publish replacement**. **Cancel replacement** keeps the original.
+To edit an existing story, select it, change the title or description and choose **Save**. To swap a photo, choose **Replace** beneath it, select the new photo, check the preview, optionally enter its description and choose **Save**. **Cancel replacement** keeps the original.
 
 Choose **Delete** beneath a photo and confirm **Delete photo** to remove it. Removing the cover promotes the next photo. Removing the last photo hides the story from the homepage. Its text stays in the dashboard. Select the hidden story and publish a photo to show it again.
 
