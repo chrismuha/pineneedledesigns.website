@@ -136,8 +136,8 @@ is not committed to the repository.
 ### Daily GitHub catalog and media backup
 
 The `Daily Catalog and Media Backup` GitHub Actions workflow runs once every
-24 hours at 06:00 UTC (2:00 a.m. Eastern daylight time / 1:00 a.m. Eastern
-standard time). It runs independently of both Macs and can also be started
+24 hours at midnight in America/New_York (04:00 UTC during daylight time /
+05:00 UTC during standard time). It runs independently of both Macs and can also be started
 manually from the Actions tab. GitHub can delay scheduled runs.
 
 It reads products and collections, including hidden and sold items, subcollections,
