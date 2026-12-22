@@ -1,6 +1,6 @@
 # Dashboard release notes
 
-Dashboard changes only, newest first. Historical dates come from the recorded source history; no numbered app releases were previously recorded. Unpublished changes use TBD.
+Dashboard changes only, newest first. Historical dates identify recorded source changes, not confirmed deployment dates. Numbered versions were not recorded for these entries. TBD means the release date has not been recorded.
 
 ## TBD
 
@@ -20,6 +20,7 @@ Dashboard updates and a clear history of what changed.
 ### Release notes
 
 - Dashboard Settings includes a discreet Version history link at the bottom, opening a dated release timeline with alphabetized categories and change bullets, plus expandable history.
+- History dates identify recorded source changes; TBD means the release date has not been recorded, rather than confirming deployment status.
 
 ### Success Stories
 

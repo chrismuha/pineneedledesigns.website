@@ -6,7 +6,7 @@ defineProps({ release: { type: Object, required: true } })
 <template>
   <article class="release-entry">
     <p class="release-date">
-      <span v-if="release.date === 'TBD'">TBD · Not yet published</span>
+      <span v-if="release.date === 'TBD'">Release date TBD</span>
       <time v-else :datetime="release.date">{{ formatReleaseDate(release.date) }}</time>
     </p>
     <h3>{{ release.summary }}</h3>

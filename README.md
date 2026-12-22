@@ -489,17 +489,17 @@ Use the discreet **Version history** link at the bottom of **Settings** to view
 What’s New and the expandable dashboard history. The timeline opens only when selected. Categories and bullets are alphabetical; dated entries run newest first.
 The history is reconstructed from documented changes on `main`, grouped by date,
 not from deployment timestamps. No numbered app versions or GitHub releases existed
-when this history was added. Current unpublished changes show **TBD**; set their
-actual release date when they are released, rather than inventing a release date.
+when this history was added. Entries without a recorded release date show **TBD**. This does not establish
+whether their code is deployed. Record release dates only when verified.
 The existing site-wide history remains in `RELEASE_NOTES.md`.
 
 The installed app checks for dashboard client changes, including shared code used
 by the dashboard, theme tokens, icons, the manifest, and notification/worker code.
 Website-only deployments, catalog data edits, media records, backups, and dependency
 metadata alone do not trigger an app update. Server-side and catalog changes are
-served live and do not require an app installation. After the first deployment of
-this fix, existing installations receive one update to adopt the corrected worker;
-subsequent unchanged dashboard deployments keep the same worker bytes.
+served live and do not require an app installation. Existing installations need to adopt the corrected worker before this behavior
+applies; timing depends on browser update checks and the saved update preferences.
+Subsequent unchanged dashboard deployments keep the same worker bytes.
 If an update is available, the existing alert preferences, delay, Later option,
 and Settings install controls still apply. If the app says it is current after a
 website-only deployment, that is expected.

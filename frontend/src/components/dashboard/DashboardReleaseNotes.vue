@@ -29,7 +29,7 @@ const [latest, ...history] = dashboardReleases
       </section>
       <section class="release-history" aria-labelledby="dashboard-release-history">
         <h2 id="dashboard-release-history">Version History</h2>
-        <p class="history-intro">Earlier dashboard changes, newest first. Dates follow the recorded dashboard change history; the app did not previously use numbered releases. Website-only changes are excluded.</p>
+        <p class="history-intro">Earlier dashboard changes, newest first. Dates identify recorded source changes, not confirmed deployment dates. Numbered versions were not recorded for these entries. Website-only changes are excluded.</p>
         <details v-for="release in history" :key="release.date">
           <summary>
             <span><time :datetime="release.date">{{ formatReleaseDate(release.date) }}</time><small>{{ release.summary }}</small></span>

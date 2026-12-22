@@ -5,7 +5,7 @@ import { dashboardReleases, formatReleaseDate } from '../src/data/dashboardRelea
 export const dashboardNotesMarkdown = () => [
   '# Dashboard release notes',
   '',
-  'Dashboard changes only, newest first. Historical dates come from the recorded source history; no numbered app releases were previously recorded. Unpublished changes use TBD.',
+  'Dashboard changes only, newest first. Historical dates identify recorded source changes, not confirmed deployment dates. Numbered versions were not recorded for these entries. TBD means the release date has not been recorded.',
   '',
   ...dashboardReleases.flatMap((release) => [
     `## ${formatReleaseDate(release.date)}`, '', release.summary, '',

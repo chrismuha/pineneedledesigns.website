@@ -5,7 +5,7 @@ export const dashboardReleases = [
   {
     date: 'TBD',
     summary: 'Dashboard updates and a clear history of what changed.',
-    sources: [],
+    sources: ['7e0f926', 'e8aa219', '24fb444', 'c6da375', '47e8448'],
     categories: [
       { title: 'App updates', icon: 'bi-arrow-repeat', bullets: [
         'App update prompts now follow changes to the dashboard and its shared app code, instead of appearing after every website deployment.',
@@ -18,6 +18,7 @@ export const dashboardReleases = [
       ] },
       { title: 'Release notes', icon: 'bi-clock-history', bullets: [
         'Dashboard Settings includes a discreet Version history link at the bottom, opening a dated release timeline with alphabetized categories and change bullets, plus expandable history.',
+        'History dates identify recorded source changes; TBD means the release date has not been recorded, rather than confirming deployment status.',
       ] },
       { title: 'Success Stories', icon: 'bi-images', bullets: [
         'Dashboard Home lets you preview and publish photos to an existing Success Story or create a new story for the homepage slideshow.',

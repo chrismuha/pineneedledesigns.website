@@ -34,10 +34,11 @@
 ### Release notes
 
 - Dashboard Settings includes a discreet Version history link at the bottom, opening a dated release timeline with alphabetized categories and change bullets, plus expandable history.
+- History dates identify recorded source changes; TBD means the release date has not been recorded, rather than confirming deployment status.
 
 ### Storefront
 
-- Added Success Stories below booking on the homepage, starting with a large Halloween bridal portrait. The carousel loads its stories and photos from a dedicated MongoDB collection, with previous and next arrows and automatic advance once more stories are added.
+- Added Success Stories below booking on the homepage, starting with a large Halloween bridal portrait. The carousel loads its stories and photos from a dedicated MongoDB collection, with previous and next arrows and automatic advance when more than one photo is available, including multiple photos in one story.
 - Corrected a spelling error in the page shown for invalid URLs.
 - Success Stories photo arrows use compact, softly rounded buttons with clear chevrons, hover contrast, and visible keyboard focus.
 
@@ -53,8 +54,8 @@
 
 ## November 7, 2026
 
-- Item-gallery arrows now sit within 6px of the product-card edges, with responsive
-  spacing and 44px minimum buttons on narrow phones. Navigation dots follow the photo.
+- Item-gallery arrows now sit within 4.5pt of the product-card edges, with responsive
+  spacing and 33pt minimum buttons on narrow phones. Navigation dots follow the photo.
 - Improved narrow-screen collection headings, grid sizing, long product text, option
   selectors, and cart controls to reduce crowding and horizontal overflow.
 
