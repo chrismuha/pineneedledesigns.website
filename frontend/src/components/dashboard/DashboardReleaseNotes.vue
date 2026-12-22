@@ -8,15 +8,11 @@ const [latest, ...history] = dashboardReleases
 </script>
 
 <template>
-  <section class="release-notes-link">
-    <div>
-      <strong>What’s New</strong>
-      <p>See what changed in the dashboard and browse earlier releases.</p>
-    </div>
-    <button type="button" class="btn-outline" @click="dialog.showModal()">
-      <i class="bi bi-clock-history" aria-hidden="true"></i> Release notes
+  <div class="release-notes-link">
+    <button type="button" aria-haspopup="dialog" @click="dialog.showModal()">
+      <i class="bi bi-clock-history" aria-hidden="true"></i> Version history
     </button>
-  </section>
+  </div>
   <dialog ref="dialog" class="release-notes-dialog" aria-labelledby="dashboard-release-title">
     <header>
       <div>
@@ -47,9 +43,9 @@ const [latest, ...history] = dashboardReleases
 </template>
 
 <style scoped>
-.release-notes-link { display: flex; justify-content: space-between; align-items: center; gap: 18px; margin-bottom: 24px; padding: 20px; border: 1px solid var(--dashboard-settings-settings-card-border); border-radius: 16px; background: var(--dashboard-settings-settings-card-surface); color: var(--dashboard-settings-section-heading-h2-text); }
-.release-notes-link p { margin: 4px 0 0; color: var(--dashboard-settings-settings-heading-p-text); line-height: 1.5; }
-.release-notes-link button { min-height: 48px; flex-shrink: 0; }
+.release-notes-link { display: flex; justify-content: flex-end; margin-top: 12px; }
+.release-notes-link button { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 4px; border: 0; border-radius: 4px; background: transparent; color: var(--dashboard-settings-settings-heading-p-text); font: inherit; font-size: 10.5pt; cursor: pointer; }
+.release-notes-link button:hover { color: var(--dashboard-settings-section-heading-h2-text); text-decoration: underline; text-underline-offset: 3px; }
 .release-notes-dialog { --notes-surface: var(--dashboard-settings-settings-card-surface); --notes-ink: var(--dashboard-settings-section-heading-h2-text); --notes-muted: var(--dashboard-settings-settings-heading-p-text); --notes-border: var(--dashboard-settings-settings-card-border); --notes-accent: var(--dashboard-primary-action-color); width: min(760px, calc(100vw - 24px)); max-height: min(90dvh, 960px); padding: 0; border: 1px solid var(--notes-border); border-radius: 20px; background: var(--notes-surface); color: var(--notes-ink); box-shadow: 0 24px 70px var(--app-update-dialog-shadow); overflow: hidden; }
 .release-notes-dialog[open] { display: flex; flex-direction: column; }
 .release-notes-dialog::backdrop { background: rgba(0, 0, 0, .5); }
@@ -72,7 +68,6 @@ footer { display: flex; justify-content: flex-end; padding: 16px 24px; border-to
 footer button { min-width: 110px; min-height: 48px; }
 button:focus-visible, summary:focus-visible, .notes-content:focus-visible { outline: 3px solid var(--notes-accent); outline-offset: -3px; }
 @media (max-width: 520px) {
-  .release-notes-link { align-items: stretch; flex-direction: column; }
   header, .notes-content { padding: 18px; }
   .latest-release { padding-left: 14px; }
 }

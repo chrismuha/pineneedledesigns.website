@@ -19,7 +19,7 @@ Dashboard updates and a clear history of what changed.
 
 ### Release notes
 
-- Dashboard Settings now includes a dated release timeline with alphabetized categories and change bullets, plus expandable history.
+- Dashboard Settings includes a discreet Version history link at the bottom, opening a dated release timeline with alphabetized categories and change bullets, plus expandable history.
 
 ### Success Stories
 

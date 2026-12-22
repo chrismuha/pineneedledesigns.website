@@ -17,7 +17,7 @@ export const dashboardReleases = [
         'Reloading or closing an unfinished item shows a browser warning when supported, helping protect unsaved work.',
       ] },
       { title: 'Release notes', icon: 'bi-clock-history', bullets: [
-        'Dashboard Settings now includes a dated release timeline with alphabetized categories and change bullets, plus expandable history.',
+        'Dashboard Settings includes a discreet Version history link at the bottom, opening a dated release timeline with alphabetized categories and change bullets, plus expandable history.',
       ] },
       { title: 'Success Stories', icon: 'bi-images', bullets: [
         'Dashboard Home lets you preview and publish photos to an existing Success Story or create a new story for the homepage slideshow.',

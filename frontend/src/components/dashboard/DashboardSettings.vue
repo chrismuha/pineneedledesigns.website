@@ -281,7 +281,6 @@ onBeforeUnmount(() => {
         <p>Manage checkout and dashboard preferences.</p>
       </div>
     </div>
-    <DashboardReleaseNotes />
     <DashboardNewArrivals />
     <p v-if="loading" class="status-text">Loading settings...</p>
     <section v-else class="settings-card">
@@ -485,6 +484,7 @@ onBeforeUnmount(() => {
         </button>
       </div>
     </section>
+    <DashboardReleaseNotes />
   </div>
 </template>
 

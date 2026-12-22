@@ -485,8 +485,8 @@ sub-collection does not override the item or parent collection's own setting.
 
 ### Dashboard updates and release timeline
 
-Open **Settings → Release notes** to view What’s New and the expandable dashboard
-history. Categories and bullets are alphabetical; dated entries run newest first.
+Use the discreet **Version history** link at the bottom of **Settings** to view
+What’s New and the expandable dashboard history. The timeline opens only when selected. Categories and bullets are alphabetical; dated entries run newest first.
 The history is reconstructed from documented changes on `main`, grouped by date,
 not from deployment timestamps. No numbered app versions or GitHub releases existed
 when this history was added. Current unpublished changes show **TBD**; set their
