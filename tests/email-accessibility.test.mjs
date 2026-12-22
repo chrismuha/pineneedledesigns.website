@@ -26,7 +26,7 @@ test('outage, recovery and monitor confirmation payloads retain text and accessi
     assert.match(payload.html, /FAILED/);
     assert.match(payload.html, /OK/);
     assert.match(payload.html, /&lt;script&gt;/);
-    assert.doesNotMatch(payload.html, /<script>/);
+    assert.doesNotMatch(payload.html, /<script\b/i);
     assert.match(payload.text, /\/api\/health/);
   }
 });
@@ -72,4 +72,14 @@ test('backend sender adds HTML to booking and backup mail for the Resend transpo
   assert.match(payload.html, /font-size:16.5pt/);
   assert.match(payload.html, /<strong>Name:<\/strong> A &amp; B/);
   assert.equal(payload.text, 'Name: A & B\nAmount: $25');
+});
+
+// These are escaping assertions, never a replacement HTML sanitizer.
+test('text email escaping retains mixed-case tags as visible text', () => {
+  for (const text of ['<SCRIPT>text</SCRIPT>', '<ScRiPt src="example.invalid"></ScRiPt>', '<script data-note="sample">text</script>']) {
+    const html = textEmailHtml('Escaping', text);
+    assert.doesNotMatch(html, /<script\b/i);
+    assert.ok(html.includes('&lt;'));
+    assert.ok(html.includes('&gt;'));
+  }
 });
