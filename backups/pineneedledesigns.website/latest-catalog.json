@@ -3510,7 +3510,7 @@
       "name": "Upcycled Logo",
       "showWhenEmpty": false,
       "sortOrder": 19,
-      "updatedAt": "2026-11-11T14:47:44.631Z"
+      "updatedAt": "2026-12-22T13:25:29.684Z"
     },
     {
       "_id": "6a4ffc98f950512905f2316a",
@@ -3946,7 +3946,7 @@
       "fallbackShippingCost": 5,
       "freeShippingEnabled": true,
       "freeShippingMinimum": 28,
-      "updatedAt": "2026-12-22T11:24:13.669Z",
+      "updatedAt": "2026-12-23T09:29:15.411Z",
       "toastTimeoutSeconds": 6,
       "seasonalAssignmentsInitialized": true,
       "clearanceCollectionInitialized": true,
@@ -4076,6 +4076,46 @@
       "startedAt": "2026-12-13T00:06:01.810Z",
       "status": "completed",
       "completedAt": "2026-12-13T00:06:01.827Z"
+    },
+    {
+      "_id": "6b2a7a433f0a1a99f0a09537",
+      "type": "catalog-updated",
+      "targets": [
+        {
+          "key": "collections:6a4ffc8cf950512905f2315a",
+          "name": "Upcycled Logo"
+        }
+      ],
+      "changes": {
+        "hidden": {
+          "before": false,
+          "after": true
+        }
+      },
+      "reason": "Collection updated",
+      "startedAt": "2026-12-22T13:25:23.928Z",
+      "status": "completed",
+      "completedAt": "2026-12-22T13:25:23.960Z"
+    },
+    {
+      "_id": "6b2a7a493f0a1a99f0a09538",
+      "type": "catalog-updated",
+      "targets": [
+        {
+          "key": "collections:6a4ffc8cf950512905f2315a",
+          "name": "Upcycled Logo"
+        }
+      ],
+      "changes": {
+        "hidden": {
+          "before": true,
+          "after": false
+        }
+      },
+      "reason": "Collection updated",
+      "startedAt": "2026-12-22T13:25:29.673Z",
+      "status": "completed",
+      "completedAt": "2026-12-22T13:25:29.697Z"
     }
   ],
   "_mediaFiles": [
