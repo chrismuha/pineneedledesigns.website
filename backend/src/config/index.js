@@ -16,15 +16,18 @@ const captureProcessEnv = () => {
 };
 
 const loadEnvFiles = () => {
-  // Host-injected values (PM2, systemd, GitHub Actions) always win.
+  // Host-injected values (PM2, systemd, GitHub Actions) win for most settings.
   const hostEnv = captureProcessEnv();
 
-  // backend/.env is the single source of truth for MONGODB_URI and server secrets.
-  dotenv.config({ path: path.join(backendDir, '.env') });
+  // Host settings win except MONGODB_URI, which is authoritative in backend/.env.
+  const backendEnv = dotenv.config({ path: path.join(backendDir, '.env') });
   // Root .env may supply shared dev defaults (Clover, VAPID) without duplicating Mongo credentials.
   dotenv.config({ path: path.join(rootDir, '.env'), override: false });
 
   Object.assign(process.env, hostEnv);
+  if (backendEnv.parsed?.MONGODB_URI) {
+    process.env.MONGODB_URI = backendEnv.parsed.MONGODB_URI;
+  }
 };
 
 loadEnvFiles();
