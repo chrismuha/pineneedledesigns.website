@@ -1,0 +1,41 @@
+{
+  "_id": "6a50404df950512905f2319b",
+  "legacyId": 17,
+  "__v": 0,
+  "bagTypes": [],
+  "collectionId": "6a504049f950512905f23196",
+  "color": "",
+  "createdAt": "2026-07-10T00:43:57.330Z",
+  "customProperties": [],
+  "description": "Upcycled leather in the USA. Convenient back zipper pocket. Great for a day at the rodeo or horse show! You decide.",
+  "filters": [
+    "Fanny Packs"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "Made by jGypsie",
+  "meta": [
+    "Price: $99",
+    "Free shipping"
+  ],
+  "name": "Leather Fanny Pack with Fringe",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
+  "photos": [
+    "/images/upcycled-collaboration/leather-fanny-pack/leather-fanny-pack1-1.webp",
+    "/images/upcycled-collaboration/leather-fanny-pack/leather-fanny-pack1-2.webp",
+    "/images/upcycled-collaboration/leather-fanny-pack/leather-fanny-pack1-3.webp"
+  ],
+  "price": 99,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 1,
+  "subCollectionId": "6a50404bf950512905f23198",
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [],
+  "videos": [],
+  "hidden": false
+}

@@ -1,0 +1,78 @@
+{
+  "_id": "6a504040f950512905f2318a",
+  "legacyId": 11,
+  "__v": 0,
+  "bagTypes": [],
+  "collectionId": "6a504039f950512905f23182",
+  "color": "",
+  "createdAt": "2026-07-10T00:43:44.404Z",
+  "customProperties": [
+    {
+      "name": "Style",
+      "required": false,
+      "options": [
+        "Bling",
+        "No Bling"
+      ]
+    },
+    {
+      "name": "Size",
+      "required": false,
+      "options": [
+        "Small",
+        "Medium",
+        "Large",
+        "XL",
+        "2X",
+        "3X"
+      ]
+    },
+    {
+      "name": "Color",
+      "required": false,
+      "options": [
+        "White",
+        "Peach",
+        "Pink",
+        "Sand",
+        "Natural"
+      ]
+    }
+  ],
+  "description": "Blinged out T-Shirt.",
+  "filters": [
+    "T-Shirts"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $38",
+    "Sizes: S-3X",
+    "Comes in white, peach, pink, sand, and natural.",
+    "Free shipping"
+  ],
+  "name": "Guts, Grit And Lipstick Blinged Out T-Shirt",
+  "noBlingDescription": "T-Shirt.",
+  "noBlingPrice": 28,
+  "optionPlaceholders": {
+    "Style": "Select style",
+    "Size": "Select size",
+    "Color": "Select color"
+  },
+  "outOfStock": false,
+  "photos": [
+    "/images/shirts/guts-grit-lipstick/guts-grit-lipstick1.webp"
+  ],
+  "price": 38,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 5,
+  "subCollectionId": "6a50403af950512905f23183",
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [],
+  "videos": [],
+  "hidden": false
+}

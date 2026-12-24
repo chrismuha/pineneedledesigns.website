@@ -1,0 +1,44 @@
+{
+  "_id": "6a504043f950512905f2318e",
+  "legacyId": 32,
+  "__v": 0,
+  "bagTypes": [],
+  "collectionId": "6a504043f950512905f2318d",
+  "color": "",
+  "createdAt": "2026-07-10T00:43:47.693Z",
+  "customProperties": [],
+  "description": "Stiletto block heel for a dressy look. Back zipper closure for easy wear.",
+  "filters": [
+    "Shoes"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $129",
+    "Size: 9.5",
+    "Color: Blush Satin",
+    "Ankle strap and toe band",
+    "Free shipping"
+  ],
+  "name": "Betsey Johnson Blush Satin Heels",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": true,
+  "photos": [
+    "/images/shoes/blush-satin-heels.webp"
+  ],
+  "price": 129,
+  "shippingCost": 0,
+  "shoeTypes": [
+    "Satin Heels"
+  ],
+  "size": "",
+  "sortOrder": 0,
+  "subCollectionId": null,
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [],
+  "videos": [],
+  "hidden": false
+}

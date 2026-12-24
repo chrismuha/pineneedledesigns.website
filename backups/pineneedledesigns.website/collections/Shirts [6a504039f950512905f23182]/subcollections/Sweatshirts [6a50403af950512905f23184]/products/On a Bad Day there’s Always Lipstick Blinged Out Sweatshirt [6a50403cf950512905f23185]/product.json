@@ -1,0 +1,82 @@
+{
+  "_id": "6a50403cf950512905f23185",
+  "legacyId": 6,
+  "__v": 0,
+  "bagTypes": [],
+  "collectionId": "6a504039f950512905f23182",
+  "color": "",
+  "createdAt": "2026-07-10T00:43:39.560Z",
+  "customProperties": [
+    {
+      "name": "Style",
+      "required": false,
+      "options": [
+        "Bling",
+        "No Bling"
+      ]
+    },
+    {
+      "name": "Size",
+      "required": false,
+      "options": [
+        "Small",
+        "Medium",
+        "Large",
+        "XL",
+        "2X",
+        "3X"
+      ]
+    },
+    {
+      "name": "Color",
+      "required": false,
+      "options": [
+        "Peach",
+        "Natural",
+        "Grey",
+        "Sand",
+        "White"
+      ]
+    }
+  ],
+  "description": "WENDE's CHOICE! On a Bad Day There's ALWAYS Lipstick! Blinged Out sweatshirt. Comes in Peach, Natural, Grey, Sand, and White.",
+  "filters": [
+    "Sweatshirts"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $58",
+    "Available in Peach, Natural, Grey, Sand, and White.",
+    "Free shipping"
+  ],
+  "name": "On a Bad Day there\u2019s Always Lipstick Blinged Out Sweatshirt",
+  "noBlingDescription": "WENDE's CHOICE! On a Bad Day There's ALWAYS Lipstick! Sweatshirt. Comes in Peach, Natural, Grey, Sand, and White.",
+  "noBlingPrice": 28,
+  "optionPlaceholders": {
+    "Style": "Select style",
+    "Size": "Select size",
+    "Color": "Select color"
+  },
+  "outOfStock": false,
+  "photos": [
+    "/images/shirts/wende-choice-blinged-out-sweatshirt/wende-choice-blinged-out-sweatshirt-1a.webp",
+    "/images/shirts/wende-choice-blinged-out-sweatshirt/wende-choice-blinged-out-sweatshirt-1b.webp"
+  ],
+  "price": 58,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 0,
+  "subCollectionId": "6a50403af950512905f23184",
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [
+    "/images/video-posters/shirts/wende-choice-blinged-out-sweatshirt/wende-choice-blinged-out-sweatshirt.webp"
+  ],
+  "videos": [
+    "/videos/shirts/wende-choice-blinged-out-sweatshirt/wende-choice.webm"
+  ],
+  "hidden": false
+}

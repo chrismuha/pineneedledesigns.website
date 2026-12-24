@@ -1,0 +1,43 @@
+{
+  "_id": "6a50405af950512905f231ad",
+  "legacyId": 31,
+  "__v": 0,
+  "bagTypes": [],
+  "collectionId": "6a504050f950512905f2319e",
+  "color": "",
+  "createdAt": "2026-07-10T00:44:10.611Z",
+  "customProperties": [],
+  "description": "Upcycled LV Mini Flask Bag Charm.",
+  "filters": [
+    "Accessories"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $46",
+    "Size: 2\" x 2\"",
+    "Free shipping"
+  ],
+  "name": "Upcycled LV Mini Flask Bag Charm",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
+  "photos": [
+    "/images/upcycled-lv-mini-flask-bag-charm/upcycled-lv-mini-flask-bag-charm1.webp",
+    "/images/upcycled-lv-mini-flask-bag-charm/upcycled-lv-mini-flask-bag-charm2.webp",
+    "/images/upcycled-lv-mini-flask-bag-charm/upcycled-lv-mini-flask-bag-charm3.webp",
+    "/images/upcycled-lv-mini-flask-bag-charm/upcycled-lv-mini-flask-bag-charm4.webp"
+  ],
+  "price": 46,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 11,
+  "subCollectionId": "6a504050f950512905f2319f",
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [],
+  "videos": [],
+  "hidden": false
+}

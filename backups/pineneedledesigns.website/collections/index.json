@@ -1,10 +1,296 @@
 {
   "collections": [
     {
-      "id": "6a4ecd53d2495416badfd5a4",
+      "id": "6a50402537442d567dc6c688",
       "name": "Uncategorized",
-      "folder": "collections/Uncategorized [6a4ecd53d2495416badfd5a4]"
+      "folder": "collections/Uncategorized [6a50402537442d567dc6c688]"
+    },
+    {
+      "id": "6a50402df950512905f23170",
+      "name": "Adirondack Bridal Collection",
+      "folder": "collections/Adirondack Bridal Collection [6a50402df950512905f23170]"
+    },
+    {
+      "id": "6a50402df950512905f23171",
+      "name": "Adirondack Chic",
+      "folder": "collections/Adirondack Chic [6a50402df950512905f23171]"
+    },
+    {
+      "id": "6a50402ff950512905f23173",
+      "name": "Boot Bands",
+      "folder": "collections/Boot Bands [6a50402ff950512905f23173]"
+    },
+    {
+      "id": "6a504030f950512905f23174",
+      "name": "Bracelets",
+      "folder": "collections/Bracelets [6a504030f950512905f23174]"
+    },
+    {
+      "id": "6a504030f950512905f23175",
+      "name": "Chic Jewelry",
+      "folder": "collections/Chic Jewelry [6a504030f950512905f23175]"
+    },
+    {
+      "id": "6a504031f950512905f23176",
+      "name": "Cuffs",
+      "folder": "collections/Cuffs [6a504031f950512905f23176]"
+    },
+    {
+      "id": "6a504032f950512905f23177",
+      "name": "Earrings",
+      "folder": "collections/Earrings [6a504032f950512905f23177]"
+    },
+    {
+      "id": "6a504033f950512905f23179",
+      "name": "Hat Bands",
+      "folder": "collections/Hat Bands [6a504033f950512905f23179]"
+    },
+    {
+      "id": "6a504034f950512905f2317a",
+      "name": "Jackets",
+      "folder": "collections/Jackets [6a504034f950512905f2317a]"
+    },
+    {
+      "id": "6a504036f950512905f2317e",
+      "name": "Jeans",
+      "folder": "collections/Jeans [6a504036f950512905f2317e]"
+    },
+    {
+      "id": "6a504037f950512905f2317f",
+      "name": "Limited-Time Collection",
+      "folder": "collections/Limited-Time Collection [6a504037f950512905f2317f]"
+    },
+    {
+      "id": "6a504038f950512905f23180",
+      "name": "Necklaces",
+      "folder": "collections/Necklaces [6a504038f950512905f23180]"
+    },
+    {
+      "id": "6a504038f950512905f23181",
+      "name": "The Pooch Smooches Collection",
+      "folder": "collections/The Pooch Smooches Collection [6a504038f950512905f23181]"
+    },
+    {
+      "id": "6a504039f950512905f23182",
+      "name": "Shirts",
+      "folder": "collections/Shirts [6a504039f950512905f23182]"
+    },
+    {
+      "id": "6a504042f950512905f2318c",
+      "name": "Purses",
+      "folder": "collections/Purses [6a504042f950512905f2318c]"
+    },
+    {
+      "id": "6a504043f950512905f2318d",
+      "name": "Shoes",
+      "folder": "collections/Shoes [6a504043f950512905f2318d]"
+    },
+    {
+      "id": "6a504044f950512905f2318f",
+      "name": "Shorts",
+      "folder": "collections/Shorts [6a504044f950512905f2318f]"
+    },
+    {
+      "id": "6a504045f950512905f23190",
+      "name": "Denim & Lace",
+      "folder": "collections/Denim & Lace [6a504045f950512905f23190]"
+    },
+    {
+      "id": "6a504049f950512905f23196",
+      "name": "Upcycled Collaboration",
+      "folder": "collections/Upcycled Collaboration [6a504049f950512905f23196]"
+    },
+    {
+      "id": "6a504050f950512905f2319e",
+      "name": "Upcycled Logo",
+      "folder": "collections/Upcycled Logo [6a504050f950512905f2319e]"
+    },
+    {
+      "id": "6a50405bf950512905f231ae",
+      "name": "Upcycled Denim",
+      "folder": "collections/Upcycled Denim [6a50405bf950512905f231ae]"
+    },
+    {
+      "id": "6a50405cf950512905f231af",
+      "name": "Vests",
+      "folder": "collections/Vests [6a50405cf950512905f231af]"
+    },
+    {
+      "id": "6b2d29e2764c196f13b2d645",
+      "name": "Seasonal",
+      "folder": "collections/Seasonal [6b2d29e2764c196f13b2d645]"
+    },
+    {
+      "id": "6b2d29e5764c196f13b2d64b",
+      "name": "Clearance",
+      "folder": "collections/Clearance [6b2d29e5764c196f13b2d64b]"
+    },
+    {
+      "id": "6b2d29e5764c196f13b2d64c",
+      "name": "Holiday",
+      "folder": "collections/Holiday [6b2d29e5764c196f13b2d64c]"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "6a50402ef950512905f23172",
+      "name": "Turquoise and White Leather Speedy Bag",
+      "folder": "collections/Adirondack Chic [6a50402df950512905f23171]/products/Turquoise and White Leather Speedy Bag [6a50402ef950512905f23172]"
+    },
+    {
+      "id": "6a504032f950512905f23178",
+      "name": "Red Flower",
+      "folder": "collections/Earrings [6a504032f950512905f23177]/products/Red Flower [6a504032f950512905f23178]"
+    },
+    {
+      "id": "6a504034f950512905f2317b",
+      "name": "America She's Beautiful",
+      "folder": "collections/Jackets [6a504034f950512905f2317a]/products/America She's Beautiful [6a504034f950512905f2317b]"
+    },
+    {
+      "id": "6a504035f950512905f2317c",
+      "name": "Ruby Lee",
+      "folder": "collections/Jackets [6a504034f950512905f2317a]/products/Ruby Lee [6a504035f950512905f2317c]"
+    },
+    {
+      "id": "6a504036f950512905f2317d",
+      "name": "Carmen",
+      "folder": "collections/Jackets [6a504034f950512905f2317a]/products/Carmen [6a504036f950512905f2317d]"
+    },
+    {
+      "id": "6a50403cf950512905f23185",
+      "name": "On a Bad Day there\u2019s Always Lipstick Blinged Out Sweatshirt",
+      "folder": "collections/Shirts [6a504039f950512905f23182]/subcollections/Sweatshirts [6a50403af950512905f23184]/products/On a Bad Day there\u2019s Always Lipstick Blinged Out Sweatshirt [6a50403cf950512905f23185]"
+    },
+    {
+      "id": "6a50403df950512905f23186",
+      "name": "Turquoise Chic Blinged Out T-Shirt",
+      "folder": "collections/Shirts [6a504039f950512905f23182]/subcollections/T-Shirts [6a50403af950512905f23183]/products/Turquoise Chic Blinged Out T-Shirt [6a50403df950512905f23186]"
+    },
+    {
+      "id": "6a50403ef950512905f23187",
+      "name": "On a Bad Day there\u2019s Always Lipstick Blinged Out T-Shirt",
+      "folder": "collections/Shirts [6a504039f950512905f23182]/subcollections/T-Shirts [6a50403af950512905f23183]/products/On a Bad Day there\u2019s Always Lipstick Blinged Out T-Shirt [6a50403ef950512905f23187]"
+    },
+    {
+      "id": "6a50403ef950512905f23188",
+      "name": "Don't Burst My Bubble Blinged Out T-Shirt",
+      "folder": "collections/Shirts [6a504039f950512905f23182]/subcollections/T-Shirts [6a50403af950512905f23183]/products/Don't Burst My Bubble Blinged Out T-Shirt [6a50403ef950512905f23188]"
+    },
+    {
+      "id": "6a50403ff950512905f23189",
+      "name": "Cowgirl Concert Goer T-Shirt",
+      "folder": "collections/Shirts [6a504039f950512905f23182]/subcollections/T-Shirts [6a50403af950512905f23183]/products/Cowgirl Concert Goer T-Shirt [6a50403ff950512905f23189]"
+    },
+    {
+      "id": "6a504040f950512905f2318a",
+      "name": "Guts, Grit And Lipstick Blinged Out T-Shirt",
+      "folder": "collections/Shirts [6a504039f950512905f23182]/subcollections/T-Shirts [6a50403af950512905f23183]/products/Guts, Grit And Lipstick Blinged Out T-Shirt [6a504040f950512905f2318a]"
+    },
+    {
+      "id": "6a504041f950512905f2318b",
+      "name": "Happy Girls are the PRETTIEST! Blinged Out T-Shirt",
+      "folder": "collections/Shirts [6a504039f950512905f23182]/subcollections/T-Shirts [6a50403af950512905f23183]/products/Happy Girls are the PRETTIEST! Blinged Out T-Shirt [6a504041f950512905f2318b]"
+    },
+    {
+      "id": "6a504043f950512905f2318e",
+      "name": "Betsey Johnson Blush Satin Heels",
+      "folder": "collections/Shoes [6a504043f950512905f2318d]/products/Betsey Johnson Blush Satin Heels [6a504043f950512905f2318e]"
+    },
+    {
+      "id": "6a504047f950512905f23193",
+      "name": "The Crowned Hare Vest",
+      "folder": "collections/Denim & Lace [6a504045f950512905f23190]/subcollections/Vests [6a504045f950512905f23191]/products/The Crowned Hare Vest [6a504047f950512905f23193]"
+    },
+    {
+      "id": "6a504048f950512905f23194",
+      "name": "Brandi Bracelet",
+      "folder": "collections/Denim & Lace [6a504045f950512905f23190]/subcollections/Bracelets [6a504046f950512905f23192]/products/Brandi Bracelet [6a504048f950512905f23194]"
+    },
+    {
+      "id": "6a504049f950512905f23195",
+      "name": "Adeline Bracelet",
+      "folder": "collections/Denim & Lace [6a504045f950512905f23190]/subcollections/Bracelets [6a504046f950512905f23192]/products/Adeline Bracelet [6a504049f950512905f23195]"
+    },
+    {
+      "id": "6a50404cf950512905f2319a",
+      "name": "Adirondack Chic Leather and Cowhide Overnight Duffel Bag",
+      "folder": "collections/Upcycled Collaboration [6a504049f950512905f23196]/subcollections/Bags [6a50404af950512905f23197]/products/Adirondack Chic Leather and Cowhide Overnight Duffel Bag [6a50404cf950512905f2319a]"
+    },
+    {
+      "id": "6a50404df950512905f2319b",
+      "name": "Leather Fanny Pack with Fringe",
+      "folder": "collections/Upcycled Collaboration [6a504049f950512905f23196]/subcollections/Fanny Packs [6a50404bf950512905f23198]/products/Leather Fanny Pack with Fringe [6a50404df950512905f2319b]"
+    },
+    {
+      "id": "6a50404ef950512905f2319c",
+      "name": "Cowhide Leather Checkered Wallet Wristlet",
+      "folder": "collections/Upcycled Collaboration [6a504049f950512905f23196]/subcollections/Wallets [6a50404bf950512905f23199]/products/Cowhide Leather Checkered Wallet Wristlet [6a50404ef950512905f2319c]"
+    },
+    {
+      "id": "6a50404ff950512905f2319d",
+      "name": "Pink Tooled Leather Speedy Bag",
+      "folder": "collections/Upcycled Collaboration [6a504049f950512905f23196]/subcollections/Bags [6a50404af950512905f23197]/products/Pink Tooled Leather Speedy Bag [6a50404ff950512905f2319d]"
+    },
+    {
+      "id": "6a504052f950512905f231a2",
+      "name": "Upcycled LOGO Barrette",
+      "folder": "collections/Upcycled Logo [6a504050f950512905f2319e]/subcollections/Accessories [6a504052f950512905f231a1]/products/Upcycled LOGO Barrette [6a504052f950512905f231a2]"
+    },
+    {
+      "id": "6a504053f950512905f231a3",
+      "name": "Upcycled LV Canvas Pack",
+      "folder": "collections/Upcycled Logo [6a504050f950512905f2319e]/subcollections/Bags [6a504050f950512905f2319f]/products/Upcycled LV Canvas Pack [6a504053f950512905f231a3]"
+    },
+    {
+      "id": "6a504054f950512905f231a4",
+      "name": "Upcycled LV Tooled Wristlet or Makeup Bag",
+      "folder": "collections/Upcycled Logo [6a504050f950512905f2319e]/subcollections/Bags [6a504050f950512905f2319f]/products/Upcycled LV Tooled Wristlet or Makeup Bag [6a504054f950512905f231a4]"
+    },
+    {
+      "id": "6a504054f950512905f231a5",
+      "name": "The LV Cowhide Leather Fringe Western (or Adirondack) Crossbody Bag",
+      "folder": "collections/Upcycled Logo [6a504050f950512905f2319e]/subcollections/Bags [6a504050f950512905f2319f]/products/The LV Cowhide Leather Fringe Western (or Adirondack) Crossbody Bag [6a504054f950512905f231a5]"
+    },
+    {
+      "id": "6a504055f950512905f231a6",
+      "name": "Upcycled Black Suede and Brown Tooled Leather Backpack",
+      "folder": "collections/Upcycled Logo [6a504050f950512905f2319e]/subcollections/Bags [6a504050f950512905f2319f]/products/Upcycled Black Suede and Brown Tooled Leather Backpack [6a504055f950512905f231a6]"
+    },
+    {
+      "id": "6a504056f950512905f231a7",
+      "name": "Cowhide Lv Faux Leather Shoulder Bag",
+      "folder": "collections/Upcycled Logo [6a504050f950512905f2319e]/subcollections/Bags [6a504050f950512905f2319f]/products/Cowhide Lv Faux Leather Shoulder Bag [6a504056f950512905f231a7]"
+    },
+    {
+      "id": "6a504057f950512905f231a8",
+      "name": "Upcycled LV Logo Bag",
+      "folder": "collections/Upcycled Logo [6a504050f950512905f2319e]/subcollections/Bags [6a504050f950512905f2319f]/products/Upcycled LV Logo Bag [6a504057f950512905f231a8]"
+    },
+    {
+      "id": "6a504057f950512905f231a9",
+      "name": "The Weekender Tote Bag",
+      "folder": "collections/Upcycled Logo [6a504050f950512905f2319e]/subcollections/Bags [6a504050f950512905f2319f]/products/The Weekender Tote Bag [6a504057f950512905f231a9]"
+    },
+    {
+      "id": "6a504058f950512905f231aa",
+      "name": "LV Upcycled Cowhide Leather Bag",
+      "folder": "collections/Upcycled Logo [6a504050f950512905f2319e]/subcollections/Bags [6a504050f950512905f2319f]/products/LV Upcycled Cowhide Leather Bag [6a504058f950512905f231aa]"
+    },
+    {
+      "id": "6a504059f950512905f231ab",
+      "name": "Upcycled LV Cowhide Leather Fringe Crossbody Bag",
+      "folder": "collections/Upcycled Logo [6a504050f950512905f2319e]/subcollections/Bags [6a504050f950512905f2319f]/products/Upcycled LV Cowhide Leather Fringe Crossbody Bag [6a504059f950512905f231ab]"
+    },
+    {
+      "id": "6a50405af950512905f231ac",
+      "name": "Cowhide Leather Wristlet",
+      "folder": "collections/Upcycled Logo [6a504050f950512905f2319e]/subcollections/Bags [6a504050f950512905f2319f]/products/Cowhide Leather Wristlet [6a50405af950512905f231ac]"
+    },
+    {
+      "id": "6a50405af950512905f231ad",
+      "name": "Upcycled LV Mini Flask Bag Charm",
+      "folder": "collections/Upcycled Logo [6a504050f950512905f2319e]/subcollections/Bags [6a504050f950512905f2319f]/products/Upcycled LV Mini Flask Bag Charm [6a50405af950512905f231ad]"
+    }
+  ]
 }

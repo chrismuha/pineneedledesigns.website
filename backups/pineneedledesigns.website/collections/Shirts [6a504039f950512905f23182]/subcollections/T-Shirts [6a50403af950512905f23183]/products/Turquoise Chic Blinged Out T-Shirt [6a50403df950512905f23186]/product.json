@@ -1,0 +1,82 @@
+{
+  "_id": "6a50403df950512905f23186",
+  "legacyId": 7,
+  "__v": 0,
+  "bagTypes": [],
+  "collectionId": "6a504039f950512905f23182",
+  "color": "",
+  "createdAt": "2026-07-10T00:43:40.536Z",
+  "customProperties": [
+    {
+      "name": "Style",
+      "required": false,
+      "options": [
+        "Bling",
+        "No Bling"
+      ]
+    },
+    {
+      "name": "Size",
+      "required": false,
+      "options": [
+        "Small",
+        "Medium",
+        "Large",
+        "XL",
+        "2X",
+        "3X"
+      ]
+    },
+    {
+      "name": "Color",
+      "required": false,
+      "options": [
+        "Peach",
+        "Natural",
+        "Pink",
+        "Sand",
+        "White"
+      ]
+    }
+  ],
+  "description": "Turquoise Chick is Blinged Out with fused on rhinestones on her cowboy hat and parts of her jewelry. Rustic and Chic.",
+  "filters": [
+    "T-Shirts"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $38",
+    "Available in Peach, Natural, Pink, Sand, and White.",
+    "Free shipping"
+  ],
+  "name": "Turquoise Chic Blinged Out T-Shirt",
+  "noBlingDescription": "Turquoise Chick T-Shirt. Rustic and Chic.",
+  "noBlingPrice": 28,
+  "optionPlaceholders": {
+    "Style": "Select style",
+    "Size": "Select size",
+    "Color": "Select color"
+  },
+  "outOfStock": false,
+  "photos": [
+    "/images/shirts/cowgirl-tshirt/1.webp",
+    "/images/shirts/cowgirl-tshirt/2.webp"
+  ],
+  "price": 38,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 1,
+  "subCollectionId": "6a50403af950512905f23183",
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [
+    "/images/video-posters/shirts/cowgirl-tshirt/cowgirl-tshirt.webp"
+  ],
+  "videos": [
+    "/videos/shirts/cowgirl-tshirt/1.webm"
+  ],
+  "hidden": false
+}

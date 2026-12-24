@@ -1,0 +1,14 @@
+{
+  "_id": "6b2d29e2764c196f13b2d645",
+  "slug": "seasonal",
+  "__v": 0,
+  "cardImage": "",
+  "createdAt": "2026-12-24T14:19:14.875Z",
+  "description": "Designs for Spring, Summer, Fall, and Winter.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Seasonal",
+  "showWhenEmpty": true,
+  "sortOrder": 0,
+  "updatedAt": "2026-12-24T14:19:17.869Z"
+}

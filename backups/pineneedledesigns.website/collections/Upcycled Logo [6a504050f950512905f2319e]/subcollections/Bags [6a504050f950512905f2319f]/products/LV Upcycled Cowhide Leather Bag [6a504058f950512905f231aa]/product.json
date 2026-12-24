@@ -1,0 +1,45 @@
+{
+  "_id": "6a504058f950512905f231aa",
+  "legacyId": 28,
+  "__v": 0,
+  "bagTypes": [
+    "Crossbody Bags",
+    "Clutches"
+  ],
+  "collectionId": "6a504050f950512905f2319e",
+  "color": "",
+  "createdAt": "2026-07-10T00:44:08.363Z",
+  "customProperties": [],
+  "description": "Two bags in one. LV upcycled cowhide leather bag. Crossbody or handheld clutch. You choose. Comes with 2 straps: one short for your wrist or arm and one long strap. Beautiful golden brown.",
+  "filters": [
+    "Bags"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $118",
+    "Color: Golden brown",
+    "Crossbody or handheld clutch",
+    "Comes with 2 straps",
+    "Free shipping"
+  ],
+  "name": "LV Upcycled Cowhide Leather Bag",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
+  "photos": [
+    "/images/cowhide-leather-bag/cowhide-leather-bag.webp"
+  ],
+  "price": 118,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 8,
+  "subCollectionId": "6a504050f950512905f2319f",
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [],
+  "videos": [],
+  "hidden": false
+}

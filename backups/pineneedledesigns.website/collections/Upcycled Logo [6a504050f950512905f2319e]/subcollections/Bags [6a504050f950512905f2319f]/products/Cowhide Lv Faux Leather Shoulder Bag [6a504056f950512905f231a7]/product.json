@@ -1,0 +1,45 @@
+{
+  "_id": "6a504056f950512905f231a7",
+  "legacyId": 25,
+  "__v": 0,
+  "bagTypes": [
+    "Shoulder Bags"
+  ],
+  "collectionId": "6a504050f950512905f2319e",
+  "color": "",
+  "createdAt": "2026-07-10T00:44:06.354Z",
+  "customProperties": [],
+  "description": "A nice rich golden brown color with a roomy inside for an iPad and make up bag. Durable faux leather with cowhide to match. Goes perfect with Lv logo.",
+  "filters": [
+    "Bags"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $138",
+    "Color: Golden brown",
+    "Durable faux leather with cowhide",
+    "Free shipping"
+  ],
+  "name": "Cowhide Lv Faux Leather Shoulder Bag",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
+  "photos": [
+    "/images/upcycled-logo/cowhide-shoulder-bag/cowhide-shoulder-bag1.webp",
+    "/images/upcycled-logo/cowhide-shoulder-bag/cowhide-shoulder-bag2.webp",
+    "/images/upcycled-logo/cowhide-shoulder-bag/cowhide-shoulder-bag3.webp"
+  ],
+  "price": 138,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 5,
+  "subCollectionId": "6a504050f950512905f2319f",
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [],
+  "videos": [],
+  "hidden": false
+}

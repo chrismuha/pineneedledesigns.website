@@ -1,0 +1,15 @@
+{
+  "_id": "6a504043f950512905f2318d",
+  "slug": "shoes",
+  "__v": 0,
+  "cardImage": "/images/shoes/blush-satin-heels.webp",
+  "cardImageFromProduct": false,
+  "createdAt": "2026-07-10T00:43:46.932Z",
+  "description": "One-of-a-kind footwear with handcrafted Pine Needle Designs style.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Shoes",
+  "showWhenEmpty": false,
+  "sortOrder": 15,
+  "updatedAt": "2026-12-24T14:19:17.869Z"
+}

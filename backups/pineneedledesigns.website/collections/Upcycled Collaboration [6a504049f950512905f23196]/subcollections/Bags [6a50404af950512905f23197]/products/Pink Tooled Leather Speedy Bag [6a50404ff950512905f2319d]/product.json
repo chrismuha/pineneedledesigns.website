@@ -1,0 +1,42 @@
+{
+  "_id": "6a50404ff950512905f2319d",
+  "legacyId": 19,
+  "__v": 0,
+  "bagTypes": [
+    "Speedy Bags"
+  ],
+  "collectionId": "6a504049f950512905f23196",
+  "color": "",
+  "createdAt": "2026-07-10T00:43:59.281Z",
+  "customProperties": [],
+  "description": "Whether you are country Western or Adirondack Chic this bag is perfect for femininity and rustic style.",
+  "filters": [
+    "Bags"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "Made by jGypsie",
+  "meta": [
+    "Price: $189",
+    "Free shipping"
+  ],
+  "name": "Pink Tooled Leather Speedy Bag",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
+  "photos": [
+    "/images/upcycled-collaboration/pink-tooled-leather-speedy-bag/pink-tooled-leather-speedy-bag1.webp",
+    "/images/upcycled-collaboration/pink-tooled-leather-speedy-bag/pink-tooled-leather-speedy-bag2.webp"
+  ],
+  "price": 189,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 3,
+  "subCollectionId": "6a50404af950512905f23197",
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [],
+  "videos": [],
+  "hidden": false
+}

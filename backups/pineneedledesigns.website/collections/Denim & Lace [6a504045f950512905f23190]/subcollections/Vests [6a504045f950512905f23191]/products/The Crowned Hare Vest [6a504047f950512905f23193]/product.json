@@ -1,0 +1,52 @@
+{
+  "_id": "6a504047f950512905f23193",
+  "legacyId": 13,
+  "__v": 0,
+  "bagTypes": [],
+  "collectionId": "6a504045f950512905f23190",
+  "color": "",
+  "createdAt": "2026-07-10T00:43:50.963Z",
+  "customProperties": [],
+  "description": "This bunny is picture perfect with her resting in the woods of the Adirondacks wearing her crown of gold and rhinestones. 2 gold flower brooches popping out. Chain of gold leaves and rainbow crystals shine down on her. Rust embroidery travel around the denim vest. Lace and pearls outline the hem and neck. 2 front pockets are trimmed in either pearls and lace or stamped ink trees and a chain of leaves and crystals. One of a kind Country Chic or Whimsical Fairy.",
+  "filters": [
+    "Vests"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $77",
+    "Size: M/L",
+    "Free shipping"
+  ],
+  "name": "The Crowned Hare Vest",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
+  "photos": [
+    "/images/whimsical-fairy/crowna.webp",
+    "/images/whimsical-fairy/crownb.webp",
+    "/images/whimsical-fairy/crownc.webp",
+    "/images/whimsical-fairy/whim1.webp",
+    "/images/whimsical-fairy/whim2.webp",
+    "/images/whimsical-fairy/whim3.webp",
+    "/images/whimsical-fairy/whim4.webp",
+    "/images/whimsical-fairy/whim5.webp",
+    "/images/whimsical-fairy/whim6.webp"
+  ],
+  "price": 77,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 0,
+  "subCollectionId": "6a504045f950512905f23191",
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [
+    "/images/video-posters/whimsical-fairy/whim.webp"
+  ],
+  "videos": [
+    "/videos/whimsical-fairy/whim.webm"
+  ],
+  "hidden": false
+}

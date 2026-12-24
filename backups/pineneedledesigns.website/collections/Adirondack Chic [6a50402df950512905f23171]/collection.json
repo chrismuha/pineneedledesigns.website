@@ -1,0 +1,15 @@
+{
+  "_id": "6a50402df950512905f23171",
+  "slug": "adirondack-chic",
+  "__v": 0,
+  "cardImage": "/images/adirondack-chic-collection/torquoise-white-speedy-bag/turquoise-white-speedy-bag1.webp",
+  "cardImageFromProduct": true,
+  "createdAt": "2026-07-10T00:43:25.706Z",
+  "description": "Country-chic Adirondack style with rustic textures, bold details, and handcrafted attitude.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Adirondack Chic",
+  "showWhenEmpty": true,
+  "sortOrder": 1,
+  "updatedAt": "2026-12-24T14:19:17.869Z"
+}

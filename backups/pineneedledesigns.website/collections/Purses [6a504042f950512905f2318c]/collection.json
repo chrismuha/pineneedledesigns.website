@@ -1,0 +1,15 @@
+{
+  "_id": "6a504042f950512905f2318c",
+  "slug": "purses",
+  "__v": 0,
+  "cardImage": "/images/comingsoon/comingsoon005.webp",
+  "cardImageFromProduct": false,
+  "createdAt": "2026-07-10T00:43:46.284Z",
+  "description": "Structured shape with mixed leather.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Purses",
+  "showWhenEmpty": false,
+  "sortOrder": 14,
+  "updatedAt": "2026-12-24T14:19:17.869Z"
+}

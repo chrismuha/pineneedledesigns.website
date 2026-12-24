@@ -1,0 +1,81 @@
+{
+  "_id": "6a50403ef950512905f23188",
+  "legacyId": 9,
+  "__v": 0,
+  "bagTypes": [],
+  "collectionId": "6a504039f950512905f23182",
+  "color": "",
+  "createdAt": "2026-07-10T00:43:42.490Z",
+  "customProperties": [
+    {
+      "name": "Style",
+      "required": false,
+      "options": [
+        "Bling",
+        "No Bling"
+      ]
+    },
+    {
+      "name": "Size",
+      "required": false,
+      "options": [
+        "Small",
+        "Medium",
+        "Large",
+        "XL",
+        "2X",
+        "3X"
+      ]
+    },
+    {
+      "name": "Color",
+      "required": false,
+      "options": [
+        "Peach",
+        "Natural",
+        "Pink",
+        "Sand",
+        "White"
+      ]
+    }
+  ],
+  "description": "A Cowgirl with Attitude. Of course she's all Blinged Out!",
+  "filters": [
+    "T-Shirts"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $38",
+    "Available in Peach, Natural, Pink, Sand, and White.",
+    "Free shipping"
+  ],
+  "name": "Don't Burst My Bubble Blinged Out T-Shirt",
+  "noBlingDescription": "A Cowgirl with Attitude T-Shirt.",
+  "noBlingPrice": 28,
+  "optionPlaceholders": {
+    "Style": "Select style",
+    "Size": "Select size",
+    "Color": "Select color"
+  },
+  "outOfStock": false,
+  "photos": [
+    "/images/shirts/dont-burst-my-bubble/dont-burst-my-bubble.webp"
+  ],
+  "price": 38,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 3,
+  "subCollectionId": "6a50403af950512905f23183",
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [
+    "/images/video-posters/shirts/dont-burst-my-bubble/dont-burst-my-bubble.webp"
+  ],
+  "videos": [
+    "/videos/shirts/dont-burst-my-bubble/dont-burst-my-bubble.webm"
+  ],
+  "hidden": false
+}

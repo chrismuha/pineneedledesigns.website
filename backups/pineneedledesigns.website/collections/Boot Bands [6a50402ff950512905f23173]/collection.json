@@ -1,0 +1,15 @@
+{
+  "_id": "6a50402ff950512905f23173",
+  "slug": "boot-bands",
+  "__v": 0,
+  "cardImage": "/images/adirondack-chic/seasonal-adirondack-chic/whitechristmasboots.webp",
+  "cardImageFromProduct": false,
+  "createdAt": "2026-07-10T00:43:27.306Z",
+  "description": "Studded detail for every boot.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Boot Bands",
+  "showWhenEmpty": false,
+  "sortOrder": 2,
+  "updatedAt": "2026-12-24T14:19:17.869Z"
+}

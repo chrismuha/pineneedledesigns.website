@@ -1,0 +1,45 @@
+{
+  "_id": "6a504057f950512905f231a9",
+  "legacyId": 27,
+  "__v": 0,
+  "bagTypes": [
+    "Tote Bags"
+  ],
+  "collectionId": "6a504050f950512905f2319e",
+  "color": "",
+  "createdAt": "2026-07-10T00:44:07.643Z",
+  "customProperties": [],
+  "description": "Perfect neutral tones on canvas and brown leather handles. Of course you will rock it with the LV logo! Very roomy and fun with the canvas front fringe and flashy dark diamond print.",
+  "filters": [
+    "Bags"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $98",
+    "Neutral canvas tones",
+    "Brown leather handles",
+    "Free shipping"
+  ],
+  "name": "The Weekender Tote Bag",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
+  "photos": [
+    "/images/upcycled-logo/weekender-tote-bag/weekender-tote-bag1.webp",
+    "/images/upcycled-logo/weekender-tote-bag/weekender-tote-bag2.webp",
+    "/images/upcycled-logo/weekender-tote-bag/weekender-tote-bag3.webp"
+  ],
+  "price": 98,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 7,
+  "subCollectionId": "6a504050f950512905f2319f",
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [],
+  "videos": [],
+  "hidden": false
+}

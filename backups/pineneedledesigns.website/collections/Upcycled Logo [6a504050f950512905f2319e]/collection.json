@@ -1,0 +1,15 @@
+{
+  "_id": "6a504050f950512905f2319e",
+  "slug": "upcycled-logo",
+  "__v": 0,
+  "cardImage": "/images/upcycled-logo/barrette-lv-leather-french-style/barrette-lv-leather-french-style1.webp",
+  "cardImageFromProduct": true,
+  "createdAt": "2026-07-10T00:43:59.920Z",
+  "description": "Upcycled finds reimagined as one-of-a-kind accessories and statement pieces.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Upcycled Logo",
+  "showWhenEmpty": false,
+  "sortOrder": 19,
+  "updatedAt": "2026-12-24T14:19:17.869Z"
+}

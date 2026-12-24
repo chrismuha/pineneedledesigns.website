@@ -1,0 +1,15 @@
+{
+  "_id": "6a504031f950512905f23176",
+  "slug": "cuffs",
+  "__v": 0,
+  "cardImage": "/images/comingsoon/comingsoon001.webp",
+  "cardImageFromProduct": false,
+  "createdAt": "2026-07-10T00:43:29.248Z",
+  "description": "Bold silhouette with tactile finish.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Cuffs",
+  "showWhenEmpty": false,
+  "sortOrder": 5,
+  "updatedAt": "2026-12-24T14:19:17.869Z"
+}

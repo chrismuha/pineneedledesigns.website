@@ -1,0 +1,15 @@
+{
+  "_id": "6a50405cf950512905f231af",
+  "slug": "vests",
+  "__v": 0,
+  "cardImage": "/images/comingsoon/comingsoon011.webp",
+  "cardImageFromProduct": false,
+  "createdAt": "2026-07-10T00:44:11.892Z",
+  "description": "Edgy layers with artisanal trim.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Vests",
+  "showWhenEmpty": false,
+  "sortOrder": 21,
+  "updatedAt": "2026-12-24T14:19:17.869Z"
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "6a504053f950512905f231a3",
+  "legacyId": 21,
+  "__v": 0,
+  "bagTypes": [
+    "Packs"
+  ],
+  "collectionId": "6a504050f950512905f2319e",
+  "color": "",
+  "createdAt": "2026-07-10T00:44:03.423Z",
+  "customProperties": [],
+  "description": "Perfect for walking with a stroller or dog leash. Fanny pack sling pack bum pack.",
+  "filters": [
+    "Bags"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "Made by jGypsie",
+  "meta": [
+    "Price: $79",
+    "Free shipping"
+  ],
+  "name": "Upcycled LV Canvas Pack",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
+  "photos": [
+    "/images/upcycled-logo/upcycled-lv-canvas-pack/upcyled-canvas-pack1.webp",
+    "/images/upcycled-logo/upcycled-lv-canvas-pack/upcyled-canvas-pack2.webp",
+    "/images/upcycled-logo/upcycled-lv-canvas-pack/upcyled-canvas-pack3.webp"
+  ],
+  "price": 79,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 1,
+  "subCollectionId": "6a504050f950512905f2319f",
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [],
+  "videos": [],
+  "hidden": false
+}

@@ -1,27 +1,38 @@
 # Removed and missing items
 
-Checked (UTC): 2026-12-24T12:16:33.778950+00:00
+Checked (UTC): 2026-12-24T14:44:34.828258+00:00
 
 Last seen / first detected missing bounds an observed removal; it is not an exact deletion time.
 Website deletion times are recorded only for audited application actions after deployment.
 Direct database or disk changes are detected at backup time. Restoration means seen again, not proof of how it returned.
 
+## Uncategorized
+
+Category: Removed from website — backup retained
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
+Last seen (UTC): 2026-12-24T12:16:33.778950+00:00
+First detected missing (UTC): 2026-12-24T14:44:34.828258+00:00
+Website deletion started (UTC): Unknown
+Website deletion completed (UTC): Unknown
+Retained backup: collections/Uncategorized [6a4ecd53d2495416badfd5a4]/collection.json
+
 ## Artisan Supplies
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:31.389Z
 Website deletion completed (UTC): 2026-12-23T22:28:31.534Z
-Retained backup: collections/Artisan Supplies [6a4ffc6af950512905f2312c]/collection.json
+Retained backup: collections/Adirondack Bridal Collection [6a4ffc6af950512905f2312c]/collection.json
 
 ## Adirondack Chic
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 2 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T20:17:11.971Z
@@ -31,8 +42,8 @@ Retained backup: collections/Adirondack Chic [6a4ffc6bf950512905f2312d]/collecti
 ## Boot Bands
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:40.227Z
@@ -42,8 +53,8 @@ Retained backup: collections/Boot Bands [6a4ffc6cf950512905f2312f]/collection.js
 ## Bracelets
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 2 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:44.044Z
@@ -53,8 +64,8 @@ Retained backup: collections/Bracelets [6a4ffc6df950512905f23130]/collection.jso
 ## Chic Jewelry
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:48.426Z
@@ -64,8 +75,8 @@ Retained backup: collections/Chic Jewelry [6a4ffc6df950512905f23131]/collection.
 ## Cuffs
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:57.377Z
@@ -75,8 +86,8 @@ Retained backup: collections/Cuffs [6a4ffc6ef950512905f23132]/collection.json
 ## Earrings
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:07.303Z
@@ -86,8 +97,8 @@ Retained backup: collections/Earrings [6a4ffc6ff950512905f23133]/collection.json
 ## Hat Bands
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:11.573Z
@@ -97,8 +108,8 @@ Retained backup: collections/Hat Bands [6a4ffc70f950512905f23135]/collection.jso
 ## Jackets
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 2 exclusive products deleted; 1 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:20.948Z
@@ -108,8 +119,8 @@ Retained backup: collections/Jackets [6a4ffc71f950512905f23136]/collection.json
 ## Jeans
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:25.481Z
@@ -119,8 +130,8 @@ Retained backup: collections/Jeans [6a4ffc74f950512905f2313a]/collection.json
 ## Limited-Time Collection
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:31.391Z
@@ -130,8 +141,8 @@ Retained backup: collections/Limited-Time Collection [6a4ffc74f950512905f2313b]/
 ## Necklaces
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:41.081Z
@@ -141,8 +152,8 @@ Retained backup: collections/Necklaces [6a4ffc75f950512905f2313c]/collection.jso
 ## The Pooch Smooches Collection
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:42.204Z
@@ -152,8 +163,8 @@ Retained backup: collections/The Pooch Smooches Collection [6a4ffc76f950512905f2
 ## Shirts
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -163,8 +174,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/collection.json
 ## Purses
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:01:02.940Z
@@ -174,8 +185,8 @@ Retained backup: collections/Purses [6a4ffc7ff950512905f23148]/collection.json
 ## Shoes
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:24.685Z
@@ -185,8 +196,8 @@ Retained backup: collections/Shoes [6a4ffc80f950512905f23149]/collection.json
 ## Shorts
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:30.478Z
@@ -196,8 +207,8 @@ Retained backup: collections/Shorts [6a4ffc81f950512905f2314b]/collection.json
 ## Denim & Lace
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:01.946Z
@@ -207,8 +218,8 @@ Retained backup: collections/Denim & Lace [6a4ffc82f950512905f2314c]/collection.
 ## Upcycled Collaboration
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 4 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.353Z
@@ -218,8 +229,8 @@ Retained backup: collections/Upcycled Collaboration [6a4ffc86f950512905f23152]/c
 ## Upcycled Logo
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -229,8 +240,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/collection
 ## Upcycled Denim
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:54.146Z
@@ -240,8 +251,8 @@ Retained backup: collections/Upcycled Denim [6a4ffc98f950512905f2316a]/collectio
 ## Vests
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:18.081Z
@@ -251,8 +262,8 @@ Retained backup: collections/Vests [6a4ffc98f950512905f2316b]/collection.json
 ## MYRA
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 8 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:35.888Z
@@ -262,8 +273,8 @@ Retained backup: collections/MYRA [6a54fbf1fa9d8328987ce2bc]/collection.json
 ## Belts
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:35.834Z
@@ -273,8 +284,8 @@ Retained backup: collections/Belts [6a556592bfbcdda340263a97]/collection.json
 ## Skirts
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:34.031Z
@@ -284,8 +295,8 @@ Retained backup: collections/Skirts [6a6eb656683c077a1ffcd111]/collection.json
 ## Sweaters
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:38.427Z
@@ -295,8 +306,8 @@ Retained backup: collections/Sweaters [6a71187428f61335d771da92]/collection.json
 ## Seasonal
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 5 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:57.051Z
@@ -306,8 +317,8 @@ Retained backup: collections/Seasonal [6af47d7ef950512905f231c1]/collection.json
 ## Clearance
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:52.048Z
@@ -317,8 +328,8 @@ Retained backup: collections/Clearance [6af47d7ff950512905f231c6]/collection.jso
 ## Holiday
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 3 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:16.241Z
@@ -647,8 +658,8 @@ Retained backup: None
 ## /uploads/adeline-bracelet-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:44.234Z
@@ -658,8 +669,8 @@ Retained backup: site/uploads/adeline-bracelet-picture-01.webp
 ## /uploads/adeline-bracelet-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Photo removed from product during edit
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-11-10T14:14:43.326877+00:00
 First detected missing (UTC): 2026-11-11T13:28:38.816689+00:00
 Website deletion started (UTC): 2026-11-10T15:43:48.276Z
@@ -669,8 +680,8 @@ Retained backup: site/uploads/adeline-bracelet-picture-02.webp
 ## /uploads/adeline-bracelet-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Photo removed from product during edit
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-11-10T14:14:43.326877+00:00
 First detected missing (UTC): 2026-11-11T13:28:38.816689+00:00
 Website deletion started (UTC): 2026-11-10T15:43:48.279Z
@@ -680,8 +691,8 @@ Retained backup: site/uploads/adeline-bracelet-picture-03.webp
 ## /uploads/adeline-bracelet-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Photo removed from product during edit
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-11-10T14:14:43.326877+00:00
 First detected missing (UTC): 2026-11-11T13:28:38.816689+00:00
 Website deletion started (UTC): 2026-11-10T15:43:48.280Z
@@ -691,8 +702,8 @@ Retained backup: site/uploads/adeline-bracelet-picture-04.webp
 ## /uploads/adeline-bracelet-picture-05.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:44.234Z
@@ -702,8 +713,8 @@ Retained backup: site/uploads/adeline-bracelet-picture-05.webp
 ## /uploads/adeline-bracelet-picture-06.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:44.235Z
@@ -713,8 +724,8 @@ Retained backup: site/uploads/adeline-bracelet-picture-06.webp
 ## /uploads/adeline-bracelet-picture-07.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:44.235Z
@@ -724,8 +735,8 @@ Retained backup: site/uploads/adeline-bracelet-picture-07.webp
 ## /uploads/adeline-bracelet-picture-08.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:44.235Z
@@ -735,8 +746,8 @@ Retained backup: site/uploads/adeline-bracelet-picture-08.webp
 ## /uploads/adeline-bracelet-picture-09.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:44.235Z
@@ -746,8 +757,8 @@ Retained backup: site/uploads/adeline-bracelet-picture-09.webp
 ## /uploads/adirondack-chic-leather-and-cowhide-overnight-duffel-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.479Z
@@ -757,8 +768,8 @@ Retained backup: site/uploads/adirondack-chic-leather-and-cowhide-overnight-duff
 ## /uploads/adirondack-chic-leather-and-cowhide-overnight-duffel-bag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.480Z
@@ -768,8 +779,8 @@ Retained backup: site/uploads/adirondack-chic-leather-and-cowhide-overnight-duff
 ## /uploads/adirondack-chic-leather-and-cowhide-overnight-duffel-bag-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.480Z
@@ -779,8 +790,8 @@ Retained backup: site/uploads/adirondack-chic-leather-and-cowhide-overnight-duff
 ## /uploads/adirondack-chic-leather-and-cowhide-overnight-duffel-bag-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.480Z
@@ -790,8 +801,8 @@ Retained backup: site/uploads/adirondack-chic-leather-and-cowhide-overnight-duff
 ## /uploads/america-she-s-beautiful-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:58.102Z
@@ -801,8 +812,8 @@ Retained backup: site/uploads/america-she-s-beautiful-picture-01.webp
 ## /uploads/america-she-s-beautiful-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:58.103Z
@@ -812,8 +823,8 @@ Retained backup: site/uploads/america-she-s-beautiful-picture-02.webp
 ## /uploads/amethyst-hairon-canvas-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.221Z
@@ -823,8 +834,8 @@ Retained backup: site/uploads/amethyst-hairon-canvas-bag-picture-01.webp
 ## /uploads/amethyst-hairon-canvas-bag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.221Z
@@ -834,8 +845,8 @@ Retained backup: site/uploads/amethyst-hairon-canvas-bag-picture-02.webp
 ## /uploads/amethyst-hairon-canvas-bag-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.221Z
@@ -845,8 +856,8 @@ Retained backup: site/uploads/amethyst-hairon-canvas-bag-picture-03.webp
 ## /uploads/amethyst-hairon-canvas-bag-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.221Z
@@ -856,8 +867,8 @@ Retained backup: site/uploads/amethyst-hairon-canvas-bag-picture-04.webp
 ## /uploads/amethyst-hairon-canvas-bag-picture-05.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.221Z
@@ -867,8 +878,8 @@ Retained backup: site/uploads/amethyst-hairon-canvas-bag-picture-05.webp
 ## /uploads/autumn-cowgirl-picture-01-cropped.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.163Z
@@ -878,8 +889,8 @@ Retained backup: site/uploads/autumn-cowgirl-picture-01-cropped.webp
 ## /uploads/baby-im-a-wild-card-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.161Z
@@ -889,8 +900,8 @@ Retained backup: site/uploads/baby-im-a-wild-card-picture-01.webp
 ## /uploads/betsey-johnson-blush-satin-heels-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:25.071Z
@@ -900,8 +911,8 @@ Retained backup: site/uploads/betsey-johnson-blush-satin-heels-picture-01.webp
 ## /uploads/blue-isle-cross-body-bag-small-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.216Z
@@ -911,8 +922,8 @@ Retained backup: site/uploads/blue-isle-cross-body-bag-small-picture-01.webp
 ## /uploads/blue-isle-cross-body-bag-small-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.217Z
@@ -922,8 +933,8 @@ Retained backup: site/uploads/blue-isle-cross-body-bag-small-picture-02.webp
 ## /uploads/blue-isle-cross-body-bag-small-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.217Z
@@ -933,8 +944,8 @@ Retained backup: site/uploads/blue-isle-cross-body-bag-small-picture-03.webp
 ## /uploads/blue-isle-cross-body-bag-small-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.217Z
@@ -944,8 +955,8 @@ Retained backup: site/uploads/blue-isle-cross-body-bag-small-picture-04.webp
 ## /uploads/boo-jee-boa-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.161Z
@@ -955,8 +966,8 @@ Retained backup: site/uploads/boo-jee-boa-picture-01.webp
 ## /uploads/bougie-lips-t-shirt-picture-01-cropped.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.154Z
@@ -966,8 +977,8 @@ Retained backup: site/uploads/bougie-lips-t-shirt-picture-01-cropped.webp
 ## /uploads/brandi-bracelet-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:44.233Z
@@ -977,8 +988,8 @@ Retained backup: site/uploads/brandi-bracelet-picture-01.webp
 ## /uploads/brandi-bracelet-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:44.234Z
@@ -988,8 +999,8 @@ Retained backup: site/uploads/brandi-bracelet-picture-02.webp
 ## /uploads/brandi-bracelet-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:44.234Z
@@ -999,8 +1010,8 @@ Retained backup: site/uploads/brandi-bracelet-picture-03.webp
 ## /uploads/brandi-bracelet-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:44.234Z
@@ -1010,8 +1021,8 @@ Retained backup: site/uploads/brandi-bracelet-picture-04.webp
 ## /uploads/brandi-bracelet-picture-05.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:44.234Z
@@ -1021,8 +1032,8 @@ Retained backup: site/uploads/brandi-bracelet-picture-05.webp
 ## /uploads/bridal-lace-ribbon-snippet-roll-navy-ivory-hand-stamped-tag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:31.547Z
@@ -1032,8 +1043,8 @@ Retained backup: site/uploads/bridal-lace-ribbon-snippet-roll-navy-ivory-hand-st
 ## /uploads/bridal-lace-ribbon-snippet-roll-navy-ivory-hand-stamped-tag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:31.548Z
@@ -1043,8 +1054,8 @@ Retained backup: site/uploads/bridal-lace-ribbon-snippet-roll-navy-ivory-hand-st
 ## /uploads/bridal-lace-ribbon-snippet-roll-navy-ivory-hand-stamped-tag-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:31.548Z
@@ -1054,8 +1065,8 @@ Retained backup: site/uploads/bridal-lace-ribbon-snippet-roll-navy-ivory-hand-st
 ## /uploads/bridal-lace-ribbon-snippet-roll-navy-ivory-hand-stamped-tag-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:31.548Z
@@ -1065,8 +1076,8 @@ Retained backup: site/uploads/bridal-lace-ribbon-snippet-roll-navy-ivory-hand-st
 ## /uploads/bridal-lace-ribbon-snippet-roll-navy-ivory-hand-stamped-tag-picture-05.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:31.548Z
@@ -1076,8 +1087,8 @@ Retained backup: site/uploads/bridal-lace-ribbon-snippet-roll-navy-ivory-hand-st
 ## /uploads/carmen-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:21.368Z
@@ -1087,8 +1098,8 @@ Retained backup: site/uploads/carmen-picture-01.webp
 ## /uploads/cheetah-boa-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.154Z
@@ -1098,8 +1109,8 @@ Retained backup: site/uploads/cheetah-boa-picture-01.webp
 ## /uploads/country-gaga-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.163Z
@@ -1109,8 +1120,8 @@ Retained backup: site/uploads/country-gaga-picture-01.webp
 ## /uploads/country-gaga-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.163Z
@@ -1120,8 +1131,8 @@ Retained backup: site/uploads/country-gaga-picture-02.webp
 ## /uploads/country-gaga-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.163Z
@@ -1131,8 +1142,8 @@ Retained backup: site/uploads/country-gaga-picture-03.webp
 ## /uploads/cowgirl-concert-goer-t-shirt-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.161Z
@@ -1142,8 +1153,8 @@ Retained backup: site/uploads/cowgirl-concert-goer-t-shirt-picture-01.webp
 ## /uploads/cowhide-leather-checkered-wallet-wristlet-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.481Z
@@ -1153,8 +1164,8 @@ Retained backup: site/uploads/cowhide-leather-checkered-wallet-wristlet-picture-
 ## /uploads/cowhide-leather-checkered-wallet-wristlet-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.481Z
@@ -1164,8 +1175,8 @@ Retained backup: site/uploads/cowhide-leather-checkered-wallet-wristlet-picture-
 ## /uploads/cowhide-leather-wristlet-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.106Z
@@ -1175,8 +1186,8 @@ Retained backup: site/uploads/cowhide-leather-wristlet-picture-01.webp
 ## /uploads/cowhide-leather-wristlet-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.106Z
@@ -1186,8 +1197,8 @@ Retained backup: site/uploads/cowhide-leather-wristlet-picture-02.webp
 ## /uploads/cowhide-leather-wristlet-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.106Z
@@ -1197,8 +1208,8 @@ Retained backup: site/uploads/cowhide-leather-wristlet-picture-03.webp
 ## /uploads/cowhide-lv-faux-leather-shoulder-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.104Z
@@ -1208,8 +1219,8 @@ Retained backup: site/uploads/cowhide-lv-faux-leather-shoulder-bag-picture-01.we
 ## /uploads/cowhide-lv-faux-leather-shoulder-bag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.104Z
@@ -1219,8 +1230,8 @@ Retained backup: site/uploads/cowhide-lv-faux-leather-shoulder-bag-picture-02.we
 ## /uploads/cowhide-lv-faux-leather-shoulder-bag-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.104Z
@@ -1230,8 +1241,8 @@ Retained backup: site/uploads/cowhide-lv-faux-leather-shoulder-bag-picture-03.we
 ## /uploads/delphine-canvas-hairon-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.219Z
@@ -1241,8 +1252,8 @@ Retained backup: site/uploads/delphine-canvas-hairon-bag-picture-01.webp
 ## /uploads/delphine-canvas-hairon-bag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.219Z
@@ -1252,8 +1263,8 @@ Retained backup: site/uploads/delphine-canvas-hairon-bag-picture-02.webp
 ## /uploads/delphine-canvas-hairon-bag-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.219Z
@@ -1263,8 +1274,8 @@ Retained backup: site/uploads/delphine-canvas-hairon-bag-picture-03.webp
 ## /uploads/delphine-canvas-hairon-bag-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.219Z
@@ -1274,8 +1285,8 @@ Retained backup: site/uploads/delphine-canvas-hairon-bag-picture-04.webp
 ## /uploads/delphine-canvas-hairon-bag-picture-05.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.219Z
@@ -1285,8 +1296,8 @@ Retained backup: site/uploads/delphine-canvas-hairon-bag-picture-05.webp
 ## /uploads/delphine-canvas-hairon-bag-picture-06.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.219Z
@@ -1296,8 +1307,8 @@ Retained backup: site/uploads/delphine-canvas-hairon-bag-picture-06.webp
 ## /uploads/don-t-burst-my-bubble-blinged-out-t-shirt-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.161Z
@@ -1307,8 +1318,8 @@ Retained backup: site/uploads/don-t-burst-my-bubble-blinged-out-t-shirt-picture-
 ## /uploads/dont-burst-my-bubble-sweatshirt-picture-01-cropped.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.155Z
@@ -1318,8 +1329,8 @@ Retained backup: site/uploads/dont-burst-my-bubble-sweatshirt-picture-01-cropped
 ## /uploads/dont-burst-my-bubble-sweatshirt-picture-02-cropped.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.155Z
@@ -1329,8 +1340,8 @@ Retained backup: site/uploads/dont-burst-my-bubble-sweatshirt-picture-02-cropped
 ## /uploads/farmer-mrs-synakowski-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:38.876Z
@@ -1340,8 +1351,8 @@ Retained backup: site/uploads/farmer-mrs-synakowski-picture-01.webp
 ## /uploads/feral-raccoon-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.162Z
@@ -1351,8 +1362,8 @@ Retained backup: site/uploads/feral-raccoon-picture-01.webp
 ## /uploads/frankly-my-dear-i-dont-give-a-damn-either-with-bling-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.157Z
@@ -1362,8 +1373,8 @@ Retained backup: site/uploads/frankly-my-dear-i-dont-give-a-damn-either-with-bli
 ## /uploads/guts-grit-and-lipstick-blinged-out-t-shirt-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.161Z
@@ -1373,8 +1384,8 @@ Retained backup: site/uploads/guts-grit-and-lipstick-blinged-out-t-shirt-picture
 ## /uploads/happy-girls-are-the-prettiest-blinged-out-t-shirt-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.161Z
@@ -1384,8 +1395,8 @@ Retained backup: site/uploads/happy-girls-are-the-prettiest-blinged-out-t-shirt-
 ## /uploads/highland-cow-in-her-crown-rhinestone-shirt-picture-01-cropped.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.154Z
@@ -1395,8 +1406,8 @@ Retained backup: site/uploads/highland-cow-in-her-crown-rhinestone-shirt-picture
 ## /uploads/highland-cow-in-her-crown-rhinestone-shirt-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.155Z
@@ -1406,8 +1417,8 @@ Retained backup: site/uploads/highland-cow-in-her-crown-rhinestone-shirt-picture
 ## /uploads/i-may-look-calm-chicken-t-shirt-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.155Z
@@ -1417,8 +1428,8 @@ Retained backup: site/uploads/i-may-look-calm-chicken-t-shirt-picture-01.webp
 ## /uploads/i-may-look-calm-chicken-t-shirt-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.155Z
@@ -1428,8 +1439,8 @@ Retained backup: site/uploads/i-may-look-calm-chicken-t-shirt-picture-02.webp
 ## /uploads/i-may-look-calm-chicken-t-shirt-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.155Z
@@ -1439,8 +1450,8 @@ Retained backup: site/uploads/i-may-look-calm-chicken-t-shirt-picture-03.webp
 ## /uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.156Z
@@ -1450,8 +1461,8 @@ Retained backup: site/uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-01
 ## /uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.156Z
@@ -1461,8 +1472,8 @@ Retained backup: site/uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-02
 ## /uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.156Z
@@ -1472,8 +1483,8 @@ Retained backup: site/uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-03
 ## /uploads/in-a-while-crocodile-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.162Z
@@ -1483,8 +1494,8 @@ Retained backup: site/uploads/in-a-while-crocodile-picture-01.webp
 ## /uploads/jennifers-garden-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:34.324Z
@@ -1494,8 +1505,8 @@ Retained backup: site/uploads/jennifers-garden-picture-01.webp
 ## /uploads/jennifers-garden-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:34.324Z
@@ -1505,8 +1516,8 @@ Retained backup: site/uploads/jennifers-garden-picture-02.webp
 ## /uploads/jennifers-garden-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:34.324Z
@@ -1516,8 +1527,8 @@ Retained backup: site/uploads/jennifers-garden-picture-03.webp
 ## /uploads/jennifers-garden-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:34.324Z
@@ -1527,8 +1538,8 @@ Retained backup: site/uploads/jennifers-garden-picture-04.webp
 ## /uploads/jennifers-garden-picture-05.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:34.324Z
@@ -1538,8 +1549,8 @@ Retained backup: site/uploads/jennifers-garden-picture-05.webp
 ## /uploads/jennifers-garden-picture-06.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:34.325Z
@@ -1549,8 +1560,8 @@ Retained backup: site/uploads/jennifers-garden-picture-06.webp
 ## /uploads/jennifers-garden-picture-07.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:34.325Z
@@ -1560,8 +1571,8 @@ Retained backup: site/uploads/jennifers-garden-picture-07.webp
 ## /uploads/juniper-hairon-canvas-weekender-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.217Z
@@ -1571,8 +1582,8 @@ Retained backup: site/uploads/juniper-hairon-canvas-weekender-bag-picture-01.web
 ## /uploads/juniper-hairon-canvas-weekender-bag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.217Z
@@ -1582,8 +1593,8 @@ Retained backup: site/uploads/juniper-hairon-canvas-weekender-bag-picture-02.web
 ## /uploads/juniper-hairon-canvas-weekender-bag-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.218Z
@@ -1593,8 +1604,8 @@ Retained backup: site/uploads/juniper-hairon-canvas-weekender-bag-picture-03.web
 ## /uploads/juniper-hairon-canvas-weekender-bag-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.218Z
@@ -1604,8 +1615,8 @@ Retained backup: site/uploads/juniper-hairon-canvas-weekender-bag-picture-04.web
 ## /uploads/lanthe-hairon-and-canvas-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.220Z
@@ -1615,8 +1626,8 @@ Retained backup: site/uploads/lanthe-hairon-and-canvas-bag-picture-01.webp
 ## /uploads/lanthe-hairon-and-canvas-bag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.220Z
@@ -1626,8 +1637,8 @@ Retained backup: site/uploads/lanthe-hairon-and-canvas-bag-picture-02.webp
 ## /uploads/lanthe-hairon-and-canvas-bag-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.220Z
@@ -1637,8 +1648,8 @@ Retained backup: site/uploads/lanthe-hairon-and-canvas-bag-picture-03.webp
 ## /uploads/lanthe-hairon-and-canvas-bag-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.220Z
@@ -1648,8 +1659,8 @@ Retained backup: site/uploads/lanthe-hairon-and-canvas-bag-picture-04.webp
 ## /uploads/lanthe-hairon-and-canvas-bag-picture-05.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.220Z
@@ -1659,8 +1670,8 @@ Retained backup: site/uploads/lanthe-hairon-and-canvas-bag-picture-05.webp
 ## /uploads/leather-fanny-pack-with-fringe-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.480Z
@@ -1670,8 +1681,8 @@ Retained backup: site/uploads/leather-fanny-pack-with-fringe-picture-01.webp
 ## /uploads/leather-fanny-pack-with-fringe-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.480Z
@@ -1681,8 +1692,8 @@ Retained backup: site/uploads/leather-fanny-pack-with-fringe-picture-02.webp
 ## /uploads/leather-fanny-pack-with-fringe-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.481Z
@@ -1703,8 +1714,8 @@ Retained backup: None
 ## /uploads/lv-upcycled-cowhide-leather-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.105Z
@@ -1714,8 +1725,8 @@ Retained backup: site/uploads/lv-upcycled-cowhide-leather-bag-picture-01.webp
 ## /uploads/maia-concealed-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.220Z
@@ -1725,8 +1736,8 @@ Retained backup: site/uploads/maia-concealed-bag-picture-01.webp
 ## /uploads/maia-concealed-bag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.220Z
@@ -1736,8 +1747,8 @@ Retained backup: site/uploads/maia-concealed-bag-picture-02.webp
 ## /uploads/maia-concealed-bag-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.220Z
@@ -1747,8 +1758,8 @@ Retained backup: site/uploads/maia-concealed-bag-picture-03.webp
 ## /uploads/maia-concealed-bag-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.220Z
@@ -1758,8 +1769,8 @@ Retained backup: site/uploads/maia-concealed-bag-picture-04.webp
 ## /uploads/masie-mallard-wildly-chic-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.162Z
@@ -1769,8 +1780,8 @@ Retained backup: site/uploads/masie-mallard-wildly-chic-picture-01.webp
 ## /uploads/mischief-witch-and-her-cat-blinged-out-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.157Z
@@ -1780,8 +1791,8 @@ Retained backup: site/uploads/mischief-witch-and-her-cat-blinged-out-picture-01.
 ## /uploads/miss-cheetah-picture-01.jpeg
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.161Z
@@ -1791,8 +1802,8 @@ Retained backup: site/uploads/miss-cheetah-picture-01.jpeg
 ## /uploads/myra-mojave-leather-bag-in-old-rose-picture-06.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.221Z
@@ -1802,8 +1813,8 @@ Retained backup: site/uploads/myra-mojave-leather-bag-in-old-rose-picture-06.web
 ## /uploads/myra-mojave-leather-bag-in-old-rose-picture-07.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.221Z
@@ -1813,8 +1824,8 @@ Retained backup: site/uploads/myra-mojave-leather-bag-in-old-rose-picture-07.web
 ## /uploads/myra-mojave-leather-bag-in-old-rose-picture-08.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.221Z
@@ -1824,8 +1835,8 @@ Retained backup: site/uploads/myra-mojave-leather-bag-in-old-rose-picture-08.web
 ## /uploads/myra-mojave-leather-bag-in-old-rose-picture-09.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.221Z
@@ -1835,8 +1846,8 @@ Retained backup: site/uploads/myra-mojave-leather-bag-in-old-rose-picture-09.web
 ## /uploads/myra-mojave-leather-bag-in-old-rose-picture-10.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.221Z
@@ -1846,8 +1857,8 @@ Retained backup: site/uploads/myra-mojave-leather-bag-in-old-rose-picture-10.web
 ## /uploads/myra-mojave-leather-bag-in-old-rose-picture-11.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.222Z
@@ -1857,8 +1868,8 @@ Retained backup: site/uploads/myra-mojave-leather-bag-in-old-rose-picture-11.web
 ## /uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sweatshirt-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.153Z
@@ -1868,8 +1879,8 @@ Retained backup: site/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sw
 ## /uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-shirt-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.160Z
@@ -1879,8 +1890,8 @@ Retained backup: site/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-
 ## /uploads/painterly-christmas-trees-tshirt-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.168Z
@@ -1890,8 +1901,8 @@ Retained backup: site/uploads/painterly-christmas-trees-tshirt-picture-01.webp
 ## /uploads/peridot-hairon-and-canvas-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.218Z
@@ -1901,8 +1912,8 @@ Retained backup: site/uploads/peridot-hairon-and-canvas-bag-picture-01.webp
 ## /uploads/peridot-hairon-and-canvas-bag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.218Z
@@ -1912,8 +1923,8 @@ Retained backup: site/uploads/peridot-hairon-and-canvas-bag-picture-02.webp
 ## /uploads/peridot-hairon-and-canvas-bag-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.218Z
@@ -1923,8 +1934,8 @@ Retained backup: site/uploads/peridot-hairon-and-canvas-bag-picture-03.webp
 ## /uploads/peridot-hairon-and-canvas-bag-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.218Z
@@ -1934,8 +1945,8 @@ Retained backup: site/uploads/peridot-hairon-and-canvas-bag-picture-04.webp
 ## /uploads/peridot-hairon-and-canvas-bag-picture-05.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:36.218Z
@@ -1945,8 +1956,8 @@ Retained backup: site/uploads/peridot-hairon-and-canvas-bag-picture-05.webp
 ## /uploads/pink-tooled-leather-speedy-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.481Z
@@ -1956,8 +1967,8 @@ Retained backup: site/uploads/pink-tooled-leather-speedy-bag-picture-01.webp
 ## /uploads/pink-tooled-leather-speedy-bag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.481Z
@@ -1967,8 +1978,8 @@ Retained backup: site/uploads/pink-tooled-leather-speedy-bag-picture-02.webp
 ## /uploads/red-flower-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:07.517Z
@@ -1978,8 +1989,8 @@ Retained backup: site/uploads/red-flower-picture-01.webp
 ## /uploads/red-flower-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:07.518Z
@@ -1989,8 +2000,8 @@ Retained backup: site/uploads/red-flower-picture-02.webp
 ## /uploads/red-flower-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:07.518Z
@@ -2000,8 +2011,8 @@ Retained backup: site/uploads/red-flower-picture-03.webp
 ## /uploads/red-flower-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:07.518Z
@@ -2011,8 +2022,8 @@ Retained backup: site/uploads/red-flower-picture-04.webp
 ## /uploads/red-flower-picture-05.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:07.518Z
@@ -2022,8 +2033,8 @@ Retained backup: site/uploads/red-flower-picture-05.webp
 ## /uploads/ruby-lee-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:21.367Z
@@ -2033,8 +2044,8 @@ Retained backup: site/uploads/ruby-lee-picture-01.webp
 ## /uploads/ruby-lee-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:21.368Z
@@ -2044,8 +2055,8 @@ Retained backup: site/uploads/ruby-lee-picture-02.webp
 ## /uploads/ruby-lee-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:21.368Z
@@ -2099,8 +2110,8 @@ Retained backup: site/uploads/shirley-boho-bag-picture-04.webp
 ## /uploads/smart-ass-and-pretty-donkey-blinged-out-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.162Z
@@ -2110,8 +2121,8 @@ Retained backup: site/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-01
 ## /uploads/smart-ass-and-pretty-donkey-blinged-out-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.162Z
@@ -2121,8 +2132,8 @@ Retained backup: site/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-02
 ## /uploads/smart-ass-and-pretty-donkey-blinged-out-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.162Z
@@ -2132,8 +2143,8 @@ Retained backup: site/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-03
 ## /uploads/smart-ass-and-pretty-donkey-blinged-out-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.162Z
@@ -2143,8 +2154,8 @@ Retained backup: site/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-04
 ## /uploads/snow-diva-t-shirt-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.168Z
@@ -2154,8 +2165,8 @@ Retained backup: site/uploads/snow-diva-t-shirt-picture-01.webp
 ## /uploads/the-crowned-hare-vest-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Product deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:12.102Z
@@ -2165,8 +2176,8 @@ Retained backup: site/uploads/the-crowned-hare-vest-picture-01.webp
 ## /uploads/the-crowned-hare-vest-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Product deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:12.103Z
@@ -2176,8 +2187,8 @@ Retained backup: site/uploads/the-crowned-hare-vest-picture-02.webp
 ## /uploads/the-crowned-hare-vest-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Product deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:12.103Z
@@ -2187,8 +2198,8 @@ Retained backup: site/uploads/the-crowned-hare-vest-picture-03.webp
 ## /uploads/the-crowned-hare-vest-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Product deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:12.103Z
@@ -2198,8 +2209,8 @@ Retained backup: site/uploads/the-crowned-hare-vest-picture-04.webp
 ## /uploads/the-crowned-hare-vest-picture-05.webp
 
 Category: Removed from website — backup retained
-Reason: Product deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:12.104Z
@@ -2209,8 +2220,8 @@ Retained backup: site/uploads/the-crowned-hare-vest-picture-05.webp
 ## /uploads/the-crowned-hare-vest-picture-06.webp
 
 Category: Removed from website — backup retained
-Reason: Product deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:12.104Z
@@ -2220,8 +2231,8 @@ Retained backup: site/uploads/the-crowned-hare-vest-picture-06.webp
 ## /uploads/the-crowned-hare-vest-picture-07.webp
 
 Category: Removed from website — backup retained
-Reason: Product deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:12.104Z
@@ -2231,8 +2242,8 @@ Retained backup: site/uploads/the-crowned-hare-vest-picture-07.webp
 ## /uploads/the-crowned-hare-vest-picture-08.webp
 
 Category: Removed from website — backup retained
-Reason: Product deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:12.104Z
@@ -2242,8 +2253,8 @@ Retained backup: site/uploads/the-crowned-hare-vest-picture-08.webp
 ## /uploads/the-crowned-hare-vest-picture-09.webp
 
 Category: Removed from website — backup retained
-Reason: Product deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:12.105Z
@@ -2253,8 +2264,8 @@ Retained backup: site/uploads/the-crowned-hare-vest-picture-09.webp
 ## /uploads/the-crowned-hare-vest-video-01.webm
 
 Category: Removed from website — backup retained
-Reason: Product deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:12.105Z
@@ -2264,8 +2275,8 @@ Retained backup: site/uploads/the-crowned-hare-vest-video-01.webm
 ## /uploads/the-lv-cowhide-leather-fringe-western-or-adirondack-crossbody-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.103Z
@@ -2275,8 +2286,8 @@ Retained backup: site/uploads/the-lv-cowhide-leather-fringe-western-or-adirondac
 ## /uploads/the-lv-cowhide-leather-fringe-western-or-adirondack-crossbody-bag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.103Z
@@ -2286,8 +2297,8 @@ Retained backup: site/uploads/the-lv-cowhide-leather-fringe-western-or-adirondac
 ## /uploads/the-lv-cowhide-leather-fringe-western-or-adirondack-crossbody-bag-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.103Z
@@ -2297,8 +2308,8 @@ Retained backup: site/uploads/the-lv-cowhide-leather-fringe-western-or-adirondac
 ## /uploads/the-weekender-tote-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.105Z
@@ -2308,8 +2319,8 @@ Retained backup: site/uploads/the-weekender-tote-bag-picture-01.webp
 ## /uploads/the-weekender-tote-bag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.105Z
@@ -2319,8 +2330,8 @@ Retained backup: site/uploads/the-weekender-tote-bag-picture-02.webp
 ## /uploads/the-weekender-tote-bag-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.105Z
@@ -2363,8 +2374,8 @@ Retained backup: site/uploads/turquoise-and-white-leather-speedy-bag-picture-03.
 ## /uploads/turquoise-chic-blinged-out-t-shirt-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.157Z
@@ -2374,8 +2385,8 @@ Retained backup: site/uploads/turquoise-chic-blinged-out-t-shirt-picture-01.webp
 ## /uploads/turquoise-chic-blinged-out-t-shirt-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.157Z
@@ -2385,8 +2396,8 @@ Retained backup: site/uploads/turquoise-chic-blinged-out-t-shirt-picture-02.webp
 ## /uploads/turquoise-girl-blinged-out-sweatshirt-picture-01-cropped.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.155Z
@@ -2396,8 +2407,8 @@ Retained backup: site/uploads/turquoise-girl-blinged-out-sweatshirt-picture-01-c
 ## /uploads/turquoise-junky-blinged-out-t-shirt-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:02.156Z
@@ -2407,8 +2418,8 @@ Retained backup: site/uploads/turquoise-junky-blinged-out-t-shirt-picture-01.web
 ## /uploads/upcycled-black-suede-and-brown-tooled-leather-backpack-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.103Z
@@ -2418,8 +2429,8 @@ Retained backup: site/uploads/upcycled-black-suede-and-brown-tooled-leather-back
 ## /uploads/upcycled-black-suede-and-brown-tooled-leather-backpack-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.104Z
@@ -2429,8 +2440,8 @@ Retained backup: site/uploads/upcycled-black-suede-and-brown-tooled-leather-back
 ## /uploads/upcycled-logo-barrette-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.101Z
@@ -2440,8 +2451,8 @@ Retained backup: site/uploads/upcycled-logo-barrette-picture-01.webp
 ## /uploads/upcycled-logo-barrette-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.102Z
@@ -2451,8 +2462,8 @@ Retained backup: site/uploads/upcycled-logo-barrette-picture-02.webp
 ## /uploads/upcycled-logo-barrette-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.102Z
@@ -2462,8 +2473,8 @@ Retained backup: site/uploads/upcycled-logo-barrette-picture-03.webp
 ## /uploads/upcycled-lv-canvas-pack-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.102Z
@@ -2473,8 +2484,8 @@ Retained backup: site/uploads/upcycled-lv-canvas-pack-picture-01.webp
 ## /uploads/upcycled-lv-canvas-pack-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.102Z
@@ -2484,8 +2495,8 @@ Retained backup: site/uploads/upcycled-lv-canvas-pack-picture-02.webp
 ## /uploads/upcycled-lv-canvas-pack-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.102Z
@@ -2495,8 +2506,8 @@ Retained backup: site/uploads/upcycled-lv-canvas-pack-picture-03.webp
 ## /uploads/upcycled-lv-cowhide-leather-fringe-crossbody-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.105Z
@@ -2506,8 +2517,8 @@ Retained backup: site/uploads/upcycled-lv-cowhide-leather-fringe-crossbody-bag-p
 ## /uploads/upcycled-lv-cowhide-leather-fringe-crossbody-bag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.106Z
@@ -2517,8 +2528,8 @@ Retained backup: site/uploads/upcycled-lv-cowhide-leather-fringe-crossbody-bag-p
 ## /uploads/upcycled-lv-logo-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.104Z
@@ -2528,8 +2539,8 @@ Retained backup: site/uploads/upcycled-lv-logo-bag-picture-01.webp
 ## /uploads/upcycled-lv-logo-bag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.104Z
@@ -2539,8 +2550,8 @@ Retained backup: site/uploads/upcycled-lv-logo-bag-picture-02.webp
 ## /uploads/upcycled-lv-logo-bag-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.105Z
@@ -2550,8 +2561,8 @@ Retained backup: site/uploads/upcycled-lv-logo-bag-picture-03.webp
 ## /uploads/upcycled-lv-mini-flask-bag-charm-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.106Z
@@ -2561,8 +2572,8 @@ Retained backup: site/uploads/upcycled-lv-mini-flask-bag-charm-picture-01.webp
 ## /uploads/upcycled-lv-mini-flask-bag-charm-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.106Z
@@ -2572,8 +2583,8 @@ Retained backup: site/uploads/upcycled-lv-mini-flask-bag-charm-picture-02.webp
 ## /uploads/upcycled-lv-mini-flask-bag-charm-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.106Z
@@ -2583,8 +2594,8 @@ Retained backup: site/uploads/upcycled-lv-mini-flask-bag-charm-picture-03.webp
 ## /uploads/upcycled-lv-mini-flask-bag-charm-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.106Z
@@ -2594,8 +2605,8 @@ Retained backup: site/uploads/upcycled-lv-mini-flask-bag-charm-picture-04.webp
 ## /uploads/upcycled-lv-tooled-wristlet-or-makeup-bag-picture-01.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.103Z
@@ -2605,8 +2616,8 @@ Retained backup: site/uploads/upcycled-lv-tooled-wristlet-or-makeup-bag-picture-
 ## /uploads/upcycled-lv-tooled-wristlet-or-makeup-bag-picture-02.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.103Z
@@ -2616,8 +2627,8 @@ Retained backup: site/uploads/upcycled-lv-tooled-wristlet-or-makeup-bag-picture-
 ## /uploads/upcycled-lv-tooled-wristlet-or-makeup-bag-picture-03.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.103Z
@@ -2627,8 +2638,8 @@ Retained backup: site/uploads/upcycled-lv-tooled-wristlet-or-makeup-bag-picture-
 ## /uploads/upcycled-lv-tooled-wristlet-or-makeup-bag-picture-04.webp
 
 Category: Removed from website — backup retained
-Reason: Collection deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:58.103Z
@@ -2638,8 +2649,8 @@ Retained backup: site/uploads/upcycled-lv-tooled-wristlet-or-makeup-bag-picture-
 ## Turquoise and White Leather Speedy Bag size small
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 2 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T20:17:11.971Z
@@ -2649,8 +2660,8 @@ Retained backup: collections/Adirondack Chic [6a4ffc6bf950512905f2312d]/products
 ## Red Flower
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:07.303Z
@@ -2660,8 +2671,8 @@ Retained backup: collections/Earrings [6a4ffc6ff950512905f23133]/products/Red Fl
 ## America She's Beautiful
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 5 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:57.051Z
@@ -2671,8 +2682,8 @@ Retained backup: collections/Jackets [6a4ffc71f950512905f23136]/products/America
 ## Ruby Lee
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 2 exclusive products deleted; 1 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:20.948Z
@@ -2682,8 +2693,8 @@ Retained backup: collections/Jackets [6a4ffc71f950512905f23136]/products/Ruby Le
 ## Carmen
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 2 exclusive products deleted; 1 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:20.948Z
@@ -2693,8 +2704,8 @@ Retained backup: collections/Jackets [6a4ffc71f950512905f23136]/products/Carmen 
 ## On a Bad Day there’s Always Lipstick Blinged Out Sweatshirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -2704,8 +2715,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/Sw
 ## Turquoise Chic Blinged Out T-Shirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -2715,8 +2726,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## On a Bad Day there’s Always Lipstick Blinged Out T-Shirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -2726,8 +2737,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Don't Burst My Bubble Blinged Out T-Shirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -2737,8 +2748,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Cowgirl Concert Goer T-Shirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -2748,8 +2759,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Guts, Grit And Lipstick Blinged Out T-Shirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -2759,8 +2770,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Happy Girls are the PRETTIEST! Blinged Out T-Shirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -2770,8 +2781,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Betsey Johnson Blush Satin Heels
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:24.685Z
@@ -2781,19 +2792,19 @@ Retained backup: collections/Shoes [6a4ffc80f950512905f23149]/products/Betsey Jo
 ## The Crowned Hare Vest
 
 Category: Removed from website — backup retained
-Reason: Product deleted
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:11.666Z
 Website deletion completed (UTC): 2026-12-23T22:28:11.982Z
-Retained backup: collections/Denim & Lace [6a4ffc82f950512905f2314c]/subcollections/Vests [6a4ffc82f950512905f2314d]/products/The Crowned Hare Vest [6a4ffc84f950512905f2314f]/product.json
+Retained backup: collections/Vests [6a4ffc98f950512905f2316b]/products/The Crowned Hare Vest [6a4ffc84f950512905f2314f]/product.json
 
 ## Brandi Bracelet
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 2 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:44.044Z
@@ -2803,8 +2814,8 @@ Retained backup: collections/Bracelets [6a4ffc6df950512905f23130]/products/Brand
 ## Adeline Bracelet
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 2 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:44.044Z
@@ -2814,8 +2825,8 @@ Retained backup: collections/Bracelets [6a4ffc6df950512905f23130]/products/Adeli
 ## Adirondack Chic Leather and Cowhide Overnight Duffel Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 4 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.353Z
@@ -2825,8 +2836,8 @@ Retained backup: collections/Upcycled Collaboration [6a4ffc86f950512905f23152]/s
 ## Leather Fanny Pack with Fringe
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 4 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.353Z
@@ -2836,8 +2847,8 @@ Retained backup: collections/Upcycled Collaboration [6a4ffc86f950512905f23152]/s
 ## Cowhide Leather Checkered Wallet Wristlet
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 4 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.353Z
@@ -2847,8 +2858,8 @@ Retained backup: collections/Upcycled Collaboration [6a4ffc86f950512905f23152]/s
 ## Pink Tooled Leather Speedy Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 4 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.353Z
@@ -2858,8 +2869,8 @@ Retained backup: collections/Upcycled Collaboration [6a4ffc86f950512905f23152]/s
 ## Upcycled LOGO Barrette
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -2869,8 +2880,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## Upcycled LV Canvas Pack
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -2880,8 +2891,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## Upcycled LV Tooled Wristlet or Makeup Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -2891,8 +2902,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## The LV Cowhide Leather Fringe Western (or Adirondack) Crossbody Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -2902,8 +2913,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## Upcycled Black Suede and Brown Tooled Leather Backpack
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -2913,8 +2924,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## Cowhide Lv Faux Leather Shoulder Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -2924,8 +2935,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## Upcycled LV Logo Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -2935,8 +2946,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## The Weekender Tote Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -2946,8 +2957,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## LV Upcycled Cowhide Leather Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -2957,8 +2968,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## Upcycled LV Cowhide Leather Fringe Crossbody Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -2968,8 +2979,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## Cowhide Leather Wristlet
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -2979,8 +2990,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## Upcycled LV Mini Flask Bag Charm
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -2990,8 +3001,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## Miss Cheetah
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3001,8 +3012,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Boo-Jee Boa
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3012,8 +3023,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/Bo
 ## Cheetah Boa
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3023,8 +3034,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/Bo
 ## Baby I'm a Wild Card
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3034,8 +3045,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/Bo
 ## Smart Ass and Pretty Donkey Blinged Out
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3045,8 +3056,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Feral Raccoon
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3056,8 +3067,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Masie Mallard Wildly Chic
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3067,8 +3078,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Blue Isle Cross Body Bag Small
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 8 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:35.888Z
@@ -3078,8 +3089,8 @@ Retained backup: collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags
 ## Juniper Hairon Canvas Weekender Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 8 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:35.888Z
@@ -3089,8 +3100,8 @@ Retained backup: collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags
 ## Peridot Hairon and Canvas Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 8 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:35.888Z
@@ -3100,8 +3111,8 @@ Retained backup: collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags
 ## Delphine Canvas & Hairon Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 8 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:35.888Z
@@ -3111,8 +3122,8 @@ Retained backup: collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags
 ## Lanthe Hairon and Canvas Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 8 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:35.888Z
@@ -3122,8 +3133,8 @@ Retained backup: collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags
 ## Maia Concealed Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 8 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:35.888Z
@@ -3133,8 +3144,8 @@ Retained backup: collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags
 ## Amethyst Hairon & Canvas Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 8 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:35.888Z
@@ -3144,8 +3155,8 @@ Retained backup: collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags
 ## In a While Crocodile
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3155,8 +3166,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Shirley Boho Bag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 2 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T20:17:11.971Z
@@ -3166,8 +3177,8 @@ Retained backup: collections/Adirondack Chic [6a4ffc6bf950512905f2312d]/products
 ## Jennifer’s Garden
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:34.031Z
@@ -3177,8 +3188,8 @@ Retained backup: collections/Skirts [6a6eb656683c077a1ffcd111]/products/Jennifer
 ## Farmer Mrs. Synakowski
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:38.427Z
@@ -3188,8 +3199,8 @@ Retained backup: collections/Sweaters [6a71187428f61335d771da92]/products/Farmer
 ## Myra Mojave Leather Bag in Old Rose
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 8 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:35.888Z
@@ -3199,8 +3210,8 @@ Retained backup: collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags
 ## Country GaGa
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3210,8 +3221,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Autumn Cowgirl
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3221,19 +3232,19 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Bridal Lace Ribbon Snippet Roll: Navy & Ivory, Hand Stamped Tag
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:28:31.389Z
 Website deletion completed (UTC): 2026-12-23T22:28:31.534Z
-Retained backup: collections/Adirondack Bridal Collection [6a4ffc6af950512905f2312c]/products/Bridal Lace Ribbon Snippet Roll- Navy & Ivory, Hand Stamped Tag [6aee811742b2c1028a00bd35]/product.json
+Retained backup: collections/Artisan Supplies [6a4ffc6af950512905f2312c]/products/Bridal Lace Ribbon Snippet Roll- Navy & Ivory, Hand Stamped Tag [6aee811742b2c1028a00bd35]/product.json
 
 ## Bougie Lips T-Shirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3243,8 +3254,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Highland Cow in Her Crown. Rhinestone Shirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3254,8 +3265,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Don’t Burst My Bubble! Sweatshirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3265,8 +3276,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/Sw
 ## Turquoise Girl Blinged Out Sweatshirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3276,8 +3287,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/Sw
 ## I May Look Calm Chicken T-Shirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3287,8 +3298,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## I Woke Up Like This T-shirt Blinged Out
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3298,8 +3309,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Turquoise Junky Blinged out T-Shirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3309,8 +3320,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Mischief Witch and Her Cat- Blinged Out
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3320,8 +3331,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## FRANKLY my DEAR, I don’t give a damn either! With BLING
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3331,8 +3342,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## SNOW DIVA T-shirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3342,8 +3353,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Painterly Christmas Trees Tshirt
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3353,8 +3364,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## T-Shirts
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3364,8 +3375,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-
 ## Sweatshirts
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3375,8 +3386,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/Sw
 ## Vests
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:01.946Z
@@ -3386,8 +3397,8 @@ Retained backup: collections/Denim & Lace [6a4ffc82f950512905f2314c]/subcollecti
 ## Bracelets
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:01.946Z
@@ -3397,8 +3408,8 @@ Retained backup: collections/Denim & Lace [6a4ffc82f950512905f2314c]/subcollecti
 ## Bags
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 4 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.353Z
@@ -3408,8 +3419,8 @@ Retained backup: collections/Upcycled Collaboration [6a4ffc86f950512905f23152]/s
 ## Fanny Packs
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 4 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.353Z
@@ -3419,8 +3430,8 @@ Retained backup: collections/Upcycled Collaboration [6a4ffc86f950512905f23152]/s
 ## Wallets
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 4 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:49.353Z
@@ -3430,8 +3441,8 @@ Retained backup: collections/Upcycled Collaboration [6a4ffc86f950512905f23152]/s
 ## Bags
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -3441,8 +3452,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## Wallets
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -3452,8 +3463,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## Accessories
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 12 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T23:00:57.657Z
@@ -3463,8 +3474,8 @@ Retained backup: collections/Upcycled Logo [6a4ffc8cf950512905f2315a]/subcollect
 ## Boa
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 28 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:30:01.869Z
@@ -3474,8 +3485,8 @@ Retained backup: collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/Bo
 ## Accessories
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 8 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:35.888Z
@@ -3485,8 +3496,8 @@ Retained backup: collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Acce
 ## Bags
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 8 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:35.888Z
@@ -3496,8 +3507,8 @@ Retained backup: collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags
 ## Boots
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 8 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:35.888Z
@@ -3507,8 +3518,8 @@ Retained backup: collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Boot
 ## Belts
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 8 exclusive products deleted; 0 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:35.888Z
@@ -3518,8 +3529,8 @@ Retained backup: collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Belt
 ## Spring
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 5 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:57.051Z
@@ -3529,8 +3540,8 @@ Retained backup: collections/Seasonal [6af47d7ef950512905f231c1]/subcollections/
 ## Summer
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 5 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:57.051Z
@@ -3540,8 +3551,8 @@ Retained backup: collections/Seasonal [6af47d7ef950512905f231c1]/subcollections/
 ## Fall
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 5 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:57.051Z
@@ -3551,8 +3562,8 @@ Retained backup: collections/Seasonal [6af47d7ef950512905f231c1]/subcollections/
 ## Winter
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 1 exclusive products deleted; 5 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:57.051Z
@@ -3562,8 +3573,8 @@ Retained backup: collections/Seasonal [6af47d7ef950512905f231c1]/subcollections/
 ## Christmas
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 3 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:16.241Z
@@ -3573,8 +3584,8 @@ Retained backup: collections/Holiday [6af47d7ff950512905f231c7]/subcollections/C
 ## Easter
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 3 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:16.241Z
@@ -3584,8 +3595,8 @@ Retained backup: collections/Holiday [6af47d7ff950512905f231c7]/subcollections/E
 ## Halloween
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 3 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:16.241Z
@@ -3595,8 +3606,8 @@ Retained backup: collections/Holiday [6af47d7ff950512905f231c7]/subcollections/H
 ## Independence Day
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 3 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:16.241Z
@@ -3606,8 +3617,8 @@ Retained backup: collections/Holiday [6af47d7ff950512905f231c7]/subcollections/I
 ## New Year's Day
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 3 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:16.241Z
@@ -3617,8 +3628,8 @@ Retained backup: collections/Holiday [6af47d7ff950512905f231c7]/subcollections/N
 ## St. Patrick's Day
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 3 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:16.241Z
@@ -3628,8 +3639,8 @@ Retained backup: collections/Holiday [6af47d7ff950512905f231c7]/subcollections/S
 ## Thanksgiving
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 3 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:16.241Z
@@ -3639,8 +3650,8 @@ Retained backup: collections/Holiday [6af47d7ff950512905f231c7]/subcollections/T
 ## Valentine's Day
 
 Category: Removed from website — backup retained
-Reason: Collection deleted; 0 exclusive products deleted; 3 shared products retained
-Reason source: website-audit
+Reason: Cause unknown: item disappeared between checks; no completed website deletion audit matches. Direct server, deployment, or database changes are possible but unconfirmed.
+Reason source: backup-observation
 Last seen (UTC): 2026-12-23T12:07:17.073531+00:00
 First detected missing (UTC): 2026-12-24T12:16:33.778950+00:00
 Website deletion started (UTC): 2026-12-23T22:29:16.241Z

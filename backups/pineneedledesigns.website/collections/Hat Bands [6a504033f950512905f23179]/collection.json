@@ -1,0 +1,15 @@
+{
+  "_id": "6a504033f950512905f23179",
+  "slug": "hat-bands",
+  "__v": 0,
+  "cardImage": "/images/comingsoon/comingsoon002.webp",
+  "cardImageFromProduct": false,
+  "createdAt": "2026-07-10T00:43:31.215Z",
+  "description": "Feather accents with beaded thread.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Hat Bands",
+  "showWhenEmpty": false,
+  "sortOrder": 7,
+  "updatedAt": "2026-12-24T14:19:17.869Z"
+}

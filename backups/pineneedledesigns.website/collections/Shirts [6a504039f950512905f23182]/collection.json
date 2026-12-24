@@ -1,0 +1,15 @@
+{
+  "_id": "6a504039f950512905f23182",
+  "slug": "shirts",
+  "__v": 0,
+  "cardImage": "/images/shirts/wende-choice-blinged-out-sweatshirt/wende-choice-blinged-out-sweatshirt-1a.webp",
+  "cardImageFromProduct": false,
+  "createdAt": "2026-07-10T00:43:37.317Z",
+  "description": "Blinged Out T-Shirts and Sweatshirts made to stand out.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Shirts",
+  "showWhenEmpty": false,
+  "sortOrder": 13,
+  "updatedAt": "2026-12-24T14:19:17.869Z"
+}

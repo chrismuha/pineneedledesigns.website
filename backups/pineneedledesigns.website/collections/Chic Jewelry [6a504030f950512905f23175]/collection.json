@@ -1,0 +1,15 @@
+{
+  "_id": "6a504030f950512905f23175",
+  "slug": "chic-jewelry",
+  "__v": 0,
+  "cardImage": "/images/comingsoon/comingsoon2.webp",
+  "cardImageFromProduct": false,
+  "createdAt": "2026-07-10T00:43:28.578Z",
+  "description": "Mixed metals with delicate stones.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Chic Jewelry",
+  "showWhenEmpty": false,
+  "sortOrder": 4,
+  "updatedAt": "2026-12-24T14:19:17.869Z"
+}

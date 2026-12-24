@@ -1,0 +1,44 @@
+{
+  "_id": "6a50405af950512905f231ac",
+  "legacyId": 30,
+  "__v": 0,
+  "bagTypes": [],
+  "collectionId": "6a504050f950512905f2319e",
+  "color": "",
+  "createdAt": "2026-07-10T00:44:09.675Z",
+  "customProperties": [],
+  "description": "Cowhide leather wristlet. Upcycled LV wallet bag and card holder. Small enough for your wrist or to insert in your large bag. Beautiful and convenient for running into the store. Handle is braided leather and the bag is a rich medium brown with matching two-tone cowhide. Brass metal holds the LV logo.",
+  "filters": [
+    "Wallets"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $80",
+    "Upcycled LV wallet bag and card holder",
+    "Braided leather handle",
+    "Medium brown cowhide",
+    "Free shipping"
+  ],
+  "name": "Cowhide Leather Wristlet",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
+  "photos": [
+    "/images/wristlet-3/wristlet3-01.webp",
+    "/images/wristlet-3/wristlet3-02.webp",
+    "/images/wristlet-3/wristlet3-03.webp"
+  ],
+  "price": 80,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 10,
+  "subCollectionId": "6a504050f950512905f2319f",
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [],
+  "videos": [],
+  "hidden": false
+}

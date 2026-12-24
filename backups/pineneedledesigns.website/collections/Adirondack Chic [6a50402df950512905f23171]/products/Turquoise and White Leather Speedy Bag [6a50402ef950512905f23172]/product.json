@@ -1,0 +1,41 @@
+{
+  "_id": "6a50402ef950512905f23172",
+  "legacyId": 1,
+  "__v": 0,
+  "bagTypes": [],
+  "collectionId": "6a50402df950512905f23171",
+  "color": "",
+  "createdAt": "2026-07-10T00:43:26.354Z",
+  "customProperties": [],
+  "description": "Great for us turquoise gals! Adirondack Chic.",
+  "filters": [],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $230",
+    "Size: Small",
+    "Size: Large (SOLD)",
+    "Free shipping"
+  ],
+  "name": "Turquoise and White Leather Speedy Bag",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
+  "photos": [
+    "/images/adirondack-chic-collection/torquoise-white-speedy-bag/turquoise-white-speedy-bag1.webp",
+    "/images/adirondack-chic-collection/torquoise-white-speedy-bag/turquoise-white-speedy-bag2.webp",
+    "/images/adirondack-chic-collection/torquoise-white-speedy-bag/turquoise-white-speedy-bag3.webp"
+  ],
+  "price": 230,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 0,
+  "subCollectionId": null,
+  "updatedAt": "2026-12-24T14:19:17.735Z",
+  "videoPosters": [],
+  "videos": [],
+  "hidden": false
+}

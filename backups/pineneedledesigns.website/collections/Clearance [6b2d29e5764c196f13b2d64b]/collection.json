@@ -1,0 +1,14 @@
+{
+  "_id": "6b2d29e5764c196f13b2d64b",
+  "slug": "clearance",
+  "__v": 0,
+  "cardImage": "",
+  "createdAt": "2026-12-24T14:19:17.474Z",
+  "description": "Shop our clearance designs.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Clearance",
+  "showWhenEmpty": true,
+  "sortOrder": 0,
+  "updatedAt": "2026-12-24T14:19:17.869Z"
+}

@@ -1,0 +1,15 @@
+{
+  "_id": "6a504037f950512905f2317f",
+  "slug": "limited-time",
+  "__v": 0,
+  "cardImage": "",
+  "cardImageFromProduct": false,
+  "createdAt": "2026-07-10T00:43:35.365Z",
+  "description": "A small-batch limited-time collection coming soon.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Limited-Time Collection",
+  "showWhenEmpty": false,
+  "sortOrder": 10,
+  "updatedAt": "2026-12-24T14:19:17.869Z"
+}

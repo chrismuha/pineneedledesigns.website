@@ -1,0 +1,15 @@
+{
+  "_id": "6a50405bf950512905f231ae",
+  "slug": "upcycled-denim",
+  "__v": 0,
+  "cardImage": "/images/comingsoon/comingsoon007.webp",
+  "cardImageFromProduct": false,
+  "createdAt": "2026-07-10T00:44:11.264Z",
+  "description": "One-of-a-kind patchwork silhouette.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Upcycled Denim",
+  "showWhenEmpty": false,
+  "sortOrder": 20,
+  "updatedAt": "2026-12-24T14:19:17.869Z"
+}
