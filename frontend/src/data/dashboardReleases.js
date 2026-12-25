@@ -5,7 +5,7 @@ export const dashboardReleases = [
   {
     date: 'TBD',
     summary: 'Dashboard updates and a clear history of what changed.',
-    sources: ['7e0f926', 'e8aa219', '24fb444', 'c6da375', '47e8448'],
+    sources: ['7e0f926', 'e8aa219', '24fb444', 'c6da375', '47e8448', '1808cd9'],
     categories: [
       { title: 'App updates', icon: 'bi-arrow-repeat', bullets: [
         'App update prompts now follow changes to the dashboard and its shared app code, instead of appearing after every website deployment.',
@@ -22,6 +22,8 @@ export const dashboardReleases = [
       ] },
       { title: 'Security', icon: 'bi-shield-check', bullets: [
         'Catalog and uploaded-media audit records identify the verified Cloudflare account responsible for future dashboard actions, with a shared request reference for related changes. Account identities stay out of readable GitHub backup reports and are retained in encrypted full backups.',
+        'Collection deletion cannot remove more than one exclusive product at a time; larger cleanups require deleting products individually.',
+        'Five distinct client IPs within 30 minutes trigger a 24-hour dashboard cooldown; rotating VPN exits count as IP changes, and stored identities and addresses are keyed hashes.',
       ] },
       { title: 'Success Stories', icon: 'bi-images', bullets: [
         'Dashboard Home lets you preview and publish photos to an existing Success Story or create a new story for the homepage slideshow.',
