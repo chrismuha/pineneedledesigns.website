@@ -100,6 +100,12 @@ export const deleteCollection = async (req, res) => {
     referenceId(product.collectionId) === String(collection._id)
     && !(product.additionalCollections || []).some((entry) => referenceId(entry.collectionId) !== String(collection._id))
   ));
+  if (products.length > 1) {
+    return res.status(409).json({
+      error: `This collection would permanently delete ${products.length} products. Bulk deletion is disabled; delete products individually before removing the collection.`,
+    });
+  }
+
   const retainedProducts = assignedProducts.filter((product) => !products.includes(product));
   const subcollections = await Subcollection.find({ collectionId: collection._id }).lean();
   const productIds = products.map((product) => product._id);

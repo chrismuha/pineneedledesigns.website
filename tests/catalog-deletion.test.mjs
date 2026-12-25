@@ -55,6 +55,25 @@ test('collection audit identifies cascading deletions', async () => {
   ]);
   assert.deepEqual(actions.slice(1), ['products deleted', 'subcollections deleted', 'collection deleted']);
 });
+test('collection deletion refuses a bulk product cascade', async () => {
+  actions.length = 0;
+  deletedIds.length = 0;
+  const secondProduct = { ...product, _id: '507f1f77bcf86cd799439021', name: 'Second product' };
+  assignedProducts = [product, secondProduct];
+  const blocked = {
+    statusCode: 200,
+    status(code) { this.statusCode = code; return this; },
+    json(body) { this.body = body; return this; },
+  };
+
+  await deleteCollection({ params: { id: collection._id }, body: { confirmDelete: true, confirmName: collection.name } }, blocked);
+
+  assert.equal(blocked.statusCode, 409);
+  assert.match(blocked.body.error, /permanently delete 2 products/i);
+  assert.deepEqual(deletedIds, []);
+  assert.deepEqual(actions, []);
+  assignedProducts = [product];
+});
 test('subcollection audit distinguishes retained products', async () => {
   actions.length = 0;
   await deleteSubcollection({ params: { collectionId: collection._id, subcollectionId: subcollection._id } }, res);

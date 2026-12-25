@@ -3,7 +3,9 @@ import assert from 'node:assert/strict';
 const config = { isProduction: true, cloudflareAccess: { teamDomain: 'example.cloudflareaccess.com', audience: 'expected-audience' } };
 let verifiedPayload;
 let verificationError;
+let accessDecision = { allowed: true };
 const verifiedTokens = [];
+const accessChecks = [];
 mock.module('../backend/src/config/index.js', { namedExports: { config } });
 mock.module('jose', { namedExports: {
   createRemoteJWKSet: () => 'test-keyset',
@@ -13,10 +15,13 @@ mock.module('jose', { namedExports: {
     return { payload: verifiedPayload };
   },
 } });
+mock.module('../backend/src/services/dashboardAccessSecurity.js', { namedExports: {
+  recordDashboardAccess: async (...args) => { accessChecks.push(args); return accessDecision; },
+} });
 const { requireCloudflareAccess } = await import('../backend/src/middleware/cloudflareAccess.js');
 const { getCatalogAuditContext } = await import('../backend/src/services/catalogAuditContext.js');
-const request = (headers = {}) => ({ get: (name) => headers[name], body: { email: 'spoofed@example.test' } });
-const response = () => ({ statusCode: 200, status(code) { this.statusCode = code; return this; }, json(body) { this.body = body; return this; } });
+const request = (headers = {}) => ({ ip: '203.0.113.10', get: (name) => headers[name], body: { email: 'spoofed@example.test' } });
+const response = () => ({ statusCode: 200, headers: {}, status(code) { this.statusCode = code; return this; }, set(name, value) { this.headers[name] = value; return this; }, json(body) { this.body = body; return this; } });
 
 test('only verified claims establish the audit actor; raw identity headers and tokens are not retained', async () => {
   verifiedPayload = { email: 'verified@example.test', sub: 'verified-subject', extraSecret: 'private' };
@@ -32,6 +37,7 @@ test('only verified claims establish the audit actor; raw identity headers and t
   assert.equal(JSON.stringify(stored).includes('token'), false);
   assert.equal(JSON.stringify(stored).includes('private'), false);
   assert.deepEqual(getCatalogAuditContext(), {});
+  assert.deepEqual(accessChecks.at(-1), [verifiedPayload, req.ip]);
 });
 
 test('missing or rejected credentials and identity-free payloads never reach the action', async () => {
@@ -53,6 +59,18 @@ test('cookie authentication uses the same verification and subject-only identiti
     assert.deepEqual(getCatalogAuditContext().actor, { source: 'cloudflare-access', subject: 'service-or-user-subject' });
   });
   assert.equal(verifiedTokens.at(-1).token, 'encoded-token');
+});
+
+test('rapid verified-user IP changes enforce a 24-hour cooldown before dashboard actions', async () => {
+  verifiedPayload = { email: 'verified@example.test', sub: 'verified-subject' };
+  accessDecision = { allowed: false, cooldownUntil: new Date(Date.now() + 60_000) };
+  const res = response();
+  await requireCloudflareAccess(request({ 'cf-access-jwt-assertion': 'assertion-token' }), res,
+    () => assert.fail('A cooled-down request must not reach the dashboard action'));
+  assert.equal(res.statusCode, 429);
+  assert.ok(Number(res.headers['Retry-After']) > 0);
+  assert.match(res.body.error, /24-hour security cooldown/);
+  accessDecision = { allowed: true };
 });
 
 test('local development is labelled explicitly rather than trusting a supplied identity', async () => {
