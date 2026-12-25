@@ -3,8 +3,11 @@
   "name": "Delphine Canvas & Hairon Bag",
   "collectionId": "6a54fbf1fa9d8328987ce2bc",
   "subCollectionId": "6a550f35f950512905f231b2",
+  "additionalCollections": [],
+  "hidden": false,
   "color": "",
   "size": "",
+  "sweatshirtSize": "",
   "shoeSize": "",
   "beltSize": "",
   "sizePrices": {},
@@ -40,7 +43,5 @@
   "imageWrapper": "",
   "createdAt": "2026-07-15T18:14:36.252Z",
   "updatedAt": "2026-11-11T14:47:44.603Z",
-  "__v": 1,
-  "hidden": false,
-  "additionalCollections": []
+  "__v": 1
 }

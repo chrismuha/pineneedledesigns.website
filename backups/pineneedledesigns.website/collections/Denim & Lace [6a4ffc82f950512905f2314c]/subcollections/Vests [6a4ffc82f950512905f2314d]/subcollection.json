@@ -2,10 +2,10 @@
   "_id": "6a4ffc82f950512905f2314d",
   "collectionId": "6a4ffc82f950512905f2314c",
   "name": "Vests",
-  "__v": 0,
-  "createdAt": "2026-07-09T19:54:42.646Z",
   "slug": "vests",
+  "hidden": false,
   "sortOrder": 0,
+  "createdAt": "2026-07-09T19:54:42.646Z",
   "updatedAt": "2026-11-11T14:47:44.645Z",
-  "hidden": false
+  "__v": 0
 }

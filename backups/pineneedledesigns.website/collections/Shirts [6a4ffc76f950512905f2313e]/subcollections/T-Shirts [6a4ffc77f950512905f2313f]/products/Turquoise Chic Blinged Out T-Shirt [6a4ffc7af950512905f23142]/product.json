@@ -1,60 +1,59 @@
 {
   "_id": "6a4ffc7af950512905f23142",
-  "legacyId": 7,
-  "__v": 1,
-  "bagTypes": [],
-  "collectionId": "6a4ffc76f950512905f2313e",
-  "color": "Peach, Natural, Pink, Sand, White",
-  "createdAt": "2026-07-09T19:54:33.646Z",
-  "customProperties": [],
-  "description": "Turquoise Chick is Blinged Out with fused on rhinestones on her cowboy hat and parts of her jewelry. Rustic and Chic.",
-  "filters": [
-    "T-Shirts"
-  ],
-  "freeShipping": true,
-  "imageWrapper": "image-frame",
-  "importantNotes": "",
-  "maker": "",
-  "meta": [
-    "Price: $38",
-    "Available in Peach, Natural, Pink, Sand, and White.",
-    "Free shipping"
-  ],
   "name": "Turquoise Chic Blinged Out T-Shirt",
-  "noBlingDescription": "",
-  "noBlingPrice": null,
-  "optionPlaceholders": {
-    "Style": "Select style",
-    "Size": "Select size",
-    "Color": "Select color"
-  },
-  "outOfStock": false,
+  "collectionId": "6a4ffc76f950512905f2313e",
+  "subCollectionId": "6a4ffc77f950512905f2313f",
+  "additionalCollections": [],
+  "hidden": false,
+  "color": "Peach, Natural, Pink, Sand, White",
+  "size": "Small, Medium, Large, XL, 2X, 3X",
+  "sweatshirtSize": "",
+  "shoeSize": "",
+  "beltSize": "",
+  "sizePrices": {},
+  "comfortColors": [],
+  "description": "Turquoise Chick is Blinged Out with fused on rhinestones on her cowboy hat and parts of her jewelry. Rustic and Chic.",
+  "customProperties": [],
   "photos": [
     "/uploads/turquoise-chic-blinged-out-t-shirt-picture-01.webp",
     "/uploads/turquoise-chic-blinged-out-t-shirt-picture-02.webp"
   ],
   "price": 38,
+  "hasBlingOptions": false,
+  "blingPrice": null,
   "shippingCost": 5,
-  "shoeTypes": [],
-  "size": "Small, Medium, Large, XL, 2X, 3X",
+  "freeShipping": true,
+  "outOfStock": false,
+  "quantity": 88,
   "sortOrder": 1,
-  "subCollectionId": "6a4ffc77f950512905f2313f",
-  "updatedAt": "2026-11-11T14:47:44.603Z",
-  "videoPosters": [
-    "/uploads/turquoise-chic-blinged-out-t-shirt-video-poster-01.webp"
+  "legacyId": 7,
+  "meta": [
+    "Price: $38",
+    "Available in Peach, Natural, Pink, Sand, and White.",
+    "Free shipping"
   ],
   "videos": [
     "/uploads/turquoise-chic-blinged-out-t-shirt-video-01.webm"
   ],
-  "quantity": 88,
-  "beltSize": "",
-  "blingPrice": null,
-  "hasBlingOptions": false,
-  "sizePrices": {},
-  "comfortColors": [],
+  "videoPosters": [
+    "/uploads/turquoise-chic-blinged-out-t-shirt-video-poster-01.webp"
+  ],
+  "noBlingPrice": null,
+  "noBlingDescription": "",
   "generalDescription": "",
-  "shoeSize": "",
-  "sweatshirtSize": "",
-  "hidden": false,
-  "additionalCollections": []
+  "maker": "",
+  "bagTypes": [],
+  "filters": [
+    "T-Shirts"
+  ],
+  "shoeTypes": [],
+  "imageWrapper": "image-frame",
+  "optionPlaceholders": {
+    "Style": "Select style",
+    "Size": "Select size",
+    "Color": "Select color"
+  },
+  "createdAt": "2026-07-09T19:54:33.646Z",
+  "updatedAt": "2026-11-11T14:47:44.603Z",
+  "__v": 1
 }

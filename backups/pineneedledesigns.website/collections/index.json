@@ -4,7 +4,233 @@
       "id": "6a4ecd53d2495416badfd5a4",
       "name": "Uncategorized",
       "folder": "collections/Uncategorized [6a4ecd53d2495416badfd5a4]"
+    },
+    {
+      "id": "6a4ffc6df950512905f23130",
+      "name": "Bracelets",
+      "folder": "collections/Bracelets [6a4ffc6df950512905f23130]"
+    },
+    {
+      "id": "6a4ffc6df950512905f23131",
+      "name": "Chic Jewelry",
+      "folder": "collections/Chic Jewelry [6a4ffc6df950512905f23131]"
+    },
+    {
+      "id": "6a4ffc6ef950512905f23132",
+      "name": "Cuffs",
+      "folder": "collections/Cuffs [6a4ffc6ef950512905f23132]"
+    },
+    {
+      "id": "6a4ffc6ff950512905f23133",
+      "name": "Earrings",
+      "folder": "collections/Earrings [6a4ffc6ff950512905f23133]"
+    },
+    {
+      "id": "6a4ffc70f950512905f23135",
+      "name": "Hat Bands",
+      "folder": "collections/Hat Bands [6a4ffc70f950512905f23135]"
+    },
+    {
+      "id": "6a4ffc71f950512905f23136",
+      "name": "Jackets",
+      "folder": "collections/Jackets [6a4ffc71f950512905f23136]"
+    },
+    {
+      "id": "6a4ffc74f950512905f2313a",
+      "name": "Jeans",
+      "folder": "collections/Jeans [6a4ffc74f950512905f2313a]"
+    },
+    {
+      "id": "6a4ffc74f950512905f2313b",
+      "name": "Limited-Time Collection",
+      "folder": "collections/Limited-Time Collection [6a4ffc74f950512905f2313b]"
+    },
+    {
+      "id": "6a4ffc75f950512905f2313c",
+      "name": "Necklaces",
+      "folder": "collections/Necklaces [6a4ffc75f950512905f2313c]"
+    },
+    {
+      "id": "6a4ffc76f950512905f2313e",
+      "name": "Shirts",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]"
+    },
+    {
+      "id": "6a4ffc7ff950512905f23148",
+      "name": "Purses",
+      "folder": "collections/Purses [6a4ffc7ff950512905f23148]"
+    },
+    {
+      "id": "6a4ffc82f950512905f2314c",
+      "name": "Denim & Lace",
+      "folder": "collections/Denim & Lace [6a4ffc82f950512905f2314c]"
+    },
+    {
+      "id": "6a54fbf1fa9d8328987ce2bc",
+      "name": "MYRA",
+      "folder": "collections/MYRA [6a54fbf1fa9d8328987ce2bc]"
+    },
+    {
+      "id": "6af47d7ef950512905f231c1",
+      "name": "Seasonal",
+      "folder": "collections/Seasonal [6af47d7ef950512905f231c1]"
+    },
+    {
+      "id": "6af47d7ff950512905f231c6",
+      "name": "Clearance",
+      "folder": "collections/Clearance [6af47d7ff950512905f231c6]"
+    },
+    {
+      "id": "6af47d7ff950512905f231c7",
+      "name": "Holiday",
+      "folder": "collections/Holiday [6af47d7ff950512905f231c7]"
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "6a4ffc6ff950512905f23134",
+      "name": "Red Flower",
+      "folder": "collections/Earrings [6a4ffc6ff950512905f23133]/products/Red Flower [6a4ffc6ff950512905f23134]"
+    },
+    {
+      "id": "6a4ffc72f950512905f23137",
+      "name": "America She's Beautiful",
+      "folder": "collections/Jackets [6a4ffc71f950512905f23136]/products/America She's Beautiful [6a4ffc72f950512905f23137]"
+    },
+    {
+      "id": "6a4ffc72f950512905f23138",
+      "name": "Ruby Lee",
+      "folder": "collections/Jackets [6a4ffc71f950512905f23136]/products/Ruby Lee [6a4ffc72f950512905f23138]"
+    },
+    {
+      "id": "6a4ffc73f950512905f23139",
+      "name": "Carmen",
+      "folder": "collections/Jackets [6a4ffc71f950512905f23136]/products/Carmen [6a4ffc73f950512905f23139]"
+    },
+    {
+      "id": "6a4ffc79f950512905f23141",
+      "name": "On a Bad Day there\u2019s Always Lipstick Blinged Out Sweatshirt",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/Sweatshirts [6a4ffc78f950512905f23140]/products/On a Bad Day there\u2019s Always Lipstick Blinged Out Sweatshirt [6a4ffc79f950512905f23141]"
+    },
+    {
+      "id": "6a4ffc7af950512905f23142",
+      "name": "Turquoise Chic Blinged Out T-Shirt",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-Shirts [6a4ffc77f950512905f2313f]/products/Turquoise Chic Blinged Out T-Shirt [6a4ffc7af950512905f23142]"
+    },
+    {
+      "id": "6a4ffc7bf950512905f23143",
+      "name": "On a Bad Day there\u2019s Always Lipstick Blinged Out T-Shirt",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-Shirts [6a4ffc77f950512905f2313f]/products/On a Bad Day there\u2019s Always Lipstick Blinged Out T-Shirt [6a4ffc7bf950512905f23143]"
+    },
+    {
+      "id": "6a4ffc85f950512905f23150",
+      "name": "Brandi Bracelet",
+      "folder": "collections/Bracelets [6a4ffc6df950512905f23130]/products/Brandi Bracelet [6a4ffc85f950512905f23150]"
+    },
+    {
+      "id": "6a4ffc86f950512905f23151",
+      "name": "Adeline Bracelet",
+      "folder": "collections/Bracelets [6a4ffc6df950512905f23130]/products/Adeline Bracelet [6a4ffc86f950512905f23151]"
+    },
+    {
+      "id": "6a50ae27f38cf10fb0d9754a",
+      "name": "Miss Cheetah",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-Shirts [6a4ffc77f950512905f2313f]/products/Miss Cheetah [6a50ae27f38cf10fb0d9754a]"
+    },
+    {
+      "id": "6a50f8d321d68331ea2b08f6",
+      "name": "Smart Ass and Pretty Donkey Blinged Out",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-Shirts [6a4ffc77f950512905f2313f]/products/Smart Ass and Pretty Donkey Blinged Out [6a50f8d321d68331ea2b08f6]"
+    },
+    {
+      "id": "6a544d12fa9d8328987ce2bb",
+      "name": "Masie Mallard Wildly Chic",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-Shirts [6a4ffc77f950512905f2313f]/products/Masie Mallard Wildly Chic [6a544d12fa9d8328987ce2bb]"
+    },
+    {
+      "id": "6a558e874df0858b4ff5db6c",
+      "name": "Blue Isle Cross Body Bag Small",
+      "folder": "collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags [6a550f35f950512905f231b2]/products/Blue Isle Cross Body Bag Small [6a558e874df0858b4ff5db6c]"
+    },
+    {
+      "id": "6a56a7d2b7452e6d81001c59",
+      "name": "Juniper Hairon Canvas Weekender Bag",
+      "folder": "collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags [6a550f35f950512905f231b2]/products/Juniper Hairon Canvas Weekender Bag [6a56a7d2b7452e6d81001c59]"
+    },
+    {
+      "id": "6a56bbfbb7452e6d81001c5a",
+      "name": "Peridot Hairon and Canvas Bag",
+      "folder": "collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags [6a550f35f950512905f231b2]/products/Peridot Hairon and Canvas Bag [6a56bbfbb7452e6d81001c5a]"
+    },
+    {
+      "id": "6a57ce0cf03f5ac4122e0ef2",
+      "name": "Delphine Canvas & Hairon Bag",
+      "folder": "collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags [6a550f35f950512905f231b2]/products/Delphine Canvas & Hairon Bag [6a57ce0cf03f5ac4122e0ef2]"
+    },
+    {
+      "id": "6a57d14df03f5ac4122e0ef3",
+      "name": "Lanthe Hairon and Canvas Bag",
+      "folder": "collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags [6a550f35f950512905f231b2]/products/Lanthe Hairon and Canvas Bag [6a57d14df03f5ac4122e0ef3]"
+    },
+    {
+      "id": "6a57d507f03f5ac4122e0ef4",
+      "name": "Maia Concealed Bag",
+      "folder": "collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags [6a550f35f950512905f231b2]/products/Maia Concealed Bag [6a57d507f03f5ac4122e0ef4]"
+    },
+    {
+      "id": "6a57d7e8f03f5ac4122e0ef5",
+      "name": "Amethyst Hairon & Canvas Bag",
+      "folder": "collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags [6a550f35f950512905f231b2]/products/Amethyst Hairon & Canvas Bag [6a57d7e8f03f5ac4122e0ef5]"
+    },
+    {
+      "id": "6a5ce98f54bc8485063e0b61",
+      "name": "In a While Crocodile",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-Shirts [6a4ffc77f950512905f2313f]/products/In a While Crocodile [6a5ce98f54bc8485063e0b61]"
+    },
+    {
+      "id": "6a72519e6cd8f610d01253f7",
+      "name": "Myra Mojave Leather Bag in Old Rose",
+      "folder": "collections/MYRA [6a54fbf1fa9d8328987ce2bc]/subcollections/Bags [6a550f35f950512905f231b2]/products/Myra Mojave Leather Bag in Old Rose [6a72519e6cd8f610d01253f7]"
+    },
+    {
+      "id": "6aee811742b2c1028a00bd37",
+      "name": "Highland Cow in Her Crown. Rhinestone Shirt",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-Shirts [6a4ffc77f950512905f2313f]/products/Highland Cow in Her Crown. Rhinestone Shirt [6aee811742b2c1028a00bd37]"
+    },
+    {
+      "id": "6aee811742b2c1028a00bd39",
+      "name": "Turquoise Girl Blinged Out Sweatshirt",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/Sweatshirts [6a4ffc78f950512905f23140]/products/Turquoise Girl Blinged Out Sweatshirt [6aee811742b2c1028a00bd39]"
+    },
+    {
+      "id": "6aee811742b2c1028a00bd3a",
+      "name": "I May Look Calm Chicken T-Shirt",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-Shirts [6a4ffc77f950512905f2313f]/products/I May Look Calm Chicken T-Shirt [6aee811742b2c1028a00bd3a]"
+    },
+    {
+      "id": "6aee811742b2c1028a00bd3b",
+      "name": "I Woke Up Like This T-shirt Blinged Out",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-Shirts [6a4ffc77f950512905f2313f]/products/I Woke Up Like This T-shirt Blinged Out [6aee811742b2c1028a00bd3b]"
+    },
+    {
+      "id": "6aee811742b2c1028a00bd3c",
+      "name": "Turquoise Junky Blinged out T-Shirt",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-Shirts [6a4ffc77f950512905f2313f]/products/Turquoise Junky Blinged out T-Shirt [6aee811742b2c1028a00bd3c]"
+    },
+    {
+      "id": "6aee811742b2c1028a00bd3d",
+      "name": "Mischief Witch and Her Cat- Blinged Out",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-Shirts [6a4ffc77f950512905f2313f]/products/Mischief Witch and Her Cat- Blinged Out [6aee811742b2c1028a00bd3d]"
+    },
+    {
+      "id": "6af268af294a1051fc7e7be4",
+      "name": "SNOW DIVA T-shirt",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-Shirts [6a4ffc77f950512905f2313f]/products/SNOW DIVA T-shirt [6af268af294a1051fc7e7be4]"
+    },
+    {
+      "id": "6afa3dc44184e5e1e9fa7dd5",
+      "name": "Painterly Christmas Trees Tshirt",
+      "folder": "collections/Shirts [6a4ffc76f950512905f2313e]/subcollections/T-Shirts [6a4ffc77f950512905f2313f]/products/Painterly Christmas Trees Tshirt [6afa3dc44184e5e1e9fa7dd5]"
+    }
+  ]
 }

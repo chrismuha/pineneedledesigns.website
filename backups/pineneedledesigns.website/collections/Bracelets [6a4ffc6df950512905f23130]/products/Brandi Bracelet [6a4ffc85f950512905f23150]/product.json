@@ -1,29 +1,19 @@
 {
   "_id": "6a4ffc85f950512905f23150",
-  "legacyId": 14,
-  "__v": 2,
-  "bagTypes": [],
-  "collectionId": "6a4ffc6df950512905f23130",
-  "color": "",
-  "createdAt": "2026-07-09T19:54:44.886Z",
-  "customProperties": [],
-  "description": "Brandi is a bracelet with a denim band. She is trimmed in lace flowers and has an ivory floral brooch with 3 large pearls and scattered rhinestones. Attached is bridal leaf lace with a triple circle and tiny rhinestones.",
-  "filters": [
-    "Bracelets"
-  ],
-  "freeShipping": true,
-  "imageWrapper": "image-frame",
-  "importantNotes": "",
-  "maker": "",
-  "meta": [
-    "Price: $29",
-    "Size: 7 to 7.5\"",
-    "Free shipping"
-  ],
   "name": "Brandi Bracelet",
-  "noBlingDescription": "",
-  "noBlingPrice": null,
-  "outOfStock": false,
+  "collectionId": "6a4ffc6df950512905f23130",
+  "subCollectionId": null,
+  "additionalCollections": [],
+  "hidden": false,
+  "color": "",
+  "size": "",
+  "sweatshirtSize": "",
+  "shoeSize": "",
+  "beltSize": "",
+  "sizePrices": {},
+  "comfortColors": [],
+  "description": "Brandi is a bracelet with a denim band. She is trimmed in lace flowers and has an ivory floral brooch with 3 large pearls and scattered rhinestones. Attached is bridal leaf lace with a triple circle and tiny rhinestones.",
+  "customProperties": [],
   "photos": [
     "/uploads/brandi-bracelet-picture-01.webp",
     "/uploads/brandi-bracelet-picture-02.webp",
@@ -32,27 +22,36 @@
     "/uploads/brandi-bracelet-picture-05.webp"
   ],
   "price": 29,
+  "hasBlingOptions": false,
+  "blingPrice": null,
   "shippingCost": 5,
-  "shoeTypes": [],
-  "size": "",
+  "freeShipping": true,
+  "outOfStock": false,
+  "quantity": 1,
   "sortOrder": 1,
-  "subCollectionId": null,
-  "updatedAt": "2026-11-29T18:40:55.246Z",
-  "videoPosters": [
-    "/uploads/brandi-bracelet-video-poster-01.webp"
+  "legacyId": 14,
+  "meta": [
+    "Price: $29",
+    "Size: 7 to 7.5\"",
+    "Free shipping"
   ],
   "videos": [
     "/uploads/brandi-bracelet-video-01.webm"
   ],
-  "quantity": 1,
-  "beltSize": "",
-  "blingPrice": null,
-  "hasBlingOptions": false,
-  "sizePrices": {},
-  "sweatshirtSize": "",
-  "comfortColors": [],
+  "videoPosters": [
+    "/uploads/brandi-bracelet-video-poster-01.webp"
+  ],
+  "noBlingPrice": null,
+  "noBlingDescription": "",
   "generalDescription": "",
-  "shoeSize": "",
-  "hidden": false,
-  "additionalCollections": []
+  "maker": "",
+  "bagTypes": [],
+  "filters": [
+    "Bracelets"
+  ],
+  "shoeTypes": [],
+  "imageWrapper": "image-frame",
+  "createdAt": "2026-07-09T19:54:44.886Z",
+  "updatedAt": "2026-11-29T18:40:55.246Z",
+  "__v": 2
 }

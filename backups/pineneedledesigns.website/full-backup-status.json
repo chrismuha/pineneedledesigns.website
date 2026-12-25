@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "completedAt": "2026-12-25T12:01:51.059361+00:00",
+  "completedAt": "2026-12-25T12:27:06.641742+00:00",
   "encryption": "OpenPGP",
   "recoveryKeyFingerprint": "F1696EB7201EA1CD7D06A0B24A4AF3D70DC7A959",
-  "encryptedArchiveSha256": "5b3797db4b7613892ea51aed5bd1ebd3336567c49fd5319f3320c5ea8dc001ab",
+  "encryptedArchiveSha256": "82c3b1600310279b95850dafe741c95f2e1e0fbf32fc3e779c09036bc4e06c01",
   "chunks": [
     {
       "file": "recovery.tar.gz.gpg.part-0001",
-      "bytes": 1005218,
-      "sha256": "5b3797db4b7613892ea51aed5bd1ebd3336567c49fd5319f3320c5ea8dc001ab"
+      "bytes": 1030235,
+      "sha256": "82c3b1600310279b95850dafe741c95f2e1e0fbf32fc3e779c09036bc4e06c01"
     }
   ],
-  "verifiedMediaFiles": 274,
-  "snapshot": "20261225T120151057962Z"
+  "verifiedMediaFiles": 374,
+  "snapshot": "20261225T122706639906Z"
 }

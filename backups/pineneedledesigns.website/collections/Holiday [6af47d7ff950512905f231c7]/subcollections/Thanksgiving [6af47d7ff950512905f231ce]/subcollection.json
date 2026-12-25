@@ -1,11 +1,11 @@
 {
   "_id": "6af47d7ff950512905f231ce",
   "collectionId": "6af47d7ff950512905f231c7",
-  "slug": "thanksgiving",
-  "__v": 0,
-  "createdAt": "2026-11-11T14:36:47.191Z",
   "name": "Thanksgiving",
+  "slug": "thanksgiving",
+  "hidden": false,
   "sortOrder": 6,
+  "createdAt": "2026-11-11T14:36:47.191Z",
   "updatedAt": "2026-11-11T14:47:44.645Z",
-  "hidden": false
+  "__v": 0
 }

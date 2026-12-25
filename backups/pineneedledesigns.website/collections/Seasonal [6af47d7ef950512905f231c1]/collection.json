@@ -1,14 +1,14 @@
 {
   "_id": "6af47d7ef950512905f231c1",
-  "slug": "seasonal",
-  "__v": 0,
-  "cardImage": "",
-  "createdAt": "2026-11-11T14:36:46.790Z",
-  "description": "Designs for Spring, Summer, Fall, and Winter.",
-  "hidden": false,
-  "isSystem": false,
   "name": "Seasonal",
-  "showWhenEmpty": true,
+  "slug": "seasonal",
   "sortOrder": 0,
-  "updatedAt": "2026-11-15T23:28:47.071Z"
+  "isSystem": false,
+  "description": "Designs for Spring, Summer, Fall, and Winter.",
+  "cardImage": "",
+  "hidden": false,
+  "showWhenEmpty": true,
+  "createdAt": "2026-11-11T14:36:46.790Z",
+  "updatedAt": "2026-11-15T23:28:47.071Z",
+  "__v": 0
 }
