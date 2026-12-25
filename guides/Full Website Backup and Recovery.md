@@ -29,9 +29,13 @@ must be recovered through their own account recovery procedures.
 ## Recovery key
 
 Only `scripts/backup-recovery-public.asc` belongs in GitHub. The private key is
-stored outside the checkout on the configured recovery Mac, under
-`~/Library/Application Support/Codex/Pine Needle Designs/Backup Recovery Key/`.
-Its filename is `pine-needle-backup-recovery-private.asc`.
+stored outside the checkout in Dropbox, in the customer folder
+**Account 42 → WENDE MALIANI → Website Recovery → Backup Recovery Key**.
+The customer folder is under **Chris Muha → BUSINESS → 6. CUSTOMER FILES →
+BUSINESS BILLING → CUSTOMER ACCOUNTS → PROFIT PULSE → businesses →
+Muha Computer Repair-MCR → OPEN ACCOUNTS**.
+Its filename is `pine-needle-backup-recovery-private.asc`. The former local
+Application Support location has been moved; it is not the current recovery path.
 
 Keep an additional copy of that private key in a trusted password manager or
 another independently protected location. Losing the only key makes the encrypted
@@ -59,6 +63,13 @@ Completed snapshots and historical media are retained. The job never prunes olde
 snapshots automatically. Encrypted archives are split into 32 MiB chunks to stay
 below GitHub's single-file limit. Only encrypted archive chunks, nonsensitive
 status/checksum manifests, and the existing catalog/media backup are committed.
+
+Backups live on `daily-backups`, independently of source changes on `main`.
+An empty catalog in a later snapshot does not replace the earlier dated
+snapshots. Retention depends on keeping that branch, its history, the repository,
+and the private recovery key. The daily schedule can miss changes made between
+successful runs, and a failed run does not produce a fresh completed backup.
+Do not describe this as a guarantee that every change is always recoverable.
 
 ## Decrypt and verify without changing a database
 
@@ -140,3 +151,50 @@ into an isolated local MongoDB instance. All 12 collection BSON checksums, colle
 options, and indexes matched, and all 481 uploaded files matched the media mirror.
 The test database and temporary decrypted records were removed afterward. This
 local test does not claim GitHub activation or a completed cloud upload.
+
+## Catalog recovery - December 25, 2026
+
+The production catalog was restored from the December 24, 9:01 PM Eastern
+snapshot, `20261225T020147943012Z`, in backup commit
+`d932843815c81ec50a43b6bca6e645772ea6eed6`. The restored database contains
+65 products, 30 collections, 27 subcollections, and the backed-up store settings.
+All three existing success stories were retained. Orders, payments, booking
+deposits, authorization records, and audit history were preserved.
+
+The restore replaced 207 missing media files and verified all 481 backed-up media
+files against SHA-256 checksums. Public verification found 64 distinct displayed
+products; the remaining product was hidden in the backup and remains hidden.
+All 224 media URLs referenced by the public catalog returned HTTP 200, and the
+success-story endpoint returned all three stories.
+
+Before restoration, a private safety snapshot of every live database collection,
+the existing uploads, and `backend/.env` was saved on the production server at
+`/root/pine-recovery-2026-12-25T12-05-09-754Z/`. This captures the state before
+the repair, including the empty catalog, rather than replacing the dated
+pre-deletion backup. Its directory is restricted to the server administrator.
+It includes private customer records and configuration and must not be committed
+to GitHub. `restore-result.json` records the completed restore. Copies of the
+available Nginx access log and relevant application logs were subsequently
+preserved under `incident-evidence/` in that directory.
+
+### Deletion evidence and attribution limits
+
+Database audit events place catalog removals between December 24, 9:31:54 PM and
+9:41:29 PM Eastern (December 25, 02:31:54–02:41:29 UTC). The Nginx access log
+contains 94 successful HTTP DELETE requests in that interval: product and
+collection deletion endpoints were called with the dashboard Items page as the
+reported referrer. Collection deletion also removes its subcollections. All 94
+requests report the same Chrome 157 on Windows user-agent string.
+
+These are application deletion requests, not evidence of a database reset by the
+backup exporter. The production deletion routes require a verified Cloudflare
+Access token. However, the catalog audit schema does not store the authenticated
+identity, and the available Nginx log records Cloudflare proxy addresses rather
+than the original visitor address or signed-in email. Referrers and user-agent
+strings alone cannot identify a person or establish intent.
+
+Cloudflare Access authentication logs may establish which accounts signed in.
+Authentication events alone do not prove who issued a particular deletion;
+attribution requires retained per-request identity logs or other corroboration.
+Those Cloudflare logs were not available in the connected tools during this
+investigation. No person has been identified as responsible.
