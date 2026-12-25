@@ -4,12 +4,15 @@ import fs from 'node:fs/promises'
 import os from 'node:os'
 import path from 'node:path'
 import net from 'node:net'
-import { spawn } from 'node:child_process'
+import { spawn, execFileSync } from 'node:child_process'
 import mongoose from 'mongoose'
 import { exportDatabase, mediaInventory } from '../scripts/export-full-backup.mjs'
 import { restoreDatabase } from '../scripts/restore-full-database.mjs'
 
-test('consistent BSON snapshot restores all collections, indexes and types without touching production', { timeout: 60000 }, async () => {
+let hasLocalMongo = false
+try { execFileSync('mongod', ['--version'], { stdio: 'ignore' }); hasLocalMongo = true } catch { /* Integration fixture requires a local MongoDB binary. */ }
+
+test('consistent BSON snapshot restores all collections, indexes and types without touching production', { timeout: 60000, skip: hasLocalMongo ? false : 'Local mongod is not installed; run the restore integration check on the recovery Mac.' }, async () => {
   const directory = await fs.mkdtemp(path.join(os.tmpdir(), 'pnd-backup-test-'))
   const listener = net.createServer()
   await new Promise((resolve) => listener.listen(0, '127.0.0.1', resolve))
@@ -55,9 +58,11 @@ test('consistent BSON snapshot restores all collections, indexes and types witho
     await assert.rejects(() => exportDatabase(client, 'admin', path.join(directory, 'forbidden'), mongoose.mongo.BSON), /SystemDatabase/)
   } finally {
     await client?.close()
-    const exited = new Promise((resolve) => server.once('exit', resolve))
-    server.kill('SIGTERM')
-    await exited
+    if (server.exitCode === null && server.signalCode === null) {
+      const exited = new Promise((resolve) => server.once('exit', resolve))
+      server.kill('SIGTERM')
+      await exited
+    }
     await fs.rm(directory, { recursive: true, force: true })
   }
 })
