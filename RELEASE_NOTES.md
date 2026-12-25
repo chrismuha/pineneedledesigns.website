@@ -43,6 +43,8 @@
 ### Security
 
 - Catalog and uploaded-media audit records identify the verified Cloudflare account responsible for future dashboard actions, with a shared request reference for related changes. Account identities stay out of readable GitHub backup reports and are retained in encrypted full backups.
+- Collection deletion cannot remove more than one exclusive product at a time; larger cleanups require deleting products individually.
+- Five distinct client IPs within 30 minutes trigger a 24-hour dashboard cooldown; rotating VPN exits count as IP changes, and stored identities and addresses are keyed hashes.
 
 ### Storefront
 
