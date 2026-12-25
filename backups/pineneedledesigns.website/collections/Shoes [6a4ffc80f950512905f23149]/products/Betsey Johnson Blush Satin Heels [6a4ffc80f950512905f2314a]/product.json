@@ -47,5 +47,6 @@
   "sizePrices": {},
   "sweatshirtSize": "",
   "shoeSize": "9.5",
-  "hidden": false
+  "hidden": false,
+  "additionalCollections": []
 }

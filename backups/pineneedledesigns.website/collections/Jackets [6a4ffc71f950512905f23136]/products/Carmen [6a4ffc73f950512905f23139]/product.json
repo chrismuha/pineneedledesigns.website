@@ -41,5 +41,6 @@
   "sizePrices": {},
   "sweatshirtSize": "",
   "shoeSize": "",
-  "hidden": false
+  "hidden": false,
+  "additionalCollections": []
 }

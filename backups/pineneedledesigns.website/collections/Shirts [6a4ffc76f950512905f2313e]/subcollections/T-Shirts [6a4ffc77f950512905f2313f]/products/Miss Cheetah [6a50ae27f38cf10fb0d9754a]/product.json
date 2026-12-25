@@ -40,5 +40,6 @@
   "generalDescription": "",
   "blingPrice": null,
   "sweatshirtSize": "",
-  "hidden": false
+  "hidden": false,
+  "additionalCollections": []
 }

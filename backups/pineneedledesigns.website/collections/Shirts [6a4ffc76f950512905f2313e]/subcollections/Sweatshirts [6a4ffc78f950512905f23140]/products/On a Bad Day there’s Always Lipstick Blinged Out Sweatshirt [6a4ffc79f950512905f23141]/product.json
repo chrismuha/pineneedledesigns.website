@@ -54,5 +54,6 @@
   "generalDescription": "",
   "shoeSize": "",
   "sweatshirtSize": "Small, Medium, Large, XL, 2X, 3X",
-  "hidden": false
+  "hidden": false,
+  "additionalCollections": []
 }

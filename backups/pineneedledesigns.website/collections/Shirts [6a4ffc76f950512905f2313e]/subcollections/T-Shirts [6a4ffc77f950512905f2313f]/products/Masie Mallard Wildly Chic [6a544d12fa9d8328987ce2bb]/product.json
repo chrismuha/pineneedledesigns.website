@@ -38,5 +38,6 @@
   "sizePrices": {},
   "sweatshirtSize": "",
   "blingPrice": 38,
-  "hidden": false
+  "hidden": false,
+  "additionalCollections": []
 }

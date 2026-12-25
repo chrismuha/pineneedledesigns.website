@@ -46,5 +46,6 @@
   "generalDescription": "",
   "shoeSize": "",
   "sweatshirtSize": "",
-  "hidden": false
+  "hidden": false,
+  "additionalCollections": []
 }
