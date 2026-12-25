@@ -49,6 +49,8 @@
 - Added Success Stories below booking on the homepage, starting with a large Halloween bridal portrait. The carousel loads its stories and photos from a dedicated MongoDB collection, with previous and next arrows and automatic advance when more than one photo is available, including multiple photos in one story.
 - Browse All Collections on category pages uses the website’s shared collection button styling, and browsing guidance explains that grouped collections keep their own items and filters.
 - Corrected a spelling error in the page shown for invalid URLs.
+- Homepage and collection browsing cards show titles, item counts, and clearly labelled collection or subcollection badges on solid panels below their photos, keeping text readable without image overlays.
+- Success Stories photo arrows keep matching green backgrounds and white chevrons while hovering, clicking, and changing photos, with shadow feedback and visible keyboard focus.
 - Success Stories photo arrows use compact, softly rounded buttons with clear chevrons, hover contrast, and visible keyboard focus.
 
 ### Success Stories

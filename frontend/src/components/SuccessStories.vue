@@ -217,13 +217,14 @@ onBeforeUnmount(() => {
   padding: 0;
   border: 1px solid #ffffff80;
   border-radius: 10px;
-  background: #ffffffeb;
-  color: #174c36;
+  background: #174c36;
+  color: var(--white);
   box-shadow: 0 2px 8px #00000026;
   font-size: 15pt;
   line-height: 1;
   cursor: pointer;
   appearance: none;
+  transition: box-shadow 160ms ease;
   transform: translateY(-50%);
 }
 
@@ -232,9 +233,7 @@ onBeforeUnmount(() => {
 .success-story__arrow i { pointer-events: none; }
 
 .success-story__arrow:enabled:hover {
-  background: #174c36;
-  color: #fff;
-  border-color: #174c36;
+  box-shadow: 0 4px 12px #00000040;
 }
 .success-story__arrow:focus-visible {
   outline: 3px solid #174c36;

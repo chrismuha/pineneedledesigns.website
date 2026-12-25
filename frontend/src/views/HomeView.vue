@@ -76,40 +76,14 @@
         </div>
 
         <div class="grid grid-6">
-          <article
+          <CollectionBrowseCard
             v-for="(collection, collectionIndex) in otherCollections"
             :key="collection.slug"
-            :class="['card', { disabled: collection.count === 0 && !collection.children }]"
-          >
-            <router-link v-if="collection.count > 0 || collection.children" class="card-link" :to="collection.path">
-              <img
-                :loading="collectionImageLoading(collectionIndex)"
-                :fetchpriority="collectionImagePriority(collectionIndex)"
-                decoding="async"
-                :class="['media', { 'coming-soon-image': isComingSoonImage(collection.cardImage) }]"
-                :src="collection.cardImage || '/images/comingsoon/comingsoon015.webp'"
-                :alt="collection.title"
-              />
-              <div class="body">
-                <h3>{{ uppercase(collection.title) }}</h3>
-                <div class="subtle">{{ collection.count ? itemCountLabel(collection.count) : 'Coming Soon' }}</div>
-              </div>
-            </router-link>
-            <div v-else>
-              <img
-                :loading="collectionImageLoading(collectionIndex)"
-                :fetchpriority="collectionImagePriority(collectionIndex)"
-                decoding="async"
-                :class="['media', { 'coming-soon-image': isComingSoonImage(collection.cardImage) }]"
-                :src="collection.cardImage || '/images/comingsoon/comingsoon015.webp'"
-                :alt="collection.title"
-              />
-              <div class="body">
-                <h3>{{ uppercase(collection.title) }}</h3>
-                <div class="subtle">{{ itemCountLabel(0) }}</div>
-              </div>
-            </div>
-          </article>
+            :collection="collection"
+            :can-open="collection.count > 0 || Boolean(collection.children)"
+            :loading="collectionImageLoading(collectionIndex)"
+            :priority="collectionImagePriority(collectionIndex)"
+          />
         </div>
       </div>
     </section>
@@ -129,6 +103,7 @@
 <script setup>
 import { computed, onMounted } from 'vue'
 import CollectionProductSlider from '../components/CollectionProductSlider.vue'
+import CollectionBrowseCard from '../components/CollectionBrowseCard.vue'
 import ImageSlider from '../components/ImageSlider.vue'
 import SuccessStories from '../components/SuccessStories.vue'
 import { selectNewArrivals } from '../utils/newArrivals.js'
@@ -166,9 +141,7 @@ const featuredImageLoading = (index) => (index === 0 ? 'eager' : 'lazy')
 const featuredImagePriority = (index) => (index === 0 ? 'high' : 'auto')
 const collectionImageLoading = (index) => (index < 2 ? 'eager' : 'lazy')
 const collectionImagePriority = (index) => (index === 0 ? 'high' : 'auto')
-const isComingSoonImage = (src) => !src || String(src).includes('/comingsoon/')
 const uppercase = (value) => String(value).toUpperCase()
-const itemCountLabel = (count) => `${count} ITEMS`
 
 onMounted(() => {
   const visibleImages = otherCollections.value.map((collection) => collection.cardImage)

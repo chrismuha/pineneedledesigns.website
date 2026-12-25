@@ -113,6 +113,10 @@ To edit an existing story, select it, change the title or description and choose
 
 Choose **Delete** beneath a photo and confirm **Delete photo** to remove it. Removing the cover promotes the next photo. Removing the last photo hides the story from the homepage. Its text stays in the dashboard. Select the hidden story and publish a photo to show it again.
 
+The homepage's Previous and Next arrows keep matching green backgrounds and white
+chevrons when navigating or hovering. Hover feedback uses a shadow instead of
+reversing one arrow's colors, and keyboard focus remains clearly outlined.
+
 Homepage Success Stories live in the dedicated MongoDB collection
 `successstories`. Each record holds its caption, alt text, and WebP photo bytes.
 The server imports the original Halloween story once when it starts against a
@@ -517,6 +521,11 @@ The category-page **Browse All Collections** button returns to the complete
 category list and uses the same collection button styling as the rest of the
 website. Page guidance explains the relationship between categories, collections,
 and filters.
+
+Homepage and collection browsing cards place their text on a solid panel below
+the photo. Grouped categories list their separate collections as labelled badges;
+individual collection cards list their visible subcollection filters. Names wrap
+instead of being truncated, and hidden filters stay excluded from the cards.
 
 ### Show on website
 
