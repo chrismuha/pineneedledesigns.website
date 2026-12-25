@@ -198,3 +198,25 @@ Authentication events alone do not prove who issued a particular deletion;
 attribution requires retained per-request identity logs or other corroboration.
 Those Cloudflare logs were not available in the connected tools during this
 investigation. No person has been identified as responsible.
+
+### Identity recording for future catalog actions
+
+The attribution change adds `actor.source`, the verified Cloudflare `actor.email`
+and `actor.subject` when supplied, and a server-generated `requestId` to new
+catalog audit events. Authentication must supply an email or subject identity.
+The same identity and request reference follow related media cleanup and cascading
+catalog actions, including asynchronous work. The audit is saved before the
+action, so unavailable audit storage prevents the audited mutation. Failed actions
+retain their identity and failed status.
+
+Local development is labelled explicitly. Historical events and internal callers
+without a request context remain unattributed; no identity is inferred for them.
+This identifies the authenticated account rather than proving which person used
+it. It cannot retrospectively identify the December 24 deletion requests.
+
+Only allowlisted verified identity fields are saved. Tokens, cookies, request
+bodies, and unrelated token claims are excluded. The readable backup exporter
+uses an inclusion projection that excludes actor and request-reference fields.
+The encrypted full database backup preserves these fields for private recovery
+and investigation. This behavior takes effect after deployment of the updated
+backend; preparing source changes alone does not enable it on production.

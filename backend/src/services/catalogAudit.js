@@ -4,6 +4,7 @@ import { isDeepStrictEqual } from 'node:util';
 import { Types } from 'mongoose';
 import { CatalogAuditEvent } from '../models/CatalogAuditEvent.js';
 import { config } from '../config/index.js';
+import { getCatalogAuditContext } from './catalogAuditContext.js';
 
 export const catalogTarget = (kind, record) => ({
   key: `${kind}:${record._id}`, name: String(record.name || 'Unnamed'),
@@ -21,7 +22,7 @@ export const catalogRemovalTarget = (kind, record) => ({
 });
 
 const auditedAction = async (details, action, completedChanges) => {
-  const event = await CatalogAuditEvent.create({ ...details, startedAt: new Date(), status: 'pending' });
+  const event = await CatalogAuditEvent.create({ ...details, ...getCatalogAuditContext(), startedAt: new Date(), status: 'pending' });
   let result;
   try {
     result = await action();

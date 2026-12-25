@@ -243,7 +243,14 @@ on `main` remains unchanged. To download the daily copy, clone or check out
   unmatched removals are explicitly marked cause unknown. Audit intent
   must be saved before deletion; failed or interrupted actions are never reported as
   confirmed completed deletions. An operation may partly complete before failure.
-  Audit records exclude customer information and request bodies.
+  Future authenticated dashboard actions also retain the verified Cloudflare email
+  and subject identifier in MongoDB, with a server-generated request reference
+  shared by related catalog and media events. Authentication must supply a verified
+  email or subject before a protected request proceeds. Local development is
+  explicitly labelled; older events and internal callers without request context
+  remain unattributed. Tokens, cookies, and request bodies are never stored.
+  Readable catalog snapshots and audit reports exclude the private actor and
+  request-reference fields; the encrypted full database backup retains them.
 - Exact action times are available only after this feature is deployed. Direct database
   edits and manual disk changes are detected between checks;
   they do not have dashboard deletion timestamps. Historical missing files have unknown
@@ -495,6 +502,21 @@ Deleting a sub-collection clears only that sub-collection assignment. Deleting a
 collection deletes its exclusive products, but retains shared products in their
 other collections. **Delete Item** removes the product from every collection;
 remove an additional placement in Edit Item to remove just one listing.
+
+### Storefront collection groups
+
+Jewelry, Purses & Bags, and Pants are storefront browsing categories. Jewelry
+groups Necklaces, Bracelets, and Earrings; Purses & Bags groups Myra, Adirondack
+Chic, and Upcycled Logos; Pants groups Jeans and Shorts. These are separate
+collections, not merged records or subcollections. Each keeps its own products,
+dashboard settings, and filters. Subcollections are filters within an individual
+collection. Items can also have additional collection placements with shared
+inventory, as described above.
+
+The category-page **Browse All Collections** button returns to the complete
+category list and uses the same collection button styling as the rest of the
+website. Page guidance explains the relationship between categories, collections,
+and filters.
 
 ### Show on website
 

@@ -1,6 +1,7 @@
 import { createRemoteJWKSet, jwtVerify } from 'jose';
 
 import { config } from '../config/index.js';
+import { withLocalCatalogAuditIdentity, withVerifiedCatalogAuditIdentity } from '../services/catalogAuditContext.js';
 
 const accessIssuer = `https://${config.cloudflareAccess.teamDomain}`;
 const accessKeys = createRemoteJWKSet(new URL(`${accessIssuer}/cdn-cgi/access/certs`));
@@ -22,7 +23,7 @@ const accessToken = (req) => (
 
 export const requireCloudflareAccess = async (req, res, next) => {
   // Local development does not run behind Cloudflare Access.
-  if (!config.isProduction) return next();
+  if (!config.isProduction) return withLocalCatalogAuditIdentity(next);
 
   const token = accessToken(req);
   if (!token) {
@@ -35,7 +36,7 @@ export const requireCloudflareAccess = async (req, res, next) => {
       issuer: accessIssuer,
     });
     req.cloudflareAccess = payload;
-    return next();
+    return withVerifiedCatalogAuditIdentity(payload, next);
   } catch {
     return res.status(401).json({ error: 'Cloudflare Access authentication is invalid or expired.' });
   }

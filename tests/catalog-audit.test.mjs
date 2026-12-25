@@ -88,3 +88,53 @@ test('media audit uses original URL and rejects traversal', async (t) => {
   await assert.rejects(removeUploadedMedia('/uploads/../photo.webp', 'test'));
   assert.equal(calls.length, 1);
 });
+
+const { withVerifiedCatalogAuditIdentity, withLocalCatalogAuditIdentity, getCatalogAuditContext } =
+  await import('../backend/src/services/catalogAuditContext.js');
+
+test('simultaneous verified users keep distinct identities across catalog and media removal', async (t) => {
+  t.mock.method(fs, 'unlink', async () => {});
+  const run = (email, subject) => withVerifiedCatalogAuditIdentity({ email, sub: subject, secret: 'not-for-storage' }, async () => {
+    const requestId = getCatalogAuditContext().requestId;
+    await new Promise((resolve) => setImmediate(resolve));
+    await auditedRemoval({ targets: [{ key: `products:${subject}` }], reason: 'Product deleted' }, async () => {
+      await removeUploadedMedia(`/uploads/${subject}.webp`, 'Product deleted');
+    });
+    return requestId;
+  });
+  const start = events.length;
+  const ids = await Promise.all([run('first@example.test', 'first'), run('second@example.test', 'second')]);
+  assert.notEqual(ids[0], ids[1]);
+  const recorded = events.slice(start);
+  assert.equal(recorded.length, 4);
+  for (const event of recorded) {
+    const subject = event.targets[0].key.includes('first') ? 'first' : 'second';
+    assert.deepEqual(event.actor, { source: 'cloudflare-access', email: `${subject}@example.test`, subject });
+    assert.equal(event.requestId, ids[subject === 'first' ? 0 : 1]);
+    assert.equal(event.status, 'completed');
+    assert.equal(JSON.stringify(event).includes('not-for-storage'), false);
+  }
+  assert.deepEqual(getCatalogAuditContext(), {});
+});
+
+test('failed actions retain their verified actor and fail closed when audit storage fails', async () => {
+  await withVerifiedCatalogAuditIdentity({ email: 'admin@example.test', sub: 'admin' }, async () => {
+    await assert.rejects(auditedRemoval({ targets: [], reason: 'test' }, async () => { throw new Error('write failed'); }));
+    assert.equal(events.at(-1).actor.email, 'admin@example.test');
+    assert.equal(events.at(-1).status, 'failed');
+    unavailable = true;
+    try {
+      await assert.rejects(auditedRemoval({ targets: [], reason: 'test' }, async () => assert.fail('Must save identity before deleting')));
+    } finally { unavailable = false; }
+  });
+});
+
+test('local requests are explicit and internal callers do not inherit a previous user', async () => {
+  await withLocalCatalogAuditIdentity(async () => {
+    await auditedRemoval({ targets: [], reason: 'local test' }, async () => {});
+    assert.deepEqual(events.at(-1).actor, { source: 'local-development' });
+  });
+  await auditedRemoval({ targets: [], reason: 'internal call' }, async () => {});
+  assert.equal(events.at(-1).actor, undefined);
+  assert.equal(events.at(-1).requestId, undefined);
+});

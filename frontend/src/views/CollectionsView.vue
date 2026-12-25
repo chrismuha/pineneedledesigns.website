@@ -3,10 +3,10 @@
     <div class="container">
       <div class="section-head collections-page-header">
         <h1>{{ categoryTitle || 'Shop by Category' }}</h1>
-        <router-link v-if="category" to="/collections">Browse All Collections</router-link>
+        <router-link v-if="category" class="link collection-cta" to="/collections">Browse All Collections</router-link>
       </div>
 
-      <p class="catalog-guidance">{{ category ? 'Choose a collection below, then use its filters to narrow your choices.' : 'Choose what you’re shopping for, then explore its collections and filters.' }}</p>
+      <p class="catalog-guidance">{{ category ? 'These are separate collections grouped for browsing. Choose one to see its items and filters.' : 'Browse related collections by category. Each collection keeps its own items and filters.' }}</p>
 
       <section v-for="(group, groupIndex) in collectionGroups" :key="group.title" class="collection-group">
 
@@ -69,6 +69,8 @@ onMounted(() => {
 </script>
 
 <style scoped>
+.collections-page-header { align-items: center; flex-wrap: wrap; gap: 16px 24px; }
+.collections-page-header .collection-cta { flex-shrink: 0; max-width: 100%; }
 .catalog-guidance { margin: 0 0 24px; line-height: 1.6; }
 .catalog-summary { margin: 8px 0 12px; line-height: 1.5; }
 </style>

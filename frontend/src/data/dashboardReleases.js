@@ -20,6 +20,9 @@ export const dashboardReleases = [
         'Dashboard Settings includes a discreet Version history link at the bottom, opening a dated release timeline with alphabetized categories and change bullets, plus expandable history.',
         'History dates identify recorded source changes; TBD means the release date has not been recorded, rather than confirming deployment status.',
       ] },
+      { title: 'Security', icon: 'bi-shield-check', bullets: [
+        'Catalog and uploaded-media audit records identify the verified Cloudflare account responsible for future dashboard actions, with a shared request reference for related changes. Account identities stay out of readable GitHub backup reports and are retained in encrypted full backups.',
+      ] },
       { title: 'Success Stories', icon: 'bi-images', bullets: [
         'Dashboard Home lets you preview and publish photos to an existing Success Story or create a new story for the homepage slideshow.',
         'Edit Success Story titles and descriptions, replace photos in place or delete them after confirmation. Stories with no photos stay in the dashboard until you add a photo.',

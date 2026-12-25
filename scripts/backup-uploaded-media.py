@@ -28,6 +28,8 @@ try {
   }
   const stories = await mongoose.connection.db.collection('successstories').find({}).sort({ _id: 1 }).toArray();
   result._successStories = mongoose.mongo.BSON.EJSON.serialize(stories, { relaxed: false });
+  // Keep verified administrator identities and request IDs in the encrypted
+  // full database backup only. This inclusion projection is intentionally public.
   result._auditEvents = await mongoose.connection.db.collection('catalogauditevents').find({}, {
     projection: { _id: 1, type: 1, targets: 1, changes: 1, reason: 1, startedAt: 1, completedAt: 1, status: 1 }
   }).sort({ startedAt: 1, _id: 1 }).toArray();
