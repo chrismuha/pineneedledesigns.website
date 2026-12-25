@@ -7,6 +7,10 @@
 - App update prompts now follow changes to the dashboard and its shared app code, instead of appearing after every website deployment.
 - Storefront changes, catalog content, backups, and deployment timestamps no longer create dashboard app updates.
 
+### Backups
+
+- Complete website backups include encrypted full database and private recovery settings, preserving BSON types, indexes, and collection options alongside verified uploaded media in the existing GitHub backup folder.
+
 ### Catalog
 
 - Bags and jewelry now have dedicated collection pages and menu headings: JEWELRY lists Necklaces, Bracelets, and Earrings; BAGS lists Myra, Adirondack Chic, and Upcycled Logos. Existing Purses and Chic Jewelry links open the corresponding category page, and empty jewelry collections are clearly marked Coming Soon.

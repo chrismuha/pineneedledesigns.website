@@ -1,4 +1,4 @@
-name: Daily Catalog and Media Backup
+name: Daily Complete Website Backup
 
 on:
   schedule:
@@ -44,6 +44,7 @@ jobs:
         run: |
           set -euo pipefail
           cp scripts/backup-uploaded-media.py scripts/restore-uploaded-media.py "$RUNNER_TEMP/pine-backup/"
+          cp scripts/backup-full-website.py scripts/export-full-backup.mjs scripts/backup-recovery-public.asc "$RUNNER_TEMP/pine-backup/"
           mkdir -p "$RUNNER_TEMP/pine-backup/provenance"
           for entry in MEDIA-RECOVERY-LOG.md ETSY-PRODUCT-ADDITIONS-LOG.md MEDIA-PROVENANCE.md owner-supplied media-cleanup media-updates; do
             cp -R "backups/pineneedledesigns.website/$entry" "$RUNNER_TEMP/pine-backup/provenance/"
@@ -67,6 +68,17 @@ jobs:
             --host "$DO_USER@$DO_HOST" \
             --identity "$RUNNER_TEMP/pine-backup/identity" \
             --destination "$GITHUB_WORKSPACE/backups/pineneedledesigns.website"
+      - name: Back up full database and private recovery configuration with encryption
+        env:
+          DO_HOST: ${{ secrets.DO_HOST }}
+          DO_USER: ${{ secrets.DO_USER }}
+        run: |
+          set -euo pipefail
+          python3 "$RUNNER_TEMP/pine-backup/backup-full-website.py" \
+            --host "$DO_USER@$DO_HOST" \
+            --identity "$RUNNER_TEMP/pine-backup/identity" \
+            --known-hosts "$RUNNER_TEMP/pine-backup/known_hosts" \
+            --destination "$GITHUB_WORKSPACE/backups/pineneedledesigns.website"
       - name: Commit and upload backup to GitHub
         run: |
           set -euo pipefail
@@ -81,11 +93,14 @@ jobs:
           import subprocess
           from pathlib import Path
           files = subprocess.check_output(['git', 'diff', '--cached', '--name-only', '-z']).decode().split('\0')
+          unsafe = [p for p in files if p and (p.endswith(('.bson', '.tar', '.tar.gz', '.env', '-private.asc')) or '/configuration/' in p)]
+          if unsafe:
+              raise SystemExit('Refusing to commit unencrypted private backup files.')
           oversized = [p for p in files if p and Path(p).is_file() and Path(p).stat().st_size >= 100 * 1024 * 1024]
           if oversized:
               raise SystemExit('Backup contains files exceeding the GitHub file limit: ' + ', '.join(oversized))
           PYCODE
-          git commit -m "Daily catalog and media backup $(date -u +%Y-%m-%d)"
+          git commit -m "Save daily website backup" -m "- Retain catalog, media, and encrypted full recovery snapshots."
           for attempt in 1 2 3; do
             if git ls-remote --exit-code --heads origin daily-backups; then
               git fetch origin daily-backups
@@ -103,9 +118,11 @@ jobs:
           import json, os
           from pathlib import Path
           status = json.loads(Path('backups/pineneedledesigns.website/backup-status.json').read_text())
+          full = json.loads(Path('backups/pineneedledesigns.website/full-backup-status.json').read_text())
           missing = len(status['missingFiles'])
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
               summary.write(f"Backup uploaded to the daily-backups branch.\n\nCompleted (UTC): {status['completedAt']}\n\nFiles retained: {status['filesBackedUp']}\n\nMissing referenced files: {missing}\n")
+              summary.write(f"\nEncrypted full database/configuration snapshot: {full['snapshot']}\n\nMedia files verified against the full snapshot: {full['verifiedMediaFiles']}\n\nThe private recovery key is required to restore the encrypted database and configuration.\n")
           if missing:
               print(f'::warning::{missing} referenced media files are missing. Existing backups are retained; see backup-status.json.')
           PYCODE

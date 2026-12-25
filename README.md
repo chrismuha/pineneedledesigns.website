@@ -133,9 +133,52 @@ use Cancel Order & Refund when the items should be returned to stock. Uploaded m
 `backend/uploads` directory on the application server and are served from `/uploads`; catalog media
 is not committed to the repository.
 
+### Complete daily backups in the existing GitHub backup folder
+
+The daily backup workflow combines the retained catalog/media mirror with encrypted
+full database and recovery-configuration snapshots, all under
+`backups/pineneedledesigns.website/` on the existing `daily-backups` branch.
+The repository is public: full database records and private settings are encrypted
+on the production server before transfer. Only the public recovery key is committed.
+The private recovery key must be kept outside GitHub and is required for recovery.
+
+Each encrypted snapshot captures every non-system collection in the active
+`pineneedledesigns` database using one snapshot transaction, preserving BSON types,
+collection options, indexes, identifiers, binary images, and empty collections.
+This includes orders, payments, booking deposits, application authorization records,
+settings, counters, and any future application collections. It also captures
+`backend/.env`, the running application's environment, the Nginx configuration,
+the deployed source revision, and uncommitted application-source changes. Provider
+accounts and machine-specific SSH identities are outside this website backup.
+
+Uploaded files stay in the existing retained media mirror. Each full snapshot
+contains a checksum inventory, and the backup refuses success unless the mirrored
+media matches that inventory. Database, filesystem, and configuration capture are
+separate operations; the database snapshot is consistent, but this is not an atomic
+whole-server image. Historical media must be recovered by matching checksums when a
+filename has since changed. Missing original files cannot be reconstructed.
+
+Encrypted snapshots are retained in `encrypted-full-snapshots/<UTC timestamp>/`,
+with chunks below GitHub's per-file limit and checksum manifests.
+`full-backup-status.json` reports the latest completed encrypted snapshot without
+revealing customer records. The job fails if encryption, export, media verification,
+or GitHub upload fails. Plaintext staging is temporary and removed after success
+or failure; no additional server backup schedule is installed.
+
+See [the full recovery guide](guides/Full%20Website%20Backup%20and%20Recovery.md).
+The workflow change must reach GitHub `main` before the existing daily schedule can
+use this expanded coverage. Verify a successful run before relying on it.
+
+DigitalOcean's managed MongoDB service also includes provider-controlled daily
+cluster backups and seven-day point-in-time recovery. Its restore controls were
+checked on December 24, 2026, but no cluster was restored or created. These built-in
+provider features are separate from the requested GitHub backup. Paid Droplet
+backups remain disabled; no separate DigitalOcean backup service was enabled.
+See [DigitalOcean's managed MongoDB backup features](https://docs.digitalocean.com/products/databases/mongodb/details/features/).
+
 ### Daily GitHub catalog and media backup
 
-The `Daily Catalog and Media Backup` GitHub Actions workflow runs once every
+The `Daily Complete Website Backup` GitHub Actions workflow runs once every
 24 hours at midnight in America/New_York (04:00 UTC during daylight time /
 05:00 UTC during standard time). It runs independently of both Macs and can also be started
 manually from the Actions tab. GitHub can delay scheduled runs.
@@ -156,9 +199,9 @@ GitHub failure notifications. The run summary reports missing referenced files;
 a successful backup cannot recover originals already missing from the server.
 Files of 100 MiB or more cause the Git upload step to fail rather than silently skip them.
 
-This backs up catalog records and uploaded media, not orders, payments, or the
-entire database. The repository is public: do not add credentials or private
-customer data to this backup.
+The catalog/media portion remains readable in GitHub. The encrypted full-snapshot
+portion described above covers the complete database and private recovery settings.
+Never add unencrypted private customer data or credentials to this public repository.
 
 The former Mac LaunchAgent was removed. Its last local files remain at
 `~/Website Backups/pineneedledesigns.website/`. The optional local installer and
