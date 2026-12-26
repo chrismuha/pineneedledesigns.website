@@ -1,14 +1,14 @@
 {
   "_id": "6a4ffc6ff950512905f23133",
-  "name": "Earrings",
   "slug": "earrings",
-  "sortOrder": 6,
-  "isSystem": false,
-  "description": "Red flower earrings, 2.5\" long.",
+  "__v": 0,
   "cardImage": "/uploads/earrings-collection-cover.webp",
-  "hidden": false,
-  "showWhenEmpty": false,
   "createdAt": "2026-07-09T19:54:23.134Z",
-  "updatedAt": "2026-11-11T14:47:44.631Z",
-  "__v": 0
+  "description": "Red flower earrings, 2.5\" long.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Earrings",
+  "showWhenEmpty": false,
+  "sortOrder": 6,
+  "updatedAt": "2026-11-11T14:47:44.631Z"
 }

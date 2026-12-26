@@ -1,14 +1,14 @@
 {
   "_id": "6a4ffc74f950512905f2313a",
-  "name": "Jeans",
   "slug": "jeans",
-  "sortOrder": 9,
-  "isSystem": false,
-  "description": "Sculpted fit with vintage wash.",
+  "__v": 0,
   "cardImage": "/uploads/jeans-collection-cover.webp",
-  "hidden": false,
-  "showWhenEmpty": false,
   "createdAt": "2026-07-09T19:54:28.174Z",
-  "updatedAt": "2026-11-11T14:47:44.631Z",
-  "__v": 0
+  "description": "Sculpted fit with vintage wash.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Jeans",
+  "showWhenEmpty": false,
+  "sortOrder": 9,
+  "updatedAt": "2026-11-11T14:47:44.631Z"
 }

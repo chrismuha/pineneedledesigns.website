@@ -1,14 +1,14 @@
 {
   "_id": "6a4ffc71f950512905f23136",
-  "name": "Jackets",
   "slug": "jackets",
-  "sortOrder": 8,
-  "isSystem": false,
-  "description": "This patriotic jean jacket is the ultimate tribute to classic Americana. Re-designed with satin, lace, fringe, and star studs and amber stones. Designed for the salute to America.",
+  "__v": 0,
   "cardImage": "/uploads/jackets-collection-cover.webp",
-  "hidden": false,
-  "showWhenEmpty": false,
   "createdAt": "2026-07-09T19:54:25.044Z",
-  "updatedAt": "2026-11-11T14:47:44.631Z",
-  "__v": 0
+  "description": "This patriotic jean jacket is the ultimate tribute to classic Americana. Re-designed with satin, lace, fringe, and star studs and amber stones. Designed for the salute to America.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Jackets",
+  "showWhenEmpty": false,
+  "sortOrder": 8,
+  "updatedAt": "2026-11-11T14:47:44.631Z"
 }

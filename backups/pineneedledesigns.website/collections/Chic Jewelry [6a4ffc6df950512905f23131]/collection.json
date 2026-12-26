@@ -1,14 +1,14 @@
 {
   "_id": "6a4ffc6df950512905f23131",
-  "name": "Chic Jewelry",
   "slug": "chic-jewelry",
-  "sortOrder": 4,
-  "isSystem": false,
-  "description": "Mixed metals with delicate stones.",
+  "__v": 0,
   "cardImage": "/uploads/chic-jewelry-collection-cover.webp",
-  "hidden": false,
-  "showWhenEmpty": false,
   "createdAt": "2026-07-09T19:54:21.764Z",
-  "updatedAt": "2026-11-11T14:47:44.631Z",
-  "__v": 0
+  "description": "Mixed metals with delicate stones.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Chic Jewelry",
+  "showWhenEmpty": false,
+  "sortOrder": 4,
+  "updatedAt": "2026-11-11T14:47:44.631Z"
 }

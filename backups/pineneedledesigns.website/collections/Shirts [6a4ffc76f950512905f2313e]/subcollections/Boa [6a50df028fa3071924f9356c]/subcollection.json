@@ -3,8 +3,8 @@
   "collectionId": "6a4ffc76f950512905f2313e",
   "name": "Boa",
   "slug": "boa",
-  "hidden": false,
   "sortOrder": 2,
   "createdAt": "2026-07-10T12:01:06.702Z",
-  "updatedAt": "2026-11-11T14:47:44.645Z"
+  "updatedAt": "2026-11-11T14:47:44.645Z",
+  "hidden": false
 }

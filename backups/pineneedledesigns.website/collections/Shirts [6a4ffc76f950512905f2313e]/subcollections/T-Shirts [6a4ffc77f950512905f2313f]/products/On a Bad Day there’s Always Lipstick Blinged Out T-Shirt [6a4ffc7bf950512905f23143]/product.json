@@ -1,58 +1,59 @@
 {
   "_id": "6a4ffc7bf950512905f23143",
-  "name": "On a Bad Day there\u2019s Always Lipstick Blinged Out T-Shirt",
-  "collectionId": "6a4ffc76f950512905f2313e",
-  "subCollectionId": "6a4ffc77f950512905f2313f",
-  "additionalCollections": [],
-  "hidden": false,
-  "color": "Peach, Natural, Grey, Sand, White",
-  "size": "Small, Medium, Large, XL, 2X, 3X",
-  "sweatshirtSize": "",
-  "shoeSize": "",
-  "beltSize": "",
-  "sizePrices": {},
-  "comfortColors": [],
-  "description": "WENDE's CHOICE! On a Bad Day There's ALWAYS Lipstick! Blinged Out T-shirt. Comes in Peach, Natural, Grey, Sand, and White.",
-  "customProperties": [],
-  "photos": [
-    "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-shirt-picture-01.webp"
-  ],
-  "price": 38,
-  "hasBlingOptions": true,
-  "blingPrice": null,
-  "shippingCost": 0,
-  "freeShipping": true,
-  "outOfStock": false,
-  "quantity": 88,
-  "sortOrder": 2,
   "legacyId": 8,
+  "__v": 2,
+  "bagTypes": [],
+  "collectionId": "6a4ffc76f950512905f2313e",
+  "color": "Peach, Natural, Grey, Sand, White",
+  "createdAt": "2026-07-09T19:54:34.616Z",
+  "customProperties": [],
+  "description": "WENDE's CHOICE! On a Bad Day There's ALWAYS Lipstick! Blinged Out T-shirt. Comes in Peach, Natural, Grey, Sand, and White.",
+  "filters": [
+    "T-Shirts"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
   "meta": [
     "Price: $38",
     "Available in Peach, Natural, Grey, Sand, and White.",
     "Free shipping"
   ],
-  "videos": [
-    "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-shirt-video-01.webm"
-  ],
-  "videoPosters": [
-    "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-shirt-video-poster-01.webp"
-  ],
-  "noBlingPrice": 28,
+  "name": "On a Bad Day there\u2019s Always Lipstick Blinged Out T-Shirt",
   "noBlingDescription": "WENDE's CHOICE! On a Bad Day There's ALWAYS Lipstick! T-shirt. Comes in Peach, Natural, Grey, Sand, and White.",
-  "generalDescription": "",
-  "maker": "",
-  "bagTypes": [],
-  "filters": [
-    "T-Shirts"
-  ],
-  "shoeTypes": [],
-  "imageWrapper": "image-frame",
+  "noBlingPrice": 28,
   "optionPlaceholders": {
     "Style": "Select style",
     "Size": "Select size",
     "Color": "Select color"
   },
-  "createdAt": "2026-07-09T19:54:34.616Z",
+  "outOfStock": false,
+  "photos": [
+    "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-shirt-picture-01.webp"
+  ],
+  "price": 38,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "Small, Medium, Large, XL, 2X, 3X",
+  "sortOrder": 2,
+  "subCollectionId": "6a4ffc77f950512905f2313f",
   "updatedAt": "2026-11-11T14:47:44.603Z",
-  "__v": 2
+  "videoPosters": [
+    "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-shirt-video-poster-01.webp"
+  ],
+  "videos": [
+    "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-shirt-video-01.webm"
+  ],
+  "quantity": 88,
+  "beltSize": "",
+  "blingPrice": null,
+  "hasBlingOptions": true,
+  "sizePrices": {},
+  "comfortColors": [],
+  "generalDescription": "",
+  "shoeSize": "",
+  "sweatshirtSize": "",
+  "hidden": false,
+  "additionalCollections": []
 }

@@ -3,11 +3,8 @@
   "name": "Peridot Hairon and Canvas Bag",
   "collectionId": "6a54fbf1fa9d8328987ce2bc",
   "subCollectionId": "6a550f35f950512905f231b2",
-  "additionalCollections": [],
-  "hidden": false,
   "color": "",
   "size": "",
-  "sweatshirtSize": "",
   "shoeSize": "",
   "beltSize": "",
   "sizePrices": {},
@@ -42,5 +39,7 @@
   "imageWrapper": "",
   "createdAt": "2026-07-14T22:45:15.389Z",
   "updatedAt": "2026-11-11T14:47:44.603Z",
-  "__v": 8
+  "__v": 8,
+  "hidden": false,
+  "additionalCollections": []
 }

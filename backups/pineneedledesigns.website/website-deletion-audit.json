@@ -11995,5 +11995,3695 @@
     "startedAt": "2026-12-25T12:23:15.398Z",
     "status": "completed",
     "completedAt": "2026-12-25T12:23:15.406Z"
+  },
+  {
+    "_id": "6b2e614ce01c678b457cb99b",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6aee811742b2c1028a00bd3b",
+        "name": "I Woke Up Like This T-shirt Blinged Out",
+        "before": {
+          "_id": "6aee811742b2c1028a00bd3b",
+          "name": "I Woke Up Like This T-shirt Blinged Out",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc77f950512905f2313f",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "Pink, Natural, White, Gray, Sand",
+          "size": "Small, Medium, Large, XL, 2X, 3X",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Do you wake up like this?! This blinged out lady features  all the laces, fabrics, and flowers of a royal vintage time but adorns herself with that modern pair of blinged out Cat Eye Sunglasses. Show off your Royalty! priced the same for all sizes!",
+          "customProperties": [],
+          "photos": [
+            "/uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-01.webp",
+            "/uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-02.webp",
+            "/uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-03.webp"
+          ],
+          "price": 38,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 5.99,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 9,
+          "sortOrder": 0,
+          "meta": [],
+          "videos": [
+            "/uploads/i-woke-up-like-this-t-shirt-blinged-out-video-01.webm"
+          ],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:27:56.737Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:27:56.772Z"
+  },
+  {
+    "_id": "6b2e614ce01c678b457cb99c",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-01.webp",
+        "name": "/uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:27:56.794Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:27:56.847Z"
+  },
+  {
+    "_id": "6b2e614ce01c678b457cb99d",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-02.webp",
+        "name": "/uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-02.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:27:56.798Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:27:56.846Z"
+  },
+  {
+    "_id": "6b2e614ce01c678b457cb99e",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-03.webp",
+        "name": "/uploads/i-woke-up-like-this-t-shirt-blinged-out-picture-03.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:27:56.798Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:27:56.844Z"
+  },
+  {
+    "_id": "6b2e614ce01c678b457cb99f",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/i-woke-up-like-this-t-shirt-blinged-out-video-01.webm",
+        "name": "/uploads/i-woke-up-like-this-t-shirt-blinged-out-video-01.webm"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:27:56.800Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:27:56.841Z"
+  },
+  {
+    "_id": "6b2e6150e01c678b457cb9a0",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a5ce98f54bc8485063e0b61",
+        "name": "In a While Crocodile",
+        "before": {
+          "_id": "6a5ce98f54bc8485063e0b61",
+          "name": "In a While Crocodile",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc77f950512905f2313f",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "",
+          "size": "Small, Medium, Large, XL, 2X, 3X",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Miss Croc is all glam but she will BITE. She likes to hide behind her hat and glasses and just watch. Added Bling knocks her sassy look out of the swamp!",
+          "customProperties": [],
+          "photos": [
+            "/uploads/in-a-while-crocodile-picture-01.webp"
+          ],
+          "price": 38,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 5,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 88,
+          "sortOrder": 13,
+          "meta": [],
+          "videos": [
+            "/uploads/in-a-while-crocodile-video-01.webm"
+          ],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:00.555Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:00.571Z"
+  },
+  {
+    "_id": "6b2e6150e01c678b457cb9a1",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/in-a-while-crocodile-picture-01.webp",
+        "name": "/uploads/in-a-while-crocodile-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:00.582Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:00.619Z"
+  },
+  {
+    "_id": "6b2e6150e01c678b457cb9a2",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/in-a-while-crocodile-video-01.webm",
+        "name": "/uploads/in-a-while-crocodile-video-01.webm"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:00.582Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:00.614Z"
+  },
+  {
+    "_id": "6b2e6154e01c678b457cb9a3",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a544d12fa9d8328987ce2bb",
+        "name": "Masie Mallard Wildly Chic",
+        "before": {
+          "_id": "6a544d12fa9d8328987ce2bb",
+          "name": "Masie Mallard Wildly Chic",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc77f950512905f2313f",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "Pepper, Butter, Ivory, White",
+          "size": "Small, Medium, Large, XL, 2X, 3X",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Maisy Mallard likes showing off her Adirondack Green with a couple little baubles and cat eye sunglasses!  A Must when swimming in the Pond in Old Forge New York in the Adirondacks! This shirt comes with added BLING!",
+          "customProperties": [],
+          "photos": [
+            "/uploads/masie-mallard-wildly-chic-picture-01.webp"
+          ],
+          "price": 38,
+          "hasBlingOptions": true,
+          "blingPrice": 38,
+          "shippingCost": 5,
+          "freeShipping": true,
+          "outOfStock": false,
+          "quantity": 18,
+          "sortOrder": 12,
+          "meta": [],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": 28,
+          "noBlingDescription": "Maisy Mallard likes showing off her Adirondack Green with a couple little baubles and cat eye sunglasses!  A Must when swimming in the Pond in Old Forge New York in the Adirondacks! Look for the other listing If you want to order Maisy with BLING!",
+          "generalDescription": "",
+          "maker": "Barta",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:04.981Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:05.017Z"
+  },
+  {
+    "_id": "6b2e6155e01c678b457cb9a4",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/masie-mallard-wildly-chic-picture-01.webp",
+        "name": "/uploads/masie-mallard-wildly-chic-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:05.032Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:05.040Z"
+  },
+  {
+    "_id": "6b2e615ae01c678b457cb9a5",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6aee811742b2c1028a00bd3d",
+        "name": "Mischief Witch and Her Cat- Blinged Out",
+        "before": {
+          "_id": "6aee811742b2c1028a00bd3d",
+          "name": "Mischief Witch and Her Cat- Blinged Out",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc77f950512905f2313f",
+          "additionalCollections": [
+            {
+              "collectionId": "6af47d7ef950512905f231c1",
+              "subCollectionId": "6af47d7ef950512905f231c4"
+            },
+            {
+              "collectionId": "6af47d7ff950512905f231c7",
+              "subCollectionId": "6af47d7ff950512905f231ca"
+            }
+          ],
+          "hidden": false,
+          "color": "Pink, Prism peach, Natural, White, Gray, Sand",
+          "size": "Small, Medium, Large, XL, 2X, 3X",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "In time  before Halloween! Mischief Witch is back with her little black cat! All glam and no spells. Maybe!?! She likes to stir the pot then leave on her broom with her side kick. This shirt comes decorated with rhinestones. Priced the same for all sizes!",
+          "customProperties": [],
+          "photos": [
+            "/uploads/mischief-witch-and-her-cat-blinged-out-picture-01.webp"
+          ],
+          "price": 38,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 5.99,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 100,
+          "sortOrder": 0,
+          "meta": [],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:10.945Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:10.958Z"
+  },
+  {
+    "_id": "6b2e615ae01c678b457cb9a6",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/mischief-witch-and-her-cat-blinged-out-picture-01.webp",
+        "name": "/uploads/mischief-witch-and-her-cat-blinged-out-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:10.966Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:10.972Z"
+  },
+  {
+    "_id": "6b2e6160e01c678b457cb9a7",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a50ae27f38cf10fb0d9754a",
+        "name": "Miss Cheetah",
+        "before": {
+          "_id": "6a50ae27f38cf10fb0d9754a",
+          "name": "Miss Cheetah",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc77f950512905f2313f",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "Pink, Gray, Peach, Sand, White",
+          "size": "Small, Medium, Large, XL, 2X, 3X",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Extra Extra Read All About! Cheetah in her flashy Bandana. When your fur has the perrrrfect colors, why not accessorize in the same? Goes great with a rhinestone necklace and sunglasses! With Bling.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/miss-cheetah-picture-01.jpeg"
+          ],
+          "price": 38,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 5,
+          "freeShipping": true,
+          "outOfStock": false,
+          "quantity": 88,
+          "sortOrder": 7,
+          "meta": [],
+          "videos": [
+            "/uploads/miss-cheetah-video-01.webm"
+          ],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:16.080Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:16.093Z"
+  },
+  {
+    "_id": "6b2e6160e01c678b457cb9a8",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/miss-cheetah-picture-01.jpeg",
+        "name": "/uploads/miss-cheetah-picture-01.jpeg"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:16.102Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:16.114Z"
+  },
+  {
+    "_id": "6b2e6160e01c678b457cb9a9",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/miss-cheetah-video-01.webm",
+        "name": "/uploads/miss-cheetah-video-01.webm"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:16.103Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:16.113Z"
+  },
+  {
+    "_id": "6b2e6163e01c678b457cb9aa",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a4ffc79f950512905f23141",
+        "name": "On a Bad Day there\u2019s Always Lipstick Blinged Out Sweatshirt",
+        "before": {
+          "_id": "6a4ffc79f950512905f23141",
+          "name": "On a Bad Day there\u2019s Always Lipstick Blinged Out Sweatshirt",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc78f950512905f23140",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "Peach, Natural, Grey, Sand, White",
+          "size": "",
+          "sweatshirtSize": "Small, Medium, Large, XL, 2X, 3X",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "WENDE's CHOICE! On a Bad Day There's ALWAYS Lipstick! Blinged Out sweatshirt. Comes in Peach, Natural, Grey, Sand, and White.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sweatshirt-picture-01.webp"
+          ],
+          "price": 58,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 5,
+          "freeShipping": true,
+          "outOfStock": false,
+          "quantity": 44,
+          "sortOrder": 0,
+          "legacyId": 6,
+          "meta": [
+            "Price: $58",
+            "Available in Peach, Natural, Grey, Sand, and White.",
+            "Free shipping"
+          ],
+          "videos": [
+            "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sweatshirt-video-01.webm"
+          ],
+          "videoPosters": [
+            "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sweatshirt-video-poster-02.webp"
+          ],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [
+            "Sweatshirts"
+          ],
+          "shoeTypes": [],
+          "imageWrapper": "image-frame",
+          "optionPlaceholders": {
+            "Style": "Select style",
+            "Size": "Select size",
+            "Color": "Select color"
+          }
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:19.822Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:19.840Z"
+  },
+  {
+    "_id": "6b2e6163e01c678b457cb9ab",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sweatshirt-picture-01.webp",
+        "name": "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sweatshirt-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:19.849Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:19.861Z"
+  },
+  {
+    "_id": "6b2e6163e01c678b457cb9ac",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sweatshirt-video-01.webm",
+        "name": "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sweatshirt-video-01.webm"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:19.850Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:19.858Z"
+  },
+  {
+    "_id": "6b2e6168e01c678b457cb9ad",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a4ffc7bf950512905f23143",
+        "name": "On a Bad Day there\u2019s Always Lipstick Blinged Out T-Shirt",
+        "before": {
+          "_id": "6a4ffc7bf950512905f23143",
+          "name": "On a Bad Day there\u2019s Always Lipstick Blinged Out T-Shirt",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc77f950512905f2313f",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "Peach, Natural, Grey, Sand, White",
+          "size": "Small, Medium, Large, XL, 2X, 3X",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "WENDE's CHOICE! On a Bad Day There's ALWAYS Lipstick! Blinged Out T-shirt. Comes in Peach, Natural, Grey, Sand, and White.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-shirt-picture-01.webp"
+          ],
+          "price": 38,
+          "hasBlingOptions": true,
+          "blingPrice": null,
+          "shippingCost": 0,
+          "freeShipping": true,
+          "outOfStock": false,
+          "quantity": 88,
+          "sortOrder": 2,
+          "legacyId": 8,
+          "meta": [
+            "Price: $38",
+            "Available in Peach, Natural, Grey, Sand, and White.",
+            "Free shipping"
+          ],
+          "videos": [
+            "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-shirt-video-01.webm"
+          ],
+          "videoPosters": [
+            "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-shirt-video-poster-01.webp"
+          ],
+          "noBlingPrice": 28,
+          "noBlingDescription": "WENDE's CHOICE! On a Bad Day There's ALWAYS Lipstick! T-shirt. Comes in Peach, Natural, Grey, Sand, and White.",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [
+            "T-Shirts"
+          ],
+          "shoeTypes": [],
+          "imageWrapper": "image-frame",
+          "optionPlaceholders": {
+            "Style": "Select style",
+            "Size": "Select size",
+            "Color": "Select color"
+          }
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:24.931Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:24.946Z"
+  },
+  {
+    "_id": "6b2e6168e01c678b457cb9ae",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-shirt-picture-01.webp",
+        "name": "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-shirt-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:24.956Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:24.967Z"
+  },
+  {
+    "_id": "6b2e6168e01c678b457cb9af",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-shirt-video-01.webm",
+        "name": "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-t-shirt-video-01.webm"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:24.957Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:24.965Z"
+  },
+  {
+    "_id": "6b2e616ee01c678b457cb9b0",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6afa3dc44184e5e1e9fa7dd5",
+        "name": "Painterly Christmas Trees Tshirt",
+        "before": {
+          "_id": "6afa3dc44184e5e1e9fa7dd5",
+          "name": "Painterly Christmas Trees Tshirt",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc77f950512905f2313f",
+          "additionalCollections": [
+            {
+              "collectionId": "6af47d7ef950512905f231c1",
+              "subCollectionId": null
+            },
+            {
+              "collectionId": "6af47d7ff950512905f231c7",
+              "subCollectionId": "6af47d7ff950512905f231c8"
+            }
+          ],
+          "hidden": false,
+          "color": "",
+          "size": "2X, 3X",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [
+            "Grey"
+          ],
+          "description": "Painterly Christmas Trees Shirt. Unisex sizes S-3X. Runs bigger than women\u2019s sizes. Comfort Colors. Beautiful trees in a painted palette look. Great shirt for every artist. Black/white/gold; gold leopard print; and soft strokes of different colors; and a star on top of each tree.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/painterly-christmas-trees-tshirt-picture-01.webp"
+          ],
+          "price": 36,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 5,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 2,
+          "sortOrder": 17,
+          "meta": [],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:30.023Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:30.037Z"
+  },
+  {
+    "_id": "6b2e616ee01c678b457cb9b1",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/painterly-christmas-trees-tshirt-picture-01.webp",
+        "name": "/uploads/painterly-christmas-trees-tshirt-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:30.049Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:30.058Z"
+  },
+  {
+    "_id": "6b2e6173e01c678b457cb9b2",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a50f8d321d68331ea2b08f6",
+        "name": "Smart Ass and Pretty Donkey Blinged Out",
+        "before": {
+          "_id": "6a50f8d321d68331ea2b08f6",
+          "name": "Smart Ass and Pretty Donkey Blinged Out",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc77f950512905f2313f",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "Gray, Peach, Pink, Sand, White",
+          "size": "Small, Medium, Large, XL, 2X, 3X",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "She is Donkey Queen and she is soooo SMART. This Girly Girl shows you she is more than a Smart A$$. She loves her rhinestone necklace and cat eye sunglasses!  Bling knocks it out of the park! All sizes SAME price! Go ahead advertise you are a smart ass or get it for someone you know who is. Great for birthdays, weddings, and Christmas too!",
+          "customProperties": [],
+          "photos": [
+            "/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-01.webp",
+            "/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-02.webp",
+            "/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-03.webp",
+            "/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-04.webp"
+          ],
+          "price": 38,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 5,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 88,
+          "sortOrder": 10,
+          "meta": [],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:35.094Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:35.140Z"
+  },
+  {
+    "_id": "6b2e6173e01c678b457cb9b3",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-01.webp",
+        "name": "/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:35.149Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:35.171Z"
+  },
+  {
+    "_id": "6b2e6173e01c678b457cb9b4",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-02.webp",
+        "name": "/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-02.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:35.149Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:35.170Z"
+  },
+  {
+    "_id": "6b2e6173e01c678b457cb9b5",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-03.webp",
+        "name": "/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-03.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:35.149Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:35.169Z"
+  },
+  {
+    "_id": "6b2e6173e01c678b457cb9b6",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-04.webp",
+        "name": "/uploads/smart-ass-and-pretty-donkey-blinged-out-picture-04.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:35.150Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:35.168Z"
+  },
+  {
+    "_id": "6b2e6179e01c678b457cb9b7",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6af268af294a1051fc7e7be4",
+        "name": "SNOW DIVA T-shirt",
+        "before": {
+          "_id": "6af268af294a1051fc7e7be4",
+          "name": "SNOW DIVA T-shirt",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc77f950512905f2313f",
+          "additionalCollections": [
+            {
+              "collectionId": "6af47d7ef950512905f231c1",
+              "subCollectionId": "6af47d7ef950512905f231c5"
+            }
+          ],
+          "hidden": false,
+          "color": "",
+          "size": "Small, Medium, XL, 2X, 3X",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [
+            "Brick"
+          ],
+          "description": "Snow woman dressed to the 9\u2019s. Carrots and coal buttons are just not enough! A check and leopard prints swirl this Snow Diva. Order in Comfort Color Brick. So cute! She melts your heart, but not too much!!! Sizes S-3X. Unisex. They run bigger than women sizes",
+          "customProperties": [],
+          "photos": [
+            "/uploads/snow-diva-t-shirt-picture-01.webp"
+          ],
+          "price": 36,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 5,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 6,
+          "sortOrder": 16,
+          "meta": [],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:41.627Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:41.648Z"
+  },
+  {
+    "_id": "6b2e6179e01c678b457cb9b8",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/snow-diva-t-shirt-picture-01.webp",
+        "name": "/uploads/snow-diva-t-shirt-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:41.659Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:41.666Z"
+  },
+  {
+    "_id": "6b2e617de01c678b457cb9b9",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a4ffc7af950512905f23142",
+        "name": "Turquoise Chic Blinged Out T-Shirt",
+        "before": {
+          "_id": "6a4ffc7af950512905f23142",
+          "name": "Turquoise Chic Blinged Out T-Shirt",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc77f950512905f2313f",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "Peach, Natural, Pink, Sand, White",
+          "size": "Small, Medium, Large, XL, 2X, 3X",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Turquoise Chick is Blinged Out with fused on rhinestones on her cowboy hat and parts of her jewelry. Rustic and Chic.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/turquoise-chic-blinged-out-t-shirt-picture-01.webp",
+            "/uploads/turquoise-chic-blinged-out-t-shirt-picture-02.webp"
+          ],
+          "price": 38,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 5,
+          "freeShipping": true,
+          "outOfStock": false,
+          "quantity": 88,
+          "sortOrder": 1,
+          "legacyId": 7,
+          "meta": [
+            "Price: $38",
+            "Available in Peach, Natural, Pink, Sand, and White.",
+            "Free shipping"
+          ],
+          "videos": [
+            "/uploads/turquoise-chic-blinged-out-t-shirt-video-01.webm"
+          ],
+          "videoPosters": [
+            "/uploads/turquoise-chic-blinged-out-t-shirt-video-poster-01.webp"
+          ],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [
+            "T-Shirts"
+          ],
+          "shoeTypes": [],
+          "imageWrapper": "image-frame",
+          "optionPlaceholders": {
+            "Style": "Select style",
+            "Size": "Select size",
+            "Color": "Select color"
+          }
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:45.759Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:45.772Z"
+  },
+  {
+    "_id": "6b2e617de01c678b457cb9ba",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/turquoise-chic-blinged-out-t-shirt-picture-01.webp",
+        "name": "/uploads/turquoise-chic-blinged-out-t-shirt-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:45.782Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:45.798Z"
+  },
+  {
+    "_id": "6b2e617de01c678b457cb9bb",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/turquoise-chic-blinged-out-t-shirt-picture-02.webp",
+        "name": "/uploads/turquoise-chic-blinged-out-t-shirt-picture-02.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:45.783Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:45.799Z"
+  },
+  {
+    "_id": "6b2e617de01c678b457cb9bc",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/turquoise-chic-blinged-out-t-shirt-video-01.webm",
+        "name": "/uploads/turquoise-chic-blinged-out-t-shirt-video-01.webm"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:45.783Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:45.800Z"
+  },
+  {
+    "_id": "6b2e6182e01c678b457cb9bd",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6aee811742b2c1028a00bd39",
+        "name": "Turquoise Girl Blinged Out Sweatshirt",
+        "before": {
+          "_id": "6aee811742b2c1028a00bd39",
+          "name": "Turquoise Girl Blinged Out Sweatshirt",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc78f950512905f23140",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "Prism Peach, Natural, Sand, White, Pink, Gray",
+          "size": "",
+          "sweatshirtSize": "Small, Medium, Large, XL, 2X, 3X",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Turquoise Girl in her cowgirl hat. Nice for that rodeo party girl! Shown in Sand.  A touch of bling highlights her hat and turquoise jewelry! Priced the same for all sizes and colors listed.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/turquoise-girl-blinged-out-sweatshirt-picture-01-cropped.webp"
+          ],
+          "price": 59,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 5.99,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 100,
+          "sortOrder": 0,
+          "meta": [],
+          "videos": [
+            "/uploads/turquoise-girl-blinged-out-sweatshirt-video-01.webm"
+          ],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:50.979Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:50.992Z"
+  },
+  {
+    "_id": "6b2e6183e01c678b457cb9be",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/turquoise-girl-blinged-out-sweatshirt-picture-01-cropped.webp",
+        "name": "/uploads/turquoise-girl-blinged-out-sweatshirt-picture-01-cropped.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:51.013Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:51.024Z"
+  },
+  {
+    "_id": "6b2e6183e01c678b457cb9bf",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/turquoise-girl-blinged-out-sweatshirt-video-01.webm",
+        "name": "/uploads/turquoise-girl-blinged-out-sweatshirt-video-01.webm"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:51.013Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:51.024Z"
+  },
+  {
+    "_id": "6b2e6186e01c678b457cb9c0",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6aee811742b2c1028a00bd3c",
+        "name": "Turquoise Junky Blinged out T-Shirt",
+        "before": {
+          "_id": "6aee811742b2c1028a00bd3c",
+          "name": "Turquoise Junky Blinged out T-Shirt",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc77f950512905f2313f",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "Prism Peach, Natural, Sand, White, Pink, Gray",
+          "size": "Small, Medium, Large, XL, 2X, 3X",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Perfect shirt for someone who loves and collects Turquoise. Such a great gift for that turquoise person too!  All sizes are priced the same. This shirt comes with rhinestones for that added sparkle.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/turquoise-junky-blinged-out-t-shirt-picture-01.webp"
+          ],
+          "price": 38,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 5.99,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 88,
+          "sortOrder": 0,
+          "meta": [],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:54.954Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:54.969Z"
+  },
+  {
+    "_id": "6b2e6186e01c678b457cb9c1",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/turquoise-junky-blinged-out-t-shirt-picture-01.webp",
+        "name": "/uploads/turquoise-junky-blinged-out-t-shirt-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:54.977Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:54.983Z"
+  },
+  {
+    "_id": "6b2e618ae01c678b457cb9c2",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6aee811742b2c1028a00bd3a",
+        "name": "I May Look Calm Chicken T-Shirt",
+        "before": {
+          "_id": "6aee811742b2c1028a00bd3a",
+          "name": "I May Look Calm Chicken T-Shirt",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc77f950512905f2313f",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "Natural",
+          "size": "Small, Medium, Large, XL, 2X, 3X",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "\u201cI may look calm but in my head I\u2019ve pecked you 3 times!\u201d This is your shirt if you love chickens! Or do you know someone who has chickens? This shirt comes in  \ncolor natural. Is very  colorful and please notice the Glasses and the accented BLING! All sizes SAME price!",
+          "customProperties": [],
+          "photos": [
+            "/uploads/i-may-look-calm-chicken-t-shirt-picture-01.webp",
+            "/uploads/i-may-look-calm-chicken-t-shirt-picture-02.webp",
+            "/uploads/i-may-look-calm-chicken-t-shirt-picture-03.webp"
+          ],
+          "price": 38,
+          "hasBlingOptions": true,
+          "blingPrice": 38,
+          "shippingCost": 5.99,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 176,
+          "sortOrder": 0,
+          "meta": [],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": 28,
+          "noBlingDescription": "\u201cI may look calm but in my head I\u2019ve pecked you 3 times!\u201d This is your shirt if you love chickens! Or do you know someone who has chickens? This shirt comes in  \ncolor natural. Is very  colorful and please notice the Glasses!! All sizes SAME price!",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:58.565Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:58.582Z"
+  },
+  {
+    "_id": "6b2e618ae01c678b457cb9c3",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/i-may-look-calm-chicken-t-shirt-picture-01.webp",
+        "name": "/uploads/i-may-look-calm-chicken-t-shirt-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:58.600Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:58.616Z"
+  },
+  {
+    "_id": "6b2e618ae01c678b457cb9c4",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/i-may-look-calm-chicken-t-shirt-picture-02.webp",
+        "name": "/uploads/i-may-look-calm-chicken-t-shirt-picture-02.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:58.601Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:58.613Z"
+  },
+  {
+    "_id": "6b2e618ae01c678b457cb9c5",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/i-may-look-calm-chicken-t-shirt-picture-03.webp",
+        "name": "/uploads/i-may-look-calm-chicken-t-shirt-picture-03.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:28:58.602Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:28:58.615Z"
+  },
+  {
+    "_id": "6b2e618fe01c678b457cb9c6",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6aee811742b2c1028a00bd37",
+        "name": "Highland Cow in Her Crown. Rhinestone Shirt",
+        "before": {
+          "_id": "6aee811742b2c1028a00bd37",
+          "name": "Highland Cow in Her Crown. Rhinestone Shirt",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "subCollectionId": "6a4ffc77f950512905f2313f",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "Natural, Gray",
+          "size": "Small, Medium, Large, XL, 2X, 3X",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "The Queen Highland Cow in her glory. Sparkley rhinestones added to her dressing.  Shown in color Natural. For the Highland Cow lovers! Priced the same for all sizes!",
+          "customProperties": [],
+          "photos": [
+            "/uploads/highland-cow-in-her-crown-rhinestone-shirt-picture-01-cropped.webp",
+            "/uploads/highland-cow-in-her-crown-rhinestone-shirt-picture-02.webp"
+          ],
+          "price": 38,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 5.99,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 23,
+          "sortOrder": 0,
+          "meta": [],
+          "videos": [
+            "/uploads/highland-cow-in-her-crown-rhinestone-shirt-video-01.webm"
+          ],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:03.280Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:03.295Z"
+  },
+  {
+    "_id": "6b2e618fe01c678b457cb9c7",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/highland-cow-in-her-crown-rhinestone-shirt-picture-01-cropped.webp",
+        "name": "/uploads/highland-cow-in-her-crown-rhinestone-shirt-picture-01-cropped.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:03.305Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:03.321Z"
+  },
+  {
+    "_id": "6b2e618fe01c678b457cb9c8",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/highland-cow-in-her-crown-rhinestone-shirt-picture-02.webp",
+        "name": "/uploads/highland-cow-in-her-crown-rhinestone-shirt-picture-02.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:03.306Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:03.320Z"
+  },
+  {
+    "_id": "6b2e618fe01c678b457cb9c9",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/highland-cow-in-her-crown-rhinestone-shirt-video-01.webm",
+        "name": "/uploads/highland-cow-in-her-crown-rhinestone-shirt-video-01.webm"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:03.306Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:03.321Z"
+  },
+  {
+    "_id": "6b2e6193e01c678b457cb9ca",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6a4ffc76f950512905f2313e",
+        "name": "Shirts",
+        "before": {
+          "_id": "6a4ffc76f950512905f2313e",
+          "name": "Shirts",
+          "slug": "shirts",
+          "sortOrder": 13,
+          "isSystem": false,
+          "description": "Blinged Out T-Shirts and Sweatshirts made to stand out.",
+          "cardImage": "",
+          "hidden": false,
+          "showWhenEmpty": false
+        }
+      },
+      {
+        "key": "subcollections:6a4ffc77f950512905f2313f",
+        "name": "T-Shirts",
+        "before": {
+          "_id": "6a4ffc77f950512905f2313f",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "name": "T-Shirts",
+          "slug": "t-shirts",
+          "hidden": false,
+          "sortOrder": 0
+        }
+      },
+      {
+        "key": "subcollections:6a4ffc78f950512905f23140",
+        "name": "Sweatshirts",
+        "before": {
+          "_id": "6a4ffc78f950512905f23140",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "name": "Sweatshirts",
+          "slug": "sweatshirts",
+          "hidden": false,
+          "sortOrder": 1
+        }
+      },
+      {
+        "key": "subcollections:6a50df028fa3071924f9356c",
+        "name": "Boa",
+        "before": {
+          "_id": "6a50df028fa3071924f9356c",
+          "collectionId": "6a4ffc76f950512905f2313e",
+          "name": "Boa",
+          "slug": "boa",
+          "hidden": false,
+          "sortOrder": 2
+        }
+      }
+    ],
+    "reason": "Collection deleted; 0 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:29:07.335Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:07.365Z"
+  },
+  {
+    "_id": "6b2e619ae01c678b457cb9cb",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a57d7e8f03f5ac4122e0ef5",
+        "name": "Amethyst Hairon & Canvas Bag",
+        "before": {
+          "_id": "6a57d7e8f03f5ac4122e0ef5",
+          "name": "Amethyst Hairon & Canvas Bag",
+          "collectionId": "6a54fbf1fa9d8328987ce2bc",
+          "subCollectionId": "6a550f35f950512905f231b2",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "",
+          "size": "",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "A large bag unique for holding smaller belongings.  And the zipper snaps shut to keep them safe! As you can see from the pictures, this pouch stands up on its own.  MYRA Logo liner of course inside.  If you have to carry a lot for work or pleasure, Amethyst is the perfect bag.\r\nWidth 18\u201d, Height 15\u201d, Handle 13\u201d, Depth 4\u201d\r\nCanvas, Hairon, and tooled leather.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/amethyst-hairon-canvas-bag-picture-01.webp",
+            "/uploads/amethyst-hairon-canvas-bag-picture-02.webp",
+            "/uploads/amethyst-hairon-canvas-bag-picture-03.webp",
+            "/uploads/amethyst-hairon-canvas-bag-picture-04.webp",
+            "/uploads/amethyst-hairon-canvas-bag-picture-05.webp"
+          ],
+          "price": 79,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 0,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 1,
+          "sortOrder": 6,
+          "meta": [],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:14.259Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:14.271Z"
+  },
+  {
+    "_id": "6b2e619ae01c678b457cb9cc",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/amethyst-hairon-canvas-bag-picture-01.webp",
+        "name": "/uploads/amethyst-hairon-canvas-bag-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:14.282Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:14.299Z"
+  },
+  {
+    "_id": "6b2e619ae01c678b457cb9cd",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/amethyst-hairon-canvas-bag-picture-02.webp",
+        "name": "/uploads/amethyst-hairon-canvas-bag-picture-02.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:14.284Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:14.305Z"
+  },
+  {
+    "_id": "6b2e619ae01c678b457cb9ce",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/amethyst-hairon-canvas-bag-picture-03.webp",
+        "name": "/uploads/amethyst-hairon-canvas-bag-picture-03.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:14.284Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:14.303Z"
+  },
+  {
+    "_id": "6b2e619ae01c678b457cb9cf",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/amethyst-hairon-canvas-bag-picture-04.webp",
+        "name": "/uploads/amethyst-hairon-canvas-bag-picture-04.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:14.284Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:14.304Z"
+  },
+  {
+    "_id": "6b2e619ae01c678b457cb9d0",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/amethyst-hairon-canvas-bag-picture-05.webp",
+        "name": "/uploads/amethyst-hairon-canvas-bag-picture-05.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:14.286Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:14.307Z"
+  },
+  {
+    "_id": "6b2e61a7e01c678b457cb9d1",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a558e874df0858b4ff5db6c",
+        "name": "Blue Isle Cross Body Bag Small",
+        "before": {
+          "_id": "6a558e874df0858b4ff5db6c",
+          "name": "Blue Isle Cross Body Bag Small",
+          "collectionId": "6a54fbf1fa9d8328987ce2bc",
+          "subCollectionId": "6a550f35f950512905f231b2",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "",
+          "size": "",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "What a STUNNER! Typical MYRA\u2026 hairon hide with turquoise tooled leather and heavy brown canvas. Zip closure and zipped back pocket. Very roomy inside with open pockets on one side and a closed zip pocket on the other.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/blue-isle-cross-body-bag-small-picture-01.webp",
+            "/uploads/blue-isle-cross-body-bag-small-picture-02.webp",
+            "/uploads/blue-isle-cross-body-bag-small-picture-03.webp",
+            "/uploads/blue-isle-cross-body-bag-small-picture-04.webp"
+          ],
+          "price": 55,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 0,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 88,
+          "sortOrder": 0,
+          "meta": [],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:27.908Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:27.948Z"
+  },
+  {
+    "_id": "6b2e61a7e01c678b457cb9d2",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/blue-isle-cross-body-bag-small-picture-01.webp",
+        "name": "/uploads/blue-isle-cross-body-bag-small-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:27.966Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:27.988Z"
+  },
+  {
+    "_id": "6b2e61a7e01c678b457cb9d3",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/blue-isle-cross-body-bag-small-picture-02.webp",
+        "name": "/uploads/blue-isle-cross-body-bag-small-picture-02.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:27.967Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:27.984Z"
+  },
+  {
+    "_id": "6b2e61a7e01c678b457cb9d4",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/blue-isle-cross-body-bag-small-picture-03.webp",
+        "name": "/uploads/blue-isle-cross-body-bag-small-picture-03.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:27.967Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:27.982Z"
+  },
+  {
+    "_id": "6b2e61a7e01c678b457cb9d5",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/blue-isle-cross-body-bag-small-picture-04.webp",
+        "name": "/uploads/blue-isle-cross-body-bag-small-picture-04.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:27.967Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:27.986Z"
+  },
+  {
+    "_id": "6b2e61ace01c678b457cb9d6",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a57ce0cf03f5ac4122e0ef2",
+        "name": "Delphine Canvas & Hairon Bag",
+        "before": {
+          "_id": "6a57ce0cf03f5ac4122e0ef2",
+          "name": "Delphine Canvas & Hairon Bag",
+          "collectionId": "6a54fbf1fa9d8328987ce2bc",
+          "subCollectionId": "6a550f35f950512905f231b2",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "",
+          "size": "",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Delphine was crafted from a unique rug design. Bounded by Azure embossed leather. Materials are Leather, Hairon, and Canvas\r\nWidth: 12\u201d, Height: 11\u201d, Shoulder strap:22\u201d, Depth:2.5\u201d\r\nA great shoulder bag for one who likes Adirondack Chic with a designer flair. \r\nTraditional MYRA logo lining inside. Heavy duty zippers.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/delphine-canvas-hairon-bag-picture-01.webp",
+            "/uploads/delphine-canvas-hairon-bag-picture-02.webp",
+            "/uploads/delphine-canvas-hairon-bag-picture-03.webp",
+            "/uploads/delphine-canvas-hairon-bag-picture-04.webp",
+            "/uploads/delphine-canvas-hairon-bag-picture-05.webp",
+            "/uploads/delphine-canvas-hairon-bag-picture-06.webp"
+          ],
+          "price": 68,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 0,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 1,
+          "sortOrder": 3,
+          "meta": [],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:32.248Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:32.262Z"
+  },
+  {
+    "_id": "6b2e61ace01c678b457cb9d7",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/delphine-canvas-hairon-bag-picture-01.webp",
+        "name": "/uploads/delphine-canvas-hairon-bag-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:32.271Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:32.296Z"
+  },
+  {
+    "_id": "6b2e61ace01c678b457cb9d8",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/delphine-canvas-hairon-bag-picture-02.webp",
+        "name": "/uploads/delphine-canvas-hairon-bag-picture-02.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:32.271Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:32.293Z"
+  },
+  {
+    "_id": "6b2e61ace01c678b457cb9d9",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/delphine-canvas-hairon-bag-picture-03.webp",
+        "name": "/uploads/delphine-canvas-hairon-bag-picture-03.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:32.272Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:32.294Z"
+  },
+  {
+    "_id": "6b2e61ace01c678b457cb9da",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/delphine-canvas-hairon-bag-picture-04.webp",
+        "name": "/uploads/delphine-canvas-hairon-bag-picture-04.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:32.272Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:32.295Z"
+  },
+  {
+    "_id": "6b2e61ace01c678b457cb9db",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/delphine-canvas-hairon-bag-picture-05.webp",
+        "name": "/uploads/delphine-canvas-hairon-bag-picture-05.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:32.272Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:32.296Z"
+  },
+  {
+    "_id": "6b2e61ace01c678b457cb9dc",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/delphine-canvas-hairon-bag-picture-06.webp",
+        "name": "/uploads/delphine-canvas-hairon-bag-picture-06.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:32.273Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:32.336Z"
+  },
+  {
+    "_id": "6b2e61b1e01c678b457cb9dd",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a56a7d2b7452e6d81001c59",
+        "name": "Juniper Hairon Canvas Weekender Bag",
+        "before": {
+          "_id": "6a56a7d2b7452e6d81001c59",
+          "name": "Juniper Hairon Canvas Weekender Bag",
+          "collectionId": "6a54fbf1fa9d8328987ce2bc",
+          "subCollectionId": "6a550f35f950512905f231b2",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "",
+          "size": "",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Juniper is such a great bag for travel, and good looking too. Perfect for a weekend travel up North to the Adirondacks! Brown and white cowhide with a unique pattern. Embossed turquoise leather with a zipper front closure and a back zip pocket. Heavy brown canvas will hold all your travel needs. MYRA Logo fabric inside with plenty of room.  \r\nDimensions: Width: 20\u201d, Height: 16\u201d, Handle 15\u201d, Depth 8.5\u201d\r\nDry clean. Keep away from water",
+          "customProperties": [],
+          "photos": [
+            "/uploads/juniper-hairon-canvas-weekender-bag-picture-01.webp",
+            "/uploads/juniper-hairon-canvas-weekender-bag-picture-02.webp",
+            "/uploads/juniper-hairon-canvas-weekender-bag-picture-03.webp",
+            "/uploads/juniper-hairon-canvas-weekender-bag-picture-04.webp"
+          ],
+          "price": 104,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 0,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 1,
+          "sortOrder": 1,
+          "meta": [],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:37.296Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:37.311Z"
+  },
+  {
+    "_id": "6b2e61b1e01c678b457cb9de",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/juniper-hairon-canvas-weekender-bag-picture-01.webp",
+        "name": "/uploads/juniper-hairon-canvas-weekender-bag-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:37.318Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:37.342Z"
+  },
+  {
+    "_id": "6b2e61b1e01c678b457cb9df",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/juniper-hairon-canvas-weekender-bag-picture-02.webp",
+        "name": "/uploads/juniper-hairon-canvas-weekender-bag-picture-02.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:37.319Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:37.340Z"
+  },
+  {
+    "_id": "6b2e61b1e01c678b457cb9e0",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/juniper-hairon-canvas-weekender-bag-picture-03.webp",
+        "name": "/uploads/juniper-hairon-canvas-weekender-bag-picture-03.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:37.319Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:37.336Z"
+  },
+  {
+    "_id": "6b2e61b1e01c678b457cb9e1",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/juniper-hairon-canvas-weekender-bag-picture-04.webp",
+        "name": "/uploads/juniper-hairon-canvas-weekender-bag-picture-04.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:37.320Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:37.334Z"
+  },
+  {
+    "_id": "6b2e61b5e01c678b457cb9e2",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a57d14df03f5ac4122e0ef3",
+        "name": "Lanthe Hairon and Canvas Bag",
+        "before": {
+          "_id": "6a57d14df03f5ac4122e0ef3",
+          "name": "Lanthe Hairon and Canvas Bag",
+          "collectionId": "6a54fbf1fa9d8328987ce2bc",
+          "subCollectionId": "6a550f35f950512905f231b2",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "",
+          "size": "",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Look at Lanthe what a beauty! Front zipper compartment for keys. Brown and white cowhide with Azure embossed leather. Traditional MYRA logo lining. \r\nWidth is 11\u201d, Height is 14\u201d, Shoulder strap is 22\u201d, depth is 3.5\u201d\r\nSuper nice bag in a medium size. You will love the compliments for sure!",
+          "customProperties": [],
+          "photos": [
+            "/uploads/lanthe-hairon-and-canvas-bag-picture-01.webp",
+            "/uploads/lanthe-hairon-and-canvas-bag-picture-02.webp",
+            "/uploads/lanthe-hairon-and-canvas-bag-picture-03.webp",
+            "/uploads/lanthe-hairon-and-canvas-bag-picture-04.webp",
+            "/uploads/lanthe-hairon-and-canvas-bag-picture-05.webp"
+          ],
+          "price": 72,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 0,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 1,
+          "sortOrder": 4,
+          "meta": [],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:41.735Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:41.748Z"
+  },
+  {
+    "_id": "6b2e61b5e01c678b457cb9e3",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/lanthe-hairon-and-canvas-bag-picture-01.webp",
+        "name": "/uploads/lanthe-hairon-and-canvas-bag-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:41.758Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:41.793Z"
+  },
+  {
+    "_id": "6b2e61b5e01c678b457cb9e4",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/lanthe-hairon-and-canvas-bag-picture-02.webp",
+        "name": "/uploads/lanthe-hairon-and-canvas-bag-picture-02.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:41.759Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:41.784Z"
+  },
+  {
+    "_id": "6b2e61b5e01c678b457cb9e5",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/lanthe-hairon-and-canvas-bag-picture-03.webp",
+        "name": "/uploads/lanthe-hairon-and-canvas-bag-picture-03.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:41.759Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:41.786Z"
+  },
+  {
+    "_id": "6b2e61b5e01c678b457cb9e6",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/lanthe-hairon-and-canvas-bag-picture-04.webp",
+        "name": "/uploads/lanthe-hairon-and-canvas-bag-picture-04.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:41.760Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:41.789Z"
+  },
+  {
+    "_id": "6b2e61b5e01c678b457cb9e7",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/lanthe-hairon-and-canvas-bag-picture-05.webp",
+        "name": "/uploads/lanthe-hairon-and-canvas-bag-picture-05.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:41.761Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:41.797Z"
+  },
+  {
+    "_id": "6b2e61bae01c678b457cb9e8",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a57d507f03f5ac4122e0ef4",
+        "name": "Maia Concealed Bag",
+        "before": {
+          "_id": "6a57d507f03f5ac4122e0ef4",
+          "name": "Maia Concealed Bag",
+          "collectionId": "6a54fbf1fa9d8328987ce2bc",
+          "subCollectionId": "6a550f35f950512905f231b2",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "",
+          "size": "",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Maia is a spacious bag! Dressed with fringe to add more appeal. If you want to conceal it and still look good, Maia is your go to. She is all leather and Hairon. Zippers front, top, and back to choose. Double handle and shoulder strap. Typical MYRA not making you choose!\r\nWidth 11\u201d, Height 8.5\u201d, Shoulder strap 22\u201d, Handle 7\u201d, Depth 3.5\u201d\r\nA great roomy conceal bag for the price!",
+          "customProperties": [],
+          "photos": [
+            "/uploads/maia-concealed-bag-picture-01.webp",
+            "/uploads/maia-concealed-bag-picture-02.webp",
+            "/uploads/maia-concealed-bag-picture-03.webp",
+            "/uploads/maia-concealed-bag-picture-04.webp"
+          ],
+          "price": 89,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 0,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 1,
+          "sortOrder": 5,
+          "meta": [],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:46.533Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:46.574Z"
+  },
+  {
+    "_id": "6b2e61bae01c678b457cb9e9",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/maia-concealed-bag-picture-01.webp",
+        "name": "/uploads/maia-concealed-bag-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:46.583Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:46.617Z"
+  },
+  {
+    "_id": "6b2e61bae01c678b457cb9ea",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/maia-concealed-bag-picture-02.webp",
+        "name": "/uploads/maia-concealed-bag-picture-02.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:46.584Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:46.615Z"
+  },
+  {
+    "_id": "6b2e61bae01c678b457cb9eb",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/maia-concealed-bag-picture-03.webp",
+        "name": "/uploads/maia-concealed-bag-picture-03.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:46.584Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:46.613Z"
+  },
+  {
+    "_id": "6b2e61bae01c678b457cb9ec",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/maia-concealed-bag-picture-04.webp",
+        "name": "/uploads/maia-concealed-bag-picture-04.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:46.584Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:46.611Z"
+  },
+  {
+    "_id": "6b2e61bee01c678b457cb9ed",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a72519e6cd8f610d01253f7",
+        "name": "Myra Mojave Leather Bag in Old Rose",
+        "before": {
+          "_id": "6a72519e6cd8f610d01253f7",
+          "name": "Myra Mojave Leather Bag in Old Rose",
+          "collectionId": "6a54fbf1fa9d8328987ce2bc",
+          "subCollectionId": "6a550f35f950512905f231b2",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "",
+          "size": "",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Mojave is an All suede bag in a dusty rose color. Front Flap is embroidered in greens, light and dark rose, light brown vines, and surrounded with silver studs.  Matching hand tooled suede punched through the flap. Magnetic closure and long adjustable strap. Front of bag is trimmed in dyed to match suede fringe. Inside and outside is stamped MYRA. 2 open and 1 zipper pocket",
+          "customProperties": [],
+          "photos": [
+            "/uploads/myra-mojave-leather-bag-in-old-rose-picture-06.webp",
+            "/uploads/myra-mojave-leather-bag-in-old-rose-picture-07.webp",
+            "/uploads/myra-mojave-leather-bag-in-old-rose-picture-08.webp",
+            "/uploads/myra-mojave-leather-bag-in-old-rose-picture-09.webp",
+            "/uploads/myra-mojave-leather-bag-in-old-rose-picture-10.webp",
+            "/uploads/myra-mojave-leather-bag-in-old-rose-picture-11.webp"
+          ],
+          "price": 153,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 0,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 1,
+          "sortOrder": 7,
+          "meta": [],
+          "videos": [
+            "/uploads/myra-mojave-leather-bag-in-old-rose-video-01.webm",
+            "/uploads/myra-mojave-leather-bag-in-old-rose-video-02.webm"
+          ],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:50.734Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:50.752Z"
+  },
+  {
+    "_id": "6b2e61bee01c678b457cb9ee",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/myra-mojave-leather-bag-in-old-rose-picture-06.webp",
+        "name": "/uploads/myra-mojave-leather-bag-in-old-rose-picture-06.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:50.764Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:50.788Z"
+  },
+  {
+    "_id": "6b2e61bee01c678b457cb9ef",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/myra-mojave-leather-bag-in-old-rose-picture-07.webp",
+        "name": "/uploads/myra-mojave-leather-bag-in-old-rose-picture-07.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:50.765Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:50.789Z"
+  },
+  {
+    "_id": "6b2e61bee01c678b457cb9f0",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/myra-mojave-leather-bag-in-old-rose-picture-08.webp",
+        "name": "/uploads/myra-mojave-leather-bag-in-old-rose-picture-08.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:50.765Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:50.790Z"
+  },
+  {
+    "_id": "6b2e61bee01c678b457cb9f1",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/myra-mojave-leather-bag-in-old-rose-picture-09.webp",
+        "name": "/uploads/myra-mojave-leather-bag-in-old-rose-picture-09.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:50.766Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:50.791Z"
+  },
+  {
+    "_id": "6b2e61bee01c678b457cb9f2",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/myra-mojave-leather-bag-in-old-rose-picture-10.webp",
+        "name": "/uploads/myra-mojave-leather-bag-in-old-rose-picture-10.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:50.766Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:50.814Z"
+  },
+  {
+    "_id": "6b2e61bee01c678b457cb9f3",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/myra-mojave-leather-bag-in-old-rose-picture-11.webp",
+        "name": "/uploads/myra-mojave-leather-bag-in-old-rose-picture-11.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:50.766Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:50.814Z"
+  },
+  {
+    "_id": "6b2e61bee01c678b457cb9f4",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/myra-mojave-leather-bag-in-old-rose-video-01.webm",
+        "name": "/uploads/myra-mojave-leather-bag-in-old-rose-video-01.webm"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:50.768Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:50.831Z"
+  },
+  {
+    "_id": "6b2e61bee01c678b457cb9f5",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/myra-mojave-leather-bag-in-old-rose-video-02.webm",
+        "name": "/uploads/myra-mojave-leather-bag-in-old-rose-video-02.webm"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:50.768Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:50.825Z"
+  },
+  {
+    "_id": "6b2e61c3e01c678b457cb9f6",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a56bbfbb7452e6d81001c5a",
+        "name": "Peridot Hairon and Canvas Bag",
+        "before": {
+          "_id": "6a56bbfbb7452e6d81001c5a",
+          "name": "Peridot Hairon and Canvas Bag",
+          "collectionId": "6a54fbf1fa9d8328987ce2bc",
+          "subCollectionId": "6a550f35f950512905f231b2",
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "",
+          "size": "",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Peridot is a very spacious bag! Nice and deep.  Hairon Hide and turquoise tooled leather gives that country appeal with elegance. Every Bag is different due to the different patterned hides. Pretty leather tassel attached to the zipper front.  A tiny fringe aspect outlines the tooled leather. Zipped back pocket and top zipper closure. Priced right for a deep bag!\r\nWidth:16\u201d, Height: 14\u201d, Shoulder Strap:22\u201d, Depth 4.3\u201d\r\n*keep away from water",
+          "customProperties": [],
+          "photos": [
+            "/uploads/peridot-hairon-and-canvas-bag-picture-01.webp",
+            "/uploads/peridot-hairon-and-canvas-bag-picture-02.webp",
+            "/uploads/peridot-hairon-and-canvas-bag-picture-03.webp",
+            "/uploads/peridot-hairon-and-canvas-bag-picture-04.webp",
+            "/uploads/peridot-hairon-and-canvas-bag-picture-05.webp"
+          ],
+          "price": 75,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 0,
+          "freeShipping": false,
+          "outOfStock": false,
+          "quantity": 1,
+          "sortOrder": 2,
+          "meta": [],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": ""
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:55.134Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:55.147Z"
+  },
+  {
+    "_id": "6b2e61c3e01c678b457cb9f7",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/peridot-hairon-and-canvas-bag-picture-01.webp",
+        "name": "/uploads/peridot-hairon-and-canvas-bag-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:55.154Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:55.171Z"
+  },
+  {
+    "_id": "6b2e61c3e01c678b457cb9f8",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/peridot-hairon-and-canvas-bag-picture-02.webp",
+        "name": "/uploads/peridot-hairon-and-canvas-bag-picture-02.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:55.155Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:55.170Z"
+  },
+  {
+    "_id": "6b2e61c3e01c678b457cb9f9",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/peridot-hairon-and-canvas-bag-picture-03.webp",
+        "name": "/uploads/peridot-hairon-and-canvas-bag-picture-03.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:55.155Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:55.169Z"
+  },
+  {
+    "_id": "6b2e61c3e01c678b457cb9fa",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/peridot-hairon-and-canvas-bag-picture-04.webp",
+        "name": "/uploads/peridot-hairon-and-canvas-bag-picture-04.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:55.155Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:55.168Z"
+  },
+  {
+    "_id": "6b2e61c3e01c678b457cb9fb",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/peridot-hairon-and-canvas-bag-picture-05.webp",
+        "name": "/uploads/peridot-hairon-and-canvas-bag-picture-05.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:29:55.155Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:29:55.169Z"
+  },
+  {
+    "_id": "6b2e61cae01c678b457cb9fc",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6a54fbf1fa9d8328987ce2bc",
+        "name": "MYRA",
+        "before": {
+          "_id": "6a54fbf1fa9d8328987ce2bc",
+          "name": "MYRA",
+          "slug": "myra",
+          "sortOrder": 22,
+          "isSystem": false,
+          "description": "",
+          "cardImage": "",
+          "hidden": false,
+          "showWhenEmpty": false
+        }
+      },
+      {
+        "key": "subcollections:6a550f35f950512905f231b1",
+        "name": "Accessories",
+        "before": {
+          "_id": "6a550f35f950512905f231b1",
+          "collectionId": "6a54fbf1fa9d8328987ce2bc",
+          "name": "Accessories",
+          "slug": "accessories",
+          "hidden": false,
+          "sortOrder": 0
+        }
+      },
+      {
+        "key": "subcollections:6a550f35f950512905f231b2",
+        "name": "Bags",
+        "before": {
+          "_id": "6a550f35f950512905f231b2",
+          "collectionId": "6a54fbf1fa9d8328987ce2bc",
+          "name": "Bags",
+          "slug": "bags",
+          "hidden": false,
+          "sortOrder": 1
+        }
+      },
+      {
+        "key": "subcollections:6a550f35f950512905f231b3",
+        "name": "Boots",
+        "before": {
+          "_id": "6a550f35f950512905f231b3",
+          "collectionId": "6a54fbf1fa9d8328987ce2bc",
+          "name": "Boots",
+          "slug": "boots",
+          "hidden": false,
+          "sortOrder": 2
+        }
+      },
+      {
+        "key": "subcollections:6a5563e2443333260861f0ad",
+        "name": "Belts",
+        "before": {
+          "_id": "6a5563e2443333260861f0ad",
+          "collectionId": "6a54fbf1fa9d8328987ce2bc",
+          "name": "Belts",
+          "slug": "belts",
+          "hidden": false,
+          "sortOrder": 3
+        }
+      }
+    ],
+    "reason": "Collection deleted; 0 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:30:02.419Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:02.520Z"
+  },
+  {
+    "_id": "6b2e61d6e01c678b457cb9fd",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a4ffc72f950512905f23137",
+        "name": "America She's Beautiful",
+        "before": {
+          "_id": "6a4ffc72f950512905f23137",
+          "name": "America She's Beautiful",
+          "collectionId": "6a4ffc71f950512905f23136",
+          "subCollectionId": null,
+          "additionalCollections": [
+            {
+              "collectionId": "6af47d7ef950512905f231c1",
+              "subCollectionId": "6af47d7ef950512905f231c3"
+            }
+          ],
+          "hidden": false,
+          "color": "",
+          "size": "",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "This patriotic jean jacket is the ultimate tribute to classic Americana. Re-designed with satin, lace, fringe, and star studs and amber stones. Designed for the salute to America.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/america-she-s-beautiful-picture-01.webp",
+            "/uploads/america-she-s-beautiful-picture-02.webp"
+          ],
+          "price": 214,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 0,
+          "freeShipping": true,
+          "outOfStock": false,
+          "quantity": 90,
+          "sortOrder": 0,
+          "legacyId": 3,
+          "meta": [
+            "Price: $214.00 plus sales tax with free shipping",
+            "Size: M/L",
+            "Free shipping"
+          ],
+          "videos": [
+            "/uploads/america-she-s-beautiful-video-01.webm"
+          ],
+          "videoPosters": [
+            "/uploads/america-she-s-beautiful-video-poster-01.webp"
+          ],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": "image-frame"
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:30:14.559Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:14.580Z"
+  },
+  {
+    "_id": "6b2e61d6e01c678b457cb9fe",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/america-she-s-beautiful-picture-01.webp",
+        "name": "/uploads/america-she-s-beautiful-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:30:14.592Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:14.611Z"
+  },
+  {
+    "_id": "6b2e61d6e01c678b457cb9ff",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/america-she-s-beautiful-picture-02.webp",
+        "name": "/uploads/america-she-s-beautiful-picture-02.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:30:14.592Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:14.607Z"
+  },
+  {
+    "_id": "6b2e61d6e01c678b457cba00",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/america-she-s-beautiful-video-01.webm",
+        "name": "/uploads/america-she-s-beautiful-video-01.webm"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:30:14.593Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:14.609Z"
+  },
+  {
+    "_id": "6b2e61dbe01c678b457cba01",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6af47d7ef950512905f231c1",
+        "name": "Seasonal",
+        "before": {
+          "_id": "6af47d7ef950512905f231c1",
+          "name": "Seasonal",
+          "slug": "seasonal",
+          "sortOrder": 0,
+          "isSystem": false,
+          "description": "Designs for Spring, Summer, Fall, and Winter.",
+          "cardImage": "",
+          "hidden": false,
+          "showWhenEmpty": true
+        }
+      },
+      {
+        "key": "subcollections:6af47d7ef950512905f231c2",
+        "name": "Spring",
+        "before": {
+          "_id": "6af47d7ef950512905f231c2",
+          "collectionId": "6af47d7ef950512905f231c1",
+          "name": "Spring",
+          "slug": "spring",
+          "hidden": false,
+          "sortOrder": 0
+        }
+      },
+      {
+        "key": "subcollections:6af47d7ef950512905f231c3",
+        "name": "Summer",
+        "before": {
+          "_id": "6af47d7ef950512905f231c3",
+          "collectionId": "6af47d7ef950512905f231c1",
+          "name": "Summer",
+          "slug": "summer",
+          "hidden": false,
+          "sortOrder": 1
+        }
+      },
+      {
+        "key": "subcollections:6af47d7ef950512905f231c4",
+        "name": "Fall",
+        "before": {
+          "_id": "6af47d7ef950512905f231c4",
+          "collectionId": "6af47d7ef950512905f231c1",
+          "name": "Fall",
+          "slug": "fall",
+          "hidden": false,
+          "sortOrder": 2
+        }
+      },
+      {
+        "key": "subcollections:6af47d7ef950512905f231c5",
+        "name": "Winter",
+        "before": {
+          "_id": "6af47d7ef950512905f231c5",
+          "collectionId": "6af47d7ef950512905f231c1",
+          "name": "Winter",
+          "slug": "winter",
+          "hidden": false,
+          "sortOrder": 3
+        }
+      }
+    ],
+    "reason": "Collection deleted; 0 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:30:19.154Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:19.173Z"
+  },
+  {
+    "_id": "6b2e61e3e01c678b457cba02",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6a4ffc7ff950512905f23148",
+        "name": "Purses",
+        "before": {
+          "_id": "6a4ffc7ff950512905f23148",
+          "name": "Purses",
+          "slug": "purses",
+          "sortOrder": 14,
+          "isSystem": false,
+          "description": "Structured shape with mixed leather.",
+          "cardImage": "/uploads/purses-collection-cover.webp",
+          "hidden": false,
+          "showWhenEmpty": false
+        }
+      }
+    ],
+    "reason": "Collection deleted; 0 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:30:27.202Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:27.219Z"
+  },
+  {
+    "_id": "6b2e61e9e01c678b457cba03",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6a4ffc75f950512905f2313c",
+        "name": "Necklaces",
+        "before": {
+          "_id": "6a4ffc75f950512905f2313c",
+          "name": "Necklaces",
+          "slug": "necklaces",
+          "sortOrder": 11,
+          "isSystem": false,
+          "description": "Mix of chains and charms.",
+          "cardImage": "/uploads/necklaces-collection-cover.webp",
+          "hidden": false,
+          "showWhenEmpty": false
+        }
+      }
+    ],
+    "reason": "Collection deleted; 0 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:30:33.074Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:33.094Z"
+  },
+  {
+    "_id": "6b2e61ede01c678b457cba04",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6a4ffc74f950512905f2313b",
+        "name": "Limited-Time Collection",
+        "before": {
+          "_id": "6a4ffc74f950512905f2313b",
+          "name": "Limited-Time Collection",
+          "slug": "limited-time",
+          "sortOrder": 10,
+          "isSystem": false,
+          "description": "A small-batch limited-time collection coming soon.",
+          "cardImage": "",
+          "hidden": false,
+          "showWhenEmpty": false
+        }
+      }
+    ],
+    "reason": "Collection deleted; 0 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:30:37.997Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:38.023Z"
+  },
+  {
+    "_id": "6b2e61f6e01c678b457cba05",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a4ffc73f950512905f23139",
+        "name": "Carmen",
+        "before": {
+          "_id": "6a4ffc73f950512905f23139",
+          "name": "Carmen",
+          "collectionId": "6a4ffc71f950512905f23136",
+          "subCollectionId": null,
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "",
+          "size": "",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Carmen is a light weight Cream colored jean jacket. The back is all hand stamped with exotic inks. Carmen is a special order and isn't finished yet. She will be adorned with jewels and possibly feathers. An updated picture is coming! Stay tuned. Created by Wende Maliani.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/carmen-picture-01.webp"
+          ],
+          "price": 222,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 0,
+          "freeShipping": true,
+          "outOfStock": false,
+          "quantity": 88,
+          "sortOrder": 2,
+          "legacyId": 5,
+          "meta": [
+            "Price: $222",
+            "Size: XL Ladies",
+            "Free shipping"
+          ],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": "image-frame"
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:30:46.647Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:46.660Z"
+  },
+  {
+    "_id": "6b2e61f6e01c678b457cba06",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/carmen-picture-01.webp",
+        "name": "/uploads/carmen-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:30:46.670Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:46.678Z"
+  },
+  {
+    "_id": "6b2e61fae01c678b457cba07",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "products:6a4ffc72f950512905f23138",
+        "name": "Ruby Lee",
+        "before": {
+          "_id": "6a4ffc72f950512905f23138",
+          "name": "Ruby Lee",
+          "collectionId": "6a4ffc71f950512905f23136",
+          "subCollectionId": null,
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "",
+          "size": "",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "She is an upcycled Jean jacket. Ruby Lee loves her gold brooches and bright ribbon trims mixed with red and clear beaded dangles of crystals. She has flowers of red burgundy and cream roses all appliqu\u00e9d on her back. And a matching burgundy mesh peplum of mermaid sequins at the waist. Cuffs are turned up and pockets are removed for more embellishments. A lower long narrow pocket was added with a butterfly brooch. Keeping with her rustic nature, the denim is very soft but her bougie attitude shows off ivory fringe and multiple laces. A red plaid buck brings it all together. Definitely Adirondack Chic! Where she lives.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/ruby-lee-picture-01.webp",
+            "/uploads/ruby-lee-picture-02.webp",
+            "/uploads/ruby-lee-picture-03.webp"
+          ],
+          "price": 264,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 0,
+          "freeShipping": true,
+          "outOfStock": false,
+          "quantity": 88,
+          "sortOrder": 1,
+          "legacyId": 4,
+          "meta": [
+            "Price: $264",
+            "Size: M/L",
+            "Free shipping"
+          ],
+          "videos": [
+            "/uploads/ruby-lee-video-01.webm"
+          ],
+          "videoPosters": [
+            "/uploads/ruby-lee-video-poster-01.webp"
+          ],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": "image-frame"
+        }
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:30:50.356Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:50.370Z"
+  },
+  {
+    "_id": "6b2e61fae01c678b457cba08",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/ruby-lee-picture-01.webp",
+        "name": "/uploads/ruby-lee-picture-01.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:30:50.378Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:50.396Z"
+  },
+  {
+    "_id": "6b2e61fae01c678b457cba09",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/ruby-lee-picture-02.webp",
+        "name": "/uploads/ruby-lee-picture-02.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:30:50.378Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:50.394Z"
+  },
+  {
+    "_id": "6b2e61fae01c678b457cba0a",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/ruby-lee-picture-03.webp",
+        "name": "/uploads/ruby-lee-picture-03.webp"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:30:50.379Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:50.393Z"
+  },
+  {
+    "_id": "6b2e61fae01c678b457cba0b",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/ruby-lee-video-01.webm",
+        "name": "/uploads/ruby-lee-video-01.webm"
+      }
+    ],
+    "reason": "Product deleted",
+    "startedAt": "2026-12-25T12:30:50.379Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:50.413Z"
+  },
+  {
+    "_id": "6b2e61fee01c678b457cba0c",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6a4ffc71f950512905f23136",
+        "name": "Jackets",
+        "before": {
+          "_id": "6a4ffc71f950512905f23136",
+          "name": "Jackets",
+          "slug": "jackets",
+          "sortOrder": 8,
+          "isSystem": false,
+          "description": "This patriotic jean jacket is the ultimate tribute to classic Americana. Re-designed with satin, lace, fringe, and star studs and amber stones. Designed for the salute to America.",
+          "cardImage": "/uploads/jackets-collection-cover.webp",
+          "hidden": false,
+          "showWhenEmpty": false
+        }
+      }
+    ],
+    "reason": "Collection deleted; 0 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:30:54.084Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:30:54.106Z"
+  },
+  {
+    "_id": "6b2e6205e01c678b457cba0d",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6af47d7ff950512905f231c7",
+        "name": "Holiday",
+        "before": {
+          "_id": "6af47d7ff950512905f231c7",
+          "name": "Holiday",
+          "slug": "holiday",
+          "sortOrder": 0,
+          "isSystem": false,
+          "description": "Find designs for your favorite holidays.",
+          "cardImage": "",
+          "hidden": false,
+          "showWhenEmpty": true
+        }
+      },
+      {
+        "key": "subcollections:6af47d7ff950512905f231c8",
+        "name": "Christmas",
+        "before": {
+          "_id": "6af47d7ff950512905f231c8",
+          "collectionId": "6af47d7ff950512905f231c7",
+          "name": "Christmas",
+          "slug": "christmas",
+          "hidden": false,
+          "sortOrder": 0
+        }
+      },
+      {
+        "key": "subcollections:6af47d7ff950512905f231c9",
+        "name": "Easter",
+        "before": {
+          "_id": "6af47d7ff950512905f231c9",
+          "collectionId": "6af47d7ff950512905f231c7",
+          "name": "Easter",
+          "slug": "easter",
+          "hidden": false,
+          "sortOrder": 1
+        }
+      },
+      {
+        "key": "subcollections:6af47d7ff950512905f231ca",
+        "name": "Halloween",
+        "before": {
+          "_id": "6af47d7ff950512905f231ca",
+          "collectionId": "6af47d7ff950512905f231c7",
+          "name": "Halloween",
+          "slug": "halloween",
+          "hidden": false,
+          "sortOrder": 2
+        }
+      },
+      {
+        "key": "subcollections:6af47d7ff950512905f231cb",
+        "name": "Independence Day",
+        "before": {
+          "_id": "6af47d7ff950512905f231cb",
+          "collectionId": "6af47d7ff950512905f231c7",
+          "name": "Independence Day",
+          "slug": "independence-day",
+          "hidden": false,
+          "sortOrder": 3
+        }
+      },
+      {
+        "key": "subcollections:6af47d7ff950512905f231cc",
+        "name": "New Year's Day",
+        "before": {
+          "_id": "6af47d7ff950512905f231cc",
+          "collectionId": "6af47d7ff950512905f231c7",
+          "name": "New Year's Day",
+          "slug": "new-year-s-day",
+          "hidden": false,
+          "sortOrder": 4
+        }
+      },
+      {
+        "key": "subcollections:6af47d7ff950512905f231cd",
+        "name": "St. Patrick's Day",
+        "before": {
+          "_id": "6af47d7ff950512905f231cd",
+          "collectionId": "6af47d7ff950512905f231c7",
+          "name": "St. Patrick's Day",
+          "slug": "st-patrick-s-day",
+          "hidden": false,
+          "sortOrder": 5
+        }
+      },
+      {
+        "key": "subcollections:6af47d7ff950512905f231ce",
+        "name": "Thanksgiving",
+        "before": {
+          "_id": "6af47d7ff950512905f231ce",
+          "collectionId": "6af47d7ff950512905f231c7",
+          "name": "Thanksgiving",
+          "slug": "thanksgiving",
+          "hidden": false,
+          "sortOrder": 6
+        }
+      },
+      {
+        "key": "subcollections:6af47d7ff950512905f231cf",
+        "name": "Valentine's Day",
+        "before": {
+          "_id": "6af47d7ff950512905f231cf",
+          "collectionId": "6af47d7ff950512905f231c7",
+          "name": "Valentine's Day",
+          "slug": "valentine-s-day",
+          "hidden": false,
+          "sortOrder": 7
+        }
+      }
+    ],
+    "reason": "Collection deleted; 0 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:31:01.447Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:01.484Z"
+  },
+  {
+    "_id": "6b2e6209e01c678b457cba0e",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6a4ffc70f950512905f23135",
+        "name": "Hat Bands",
+        "before": {
+          "_id": "6a4ffc70f950512905f23135",
+          "name": "Hat Bands",
+          "slug": "hat-bands",
+          "sortOrder": 7,
+          "isSystem": false,
+          "description": "Feather accents with beaded thread.",
+          "cardImage": "/uploads/hat-bands-collection-cover.webp",
+          "hidden": false,
+          "showWhenEmpty": false
+        }
+      }
+    ],
+    "reason": "Collection deleted; 0 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:31:05.853Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:05.873Z"
+  },
+  {
+    "_id": "6b2e620fe01c678b457cba0f",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6a4ffc6ff950512905f23133",
+        "name": "Earrings",
+        "before": {
+          "_id": "6a4ffc6ff950512905f23133",
+          "name": "Earrings",
+          "slug": "earrings",
+          "sortOrder": 6,
+          "isSystem": false,
+          "description": "Red flower earrings, 2.5\" long.",
+          "cardImage": "/uploads/earrings-collection-cover.webp",
+          "hidden": false,
+          "showWhenEmpty": false
+        }
+      },
+      {
+        "key": "products:6a4ffc6ff950512905f23134",
+        "name": "Red Flower",
+        "before": {
+          "_id": "6a4ffc6ff950512905f23134",
+          "name": "Red Flower",
+          "collectionId": "6a4ffc6ff950512905f23133",
+          "subCollectionId": null,
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "",
+          "size": "",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Tribal or boho Upcycled denim earrings. The tiniest red flower button hand sewn on. A claw clip holds the fabric dangles , 2.5\" long. For pierced ears.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/red-flower-picture-01.webp",
+            "/uploads/red-flower-picture-02.webp",
+            "/uploads/red-flower-picture-03.webp",
+            "/uploads/red-flower-picture-04.webp",
+            "/uploads/red-flower-picture-05.webp"
+          ],
+          "price": 38,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 0,
+          "freeShipping": true,
+          "outOfStock": false,
+          "quantity": 1,
+          "sortOrder": 0,
+          "legacyId": 2,
+          "meta": [
+            "Price: $38",
+            "Size: 2.5\" long",
+            "Free shipping"
+          ],
+          "videos": [],
+          "videoPosters": [],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [],
+          "shoeTypes": [],
+          "imageWrapper": "image-frame"
+        }
+      }
+    ],
+    "reason": "Collection deleted; 1 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:31:11.799Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:11.820Z"
+  },
+  {
+    "_id": "6b2e620fe01c678b457cba10",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/red-flower-picture-01.webp",
+        "name": "/uploads/red-flower-picture-01.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:11.831Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:11.846Z"
+  },
+  {
+    "_id": "6b2e620fe01c678b457cba11",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/red-flower-picture-02.webp",
+        "name": "/uploads/red-flower-picture-02.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:11.831Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:11.845Z"
+  },
+  {
+    "_id": "6b2e620fe01c678b457cba12",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/red-flower-picture-03.webp",
+        "name": "/uploads/red-flower-picture-03.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:11.832Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:11.842Z"
+  },
+  {
+    "_id": "6b2e620fe01c678b457cba13",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/red-flower-picture-04.webp",
+        "name": "/uploads/red-flower-picture-04.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:11.832Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:11.843Z"
+  },
+  {
+    "_id": "6b2e620fe01c678b457cba14",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/red-flower-picture-05.webp",
+        "name": "/uploads/red-flower-picture-05.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:11.832Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:11.844Z"
+  },
+  {
+    "_id": "6b2e6215e01c678b457cba15",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6a4ffc82f950512905f2314c",
+        "name": "Denim & Lace",
+        "before": {
+          "_id": "6a4ffc82f950512905f2314c",
+          "name": "Denim & Lace",
+          "slug": "denim-and-lace",
+          "sortOrder": 17,
+          "isSystem": false,
+          "description": "Limited-run upcycled pieces crafted to stand out.",
+          "cardImage": "/uploads/denim-lace-collection-cover.webp",
+          "hidden": false,
+          "showWhenEmpty": false
+        }
+      },
+      {
+        "key": "subcollections:6a4ffc82f950512905f2314d",
+        "name": "Vests",
+        "before": {
+          "_id": "6a4ffc82f950512905f2314d",
+          "collectionId": "6a4ffc82f950512905f2314c",
+          "name": "Vests",
+          "slug": "vests",
+          "hidden": false,
+          "sortOrder": 0
+        }
+      },
+      {
+        "key": "subcollections:6a4ffc83f950512905f2314e",
+        "name": "Bracelets",
+        "before": {
+          "_id": "6a4ffc83f950512905f2314e",
+          "collectionId": "6a4ffc82f950512905f2314c",
+          "name": "Bracelets",
+          "slug": "bracelets",
+          "hidden": false,
+          "sortOrder": 1
+        }
+      }
+    ],
+    "reason": "Collection deleted; 0 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:31:17.186Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:17.211Z"
+  },
+  {
+    "_id": "6b2e621ae01c678b457cba16",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6a4ffc74f950512905f2313a",
+        "name": "Jeans",
+        "before": {
+          "_id": "6a4ffc74f950512905f2313a",
+          "name": "Jeans",
+          "slug": "jeans",
+          "sortOrder": 9,
+          "isSystem": false,
+          "description": "Sculpted fit with vintage wash.",
+          "cardImage": "/uploads/jeans-collection-cover.webp",
+          "hidden": false,
+          "showWhenEmpty": false
+        }
+      }
+    ],
+    "reason": "Collection deleted; 0 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:31:22.086Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:22.102Z"
+  },
+  {
+    "_id": "6b2e621de01c678b457cba17",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6a4ffc6ef950512905f23132",
+        "name": "Cuffs",
+        "before": {
+          "_id": "6a4ffc6ef950512905f23132",
+          "name": "Cuffs",
+          "slug": "cuffs",
+          "sortOrder": 5,
+          "isSystem": false,
+          "description": "Bold silhouette with tactile finish.",
+          "cardImage": "/uploads/cuffs-collection-cover.webp",
+          "hidden": false,
+          "showWhenEmpty": false
+        }
+      }
+    ],
+    "reason": "Collection deleted; 0 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:31:25.877Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:25.921Z"
+  },
+  {
+    "_id": "6b2e6222e01c678b457cba18",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6af47d7ff950512905f231c6",
+        "name": "Clearance",
+        "before": {
+          "_id": "6af47d7ff950512905f231c6",
+          "name": "Clearance",
+          "slug": "clearance",
+          "sortOrder": 0,
+          "isSystem": false,
+          "description": "Shop our clearance designs.",
+          "cardImage": "",
+          "hidden": false,
+          "showWhenEmpty": true
+        }
+      }
+    ],
+    "reason": "Collection deleted; 0 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:31:30.984Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:31.009Z"
+  },
+  {
+    "_id": "6b2e6228e01c678b457cba19",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6a4ffc6df950512905f23131",
+        "name": "Chic Jewelry",
+        "before": {
+          "_id": "6a4ffc6df950512905f23131",
+          "name": "Chic Jewelry",
+          "slug": "chic-jewelry",
+          "sortOrder": 4,
+          "isSystem": false,
+          "description": "Mixed metals with delicate stones.",
+          "cardImage": "/uploads/chic-jewelry-collection-cover.webp",
+          "hidden": false,
+          "showWhenEmpty": false
+        }
+      }
+    ],
+    "reason": "Collection deleted; 0 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:31:36.598Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:36.613Z"
+  },
+  {
+    "_id": "6b2e622de01c678b457cba1a",
+    "type": "catalog-removed",
+    "targets": [
+      {
+        "key": "collections:6a4ffc6df950512905f23130",
+        "name": "Bracelets",
+        "before": {
+          "_id": "6a4ffc6df950512905f23130",
+          "name": "Bracelets",
+          "slug": "bracelets",
+          "sortOrder": 3,
+          "isSystem": false,
+          "description": "Handwoven metals for texture.",
+          "cardImage": "/uploads/bracelets-collection-cover.webp",
+          "hidden": false,
+          "showWhenEmpty": false
+        }
+      },
+      {
+        "key": "products:6a4ffc85f950512905f23150",
+        "name": "Brandi Bracelet",
+        "before": {
+          "_id": "6a4ffc85f950512905f23150",
+          "name": "Brandi Bracelet",
+          "collectionId": "6a4ffc6df950512905f23130",
+          "subCollectionId": null,
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "",
+          "size": "",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Brandi is a bracelet with a denim band. She is trimmed in lace flowers and has an ivory floral brooch with 3 large pearls and scattered rhinestones. Attached is bridal leaf lace with a triple circle and tiny rhinestones.",
+          "customProperties": [],
+          "photos": [
+            "/uploads/brandi-bracelet-picture-01.webp",
+            "/uploads/brandi-bracelet-picture-02.webp",
+            "/uploads/brandi-bracelet-picture-03.webp",
+            "/uploads/brandi-bracelet-picture-04.webp",
+            "/uploads/brandi-bracelet-picture-05.webp"
+          ],
+          "price": 29,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 5,
+          "freeShipping": true,
+          "outOfStock": false,
+          "quantity": 1,
+          "sortOrder": 1,
+          "legacyId": 14,
+          "meta": [
+            "Price: $29",
+            "Size: 7 to 7.5\"",
+            "Free shipping"
+          ],
+          "videos": [
+            "/uploads/brandi-bracelet-video-01.webm"
+          ],
+          "videoPosters": [
+            "/uploads/brandi-bracelet-video-poster-01.webp"
+          ],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [
+            "Bracelets"
+          ],
+          "shoeTypes": [],
+          "imageWrapper": "image-frame"
+        }
+      },
+      {
+        "key": "products:6a4ffc86f950512905f23151",
+        "name": "Adeline Bracelet",
+        "before": {
+          "_id": "6a4ffc86f950512905f23151",
+          "name": "Adeline Bracelet",
+          "collectionId": "6a4ffc6df950512905f23130",
+          "subCollectionId": null,
+          "additionalCollections": [],
+          "hidden": false,
+          "color": "",
+          "size": "",
+          "sweatshirtSize": "",
+          "shoeSize": "",
+          "beltSize": "",
+          "comfortColors": [],
+          "description": "Adeline is a country chic bracelet. Denim, lace, pink chiffon, and a matching rose colored cameo. Trimmed in gold boucle ribbon and a string of pearls. Fastens in the back with a pearl flower and centered rhinestone. Closure is a corded elastic. Adeline stretches to 8\".",
+          "customProperties": [],
+          "photos": [
+            "/uploads/adeline-bracelet-picture-01.webp",
+            "/uploads/adeline-bracelet-picture-05.webp",
+            "/uploads/adeline-bracelet-picture-06.webp",
+            "/uploads/adeline-bracelet-picture-07.webp",
+            "/uploads/adeline-bracelet-picture-08.webp",
+            "/uploads/adeline-bracelet-picture-09.webp"
+          ],
+          "price": 32,
+          "hasBlingOptions": false,
+          "blingPrice": null,
+          "shippingCost": 0,
+          "freeShipping": true,
+          "outOfStock": false,
+          "quantity": 1,
+          "sortOrder": 2,
+          "legacyId": 15,
+          "meta": [
+            "Price: $32",
+            "Size: 7-8\"",
+            "Stretches to 8\"",
+            "Free shipping"
+          ],
+          "videos": [
+            "/uploads/adeline-bracelet-video-01.webm",
+            "/uploads/adeline-bracelet-video-02.webm"
+          ],
+          "videoPosters": [
+            "/uploads/adeline-bracelet-video-poster-01.webp",
+            "/uploads/adeline-bracelet-video-poster-02.webp"
+          ],
+          "noBlingPrice": null,
+          "noBlingDescription": "",
+          "generalDescription": "",
+          "maker": "",
+          "bagTypes": [],
+          "filters": [
+            "Bracelets"
+          ],
+          "shoeTypes": [],
+          "imageWrapper": "image-frame"
+        }
+      }
+    ],
+    "reason": "Collection deleted; 2 exclusive products deleted; 0 shared products retained",
+    "startedAt": "2026-12-25T12:31:41.996Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:42.025Z"
+  },
+  {
+    "_id": "6b2e622ee01c678b457cba1b",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/brandi-bracelet-picture-01.webp",
+        "name": "/uploads/brandi-bracelet-picture-01.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:42.033Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:42.116Z"
+  },
+  {
+    "_id": "6b2e622ee01c678b457cba1c",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/brandi-bracelet-picture-02.webp",
+        "name": "/uploads/brandi-bracelet-picture-02.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:42.034Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:42.085Z"
+  },
+  {
+    "_id": "6b2e622ee01c678b457cba1d",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/brandi-bracelet-picture-03.webp",
+        "name": "/uploads/brandi-bracelet-picture-03.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:42.034Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:42.083Z"
+  },
+  {
+    "_id": "6b2e622ee01c678b457cba1e",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/brandi-bracelet-picture-04.webp",
+        "name": "/uploads/brandi-bracelet-picture-04.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:42.034Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:42.084Z"
+  },
+  {
+    "_id": "6b2e622ee01c678b457cba1f",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/brandi-bracelet-picture-05.webp",
+        "name": "/uploads/brandi-bracelet-picture-05.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:42.034Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:42.117Z"
+  },
+  {
+    "_id": "6b2e622ee01c678b457cba20",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/adeline-bracelet-picture-01.webp",
+        "name": "/uploads/adeline-bracelet-picture-01.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:42.035Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:42.117Z"
+  },
+  {
+    "_id": "6b2e622ee01c678b457cba21",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/adeline-bracelet-picture-05.webp",
+        "name": "/uploads/adeline-bracelet-picture-05.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:42.035Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:42.119Z"
+  },
+  {
+    "_id": "6b2e622ee01c678b457cba22",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/adeline-bracelet-picture-06.webp",
+        "name": "/uploads/adeline-bracelet-picture-06.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:42.035Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:42.119Z"
+  },
+  {
+    "_id": "6b2e622ee01c678b457cba23",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/adeline-bracelet-picture-07.webp",
+        "name": "/uploads/adeline-bracelet-picture-07.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:42.035Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:42.132Z"
+  },
+  {
+    "_id": "6b2e622ee01c678b457cba24",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/adeline-bracelet-picture-08.webp",
+        "name": "/uploads/adeline-bracelet-picture-08.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:42.036Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:42.139Z"
+  },
+  {
+    "_id": "6b2e622ee01c678b457cba25",
+    "type": "media-removed",
+    "targets": [
+      {
+        "key": "media:/uploads/adeline-bracelet-picture-09.webp",
+        "name": "/uploads/adeline-bracelet-picture-09.webp"
+      }
+    ],
+    "reason": "Collection deleted",
+    "startedAt": "2026-12-25T12:31:42.036Z",
+    "status": "completed",
+    "completedAt": "2026-12-25T12:31:42.120Z"
   }
 ]

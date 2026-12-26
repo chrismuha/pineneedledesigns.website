@@ -1,14 +1,14 @@
 {
   "_id": "6af47d7ff950512905f231c7",
-  "name": "Holiday",
   "slug": "holiday",
-  "sortOrder": 0,
-  "isSystem": false,
-  "description": "Find designs for your favorite holidays.",
+  "__v": 0,
   "cardImage": "",
-  "hidden": false,
-  "showWhenEmpty": true,
   "createdAt": "2026-11-11T14:36:47.120Z",
-  "updatedAt": "2026-12-13T00:06:01.817Z",
-  "__v": 0
+  "description": "Find designs for your favorite holidays.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Holiday",
+  "showWhenEmpty": true,
+  "sortOrder": 0,
+  "updatedAt": "2026-12-13T00:06:01.817Z"
 }

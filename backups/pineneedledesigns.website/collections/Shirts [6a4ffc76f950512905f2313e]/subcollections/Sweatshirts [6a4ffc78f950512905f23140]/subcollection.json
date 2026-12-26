@@ -2,10 +2,10 @@
   "_id": "6a4ffc78f950512905f23140",
   "collectionId": "6a4ffc76f950512905f2313e",
   "name": "Sweatshirts",
-  "slug": "sweatshirts",
-  "hidden": false,
-  "sortOrder": 1,
+  "__v": 0,
   "createdAt": "2026-07-09T19:54:32.025Z",
+  "slug": "sweatshirts",
+  "sortOrder": 1,
   "updatedAt": "2026-11-11T14:47:44.645Z",
-  "__v": 0
+  "hidden": false
 }

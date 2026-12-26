@@ -3,11 +3,8 @@
   "name": "In a While Crocodile",
   "collectionId": "6a4ffc76f950512905f2313e",
   "subCollectionId": "6a4ffc77f950512905f2313f",
-  "additionalCollections": [],
-  "hidden": false,
   "color": "",
   "size": "Small, Medium, Large, XL, 2X, 3X",
-  "sweatshirtSize": "",
   "shoeSize": "",
   "beltSize": "",
   "sizePrices": {},
@@ -40,5 +37,8 @@
   "imageWrapper": "",
   "createdAt": "2026-07-19T15:13:19.380Z",
   "updatedAt": "2026-11-11T14:47:44.603Z",
-  "__v": 1
+  "__v": 1,
+  "sweatshirtSize": "",
+  "hidden": false,
+  "additionalCollections": []
 }

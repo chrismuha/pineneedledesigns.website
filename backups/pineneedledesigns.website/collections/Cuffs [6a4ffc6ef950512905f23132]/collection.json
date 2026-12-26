@@ -1,14 +1,14 @@
 {
   "_id": "6a4ffc6ef950512905f23132",
-  "name": "Cuffs",
   "slug": "cuffs",
-  "sortOrder": 5,
-  "isSystem": false,
-  "description": "Bold silhouette with tactile finish.",
+  "__v": 0,
   "cardImage": "/uploads/cuffs-collection-cover.webp",
-  "hidden": false,
-  "showWhenEmpty": false,
   "createdAt": "2026-07-09T19:54:22.414Z",
-  "updatedAt": "2026-11-11T14:47:44.631Z",
-  "__v": 0
+  "description": "Bold silhouette with tactile finish.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Cuffs",
+  "showWhenEmpty": false,
+  "sortOrder": 5,
+  "updatedAt": "2026-11-11T14:47:44.631Z"
 }

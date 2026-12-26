@@ -1,57 +1,56 @@
 {
   "_id": "6a4ffc72f950512905f23137",
-  "name": "America She's Beautiful",
+  "legacyId": 3,
+  "__v": 0,
+  "bagTypes": [],
   "collectionId": "6a4ffc71f950512905f23136",
+  "color": "",
+  "createdAt": "2026-07-09T19:54:25.674Z",
+  "customProperties": [],
+  "description": "This patriotic jean jacket is the ultimate tribute to classic Americana. Re-designed with satin, lace, fringe, and star studs and amber stones. Designed for the salute to America.",
+  "filters": [],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $214.00 plus sales tax with free shipping",
+    "Size: M/L",
+    "Free shipping"
+  ],
+  "name": "America She's Beautiful",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
+  "photos": [
+    "/uploads/america-she-s-beautiful-picture-01.webp",
+    "/uploads/america-she-s-beautiful-picture-02.webp"
+  ],
+  "price": 214,
+  "shippingCost": 0,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 0,
   "subCollectionId": null,
+  "updatedAt": "2026-11-11T14:47:44.603Z",
+  "videoPosters": [
+    "/uploads/america-she-s-beautiful-video-poster-01.webp"
+  ],
+  "videos": [
+    "/uploads/america-she-s-beautiful-video-01.webm"
+  ],
+  "quantity": 90,
+  "beltSize": "",
+  "blingPrice": null,
+  "hasBlingOptions": false,
+  "sizePrices": {},
+  "sweatshirtSize": "",
+  "shoeSize": "",
   "additionalCollections": [
     {
       "collectionId": "6af47d7ef950512905f231c1",
       "subCollectionId": "6af47d7ef950512905f231c3"
     }
   ],
-  "hidden": false,
-  "color": "",
-  "size": "",
-  "sweatshirtSize": "",
-  "shoeSize": "",
-  "beltSize": "",
-  "sizePrices": {},
-  "comfortColors": [],
-  "description": "This patriotic jean jacket is the ultimate tribute to classic Americana. Re-designed with satin, lace, fringe, and star studs and amber stones. Designed for the salute to America.",
-  "customProperties": [],
-  "photos": [
-    "/uploads/america-she-s-beautiful-picture-01.webp",
-    "/uploads/america-she-s-beautiful-picture-02.webp"
-  ],
-  "price": 214,
-  "hasBlingOptions": false,
-  "blingPrice": null,
-  "shippingCost": 0,
-  "freeShipping": true,
-  "outOfStock": false,
-  "quantity": 90,
-  "sortOrder": 0,
-  "legacyId": 3,
-  "meta": [
-    "Price: $214.00 plus sales tax with free shipping",
-    "Size: M/L",
-    "Free shipping"
-  ],
-  "videos": [
-    "/uploads/america-she-s-beautiful-video-01.webm"
-  ],
-  "videoPosters": [
-    "/uploads/america-she-s-beautiful-video-poster-01.webp"
-  ],
-  "noBlingPrice": null,
-  "noBlingDescription": "",
-  "generalDescription": "",
-  "maker": "",
-  "bagTypes": [],
-  "filters": [],
-  "shoeTypes": [],
-  "imageWrapper": "image-frame",
-  "createdAt": "2026-07-09T19:54:25.674Z",
-  "updatedAt": "2026-11-11T14:47:44.603Z",
-  "__v": 0
+  "hidden": false
 }

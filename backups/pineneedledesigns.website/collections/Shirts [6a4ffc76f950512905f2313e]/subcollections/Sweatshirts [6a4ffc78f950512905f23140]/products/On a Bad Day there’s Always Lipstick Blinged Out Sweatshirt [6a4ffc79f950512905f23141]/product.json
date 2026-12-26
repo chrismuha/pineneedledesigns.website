@@ -1,58 +1,59 @@
 {
   "_id": "6a4ffc79f950512905f23141",
-  "name": "On a Bad Day there\u2019s Always Lipstick Blinged Out Sweatshirt",
-  "collectionId": "6a4ffc76f950512905f2313e",
-  "subCollectionId": "6a4ffc78f950512905f23140",
-  "additionalCollections": [],
-  "hidden": false,
-  "color": "Peach, Natural, Grey, Sand, White",
-  "size": "",
-  "sweatshirtSize": "Small, Medium, Large, XL, 2X, 3X",
-  "shoeSize": "",
-  "beltSize": "",
-  "sizePrices": {},
-  "comfortColors": [],
-  "description": "WENDE's CHOICE! On a Bad Day There's ALWAYS Lipstick! Blinged Out sweatshirt. Comes in Peach, Natural, Grey, Sand, and White.",
-  "customProperties": [],
-  "photos": [
-    "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sweatshirt-picture-01.webp"
-  ],
-  "price": 58,
-  "hasBlingOptions": false,
-  "blingPrice": null,
-  "shippingCost": 5,
-  "freeShipping": true,
-  "outOfStock": false,
-  "quantity": 44,
-  "sortOrder": 0,
   "legacyId": 6,
+  "__v": 2,
+  "bagTypes": [],
+  "collectionId": "6a4ffc76f950512905f2313e",
+  "color": "Peach, Natural, Grey, Sand, White",
+  "createdAt": "2026-07-09T19:54:32.695Z",
+  "customProperties": [],
+  "description": "WENDE's CHOICE! On a Bad Day There's ALWAYS Lipstick! Blinged Out sweatshirt. Comes in Peach, Natural, Grey, Sand, and White.",
+  "filters": [
+    "Sweatshirts"
+  ],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
   "meta": [
     "Price: $58",
     "Available in Peach, Natural, Grey, Sand, and White.",
     "Free shipping"
   ],
-  "videos": [
-    "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sweatshirt-video-01.webm"
-  ],
-  "videoPosters": [
-    "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sweatshirt-video-poster-02.webp"
-  ],
-  "noBlingPrice": null,
+  "name": "On a Bad Day there\u2019s Always Lipstick Blinged Out Sweatshirt",
   "noBlingDescription": "",
-  "generalDescription": "",
-  "maker": "",
-  "bagTypes": [],
-  "filters": [
-    "Sweatshirts"
-  ],
-  "shoeTypes": [],
-  "imageWrapper": "image-frame",
+  "noBlingPrice": null,
   "optionPlaceholders": {
     "Style": "Select style",
     "Size": "Select size",
     "Color": "Select color"
   },
-  "createdAt": "2026-07-09T19:54:32.695Z",
+  "outOfStock": false,
+  "photos": [
+    "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sweatshirt-picture-01.webp"
+  ],
+  "price": 58,
+  "shippingCost": 5,
+  "shoeTypes": [],
+  "size": "",
+  "sortOrder": 0,
+  "subCollectionId": "6a4ffc78f950512905f23140",
   "updatedAt": "2026-11-11T14:47:44.603Z",
-  "__v": 2
+  "videoPosters": [
+    "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sweatshirt-video-poster-02.webp"
+  ],
+  "videos": [
+    "/uploads/on-a-bad-day-theres-always-lipstick-blinged-out-sweatshirt-video-01.webm"
+  ],
+  "quantity": 44,
+  "beltSize": "",
+  "blingPrice": null,
+  "hasBlingOptions": false,
+  "sizePrices": {},
+  "comfortColors": [],
+  "generalDescription": "",
+  "shoeSize": "",
+  "sweatshirtSize": "Small, Medium, Large, XL, 2X, 3X",
+  "hidden": false,
+  "additionalCollections": []
 }

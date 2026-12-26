@@ -1,53 +1,52 @@
 {
   "_id": "6a4ffc72f950512905f23138",
-  "name": "Ruby Lee",
+  "legacyId": 4,
+  "__v": 0,
+  "bagTypes": [],
   "collectionId": "6a4ffc71f950512905f23136",
-  "subCollectionId": null,
-  "additionalCollections": [],
-  "hidden": false,
   "color": "",
-  "size": "",
-  "sweatshirtSize": "",
-  "shoeSize": "",
-  "beltSize": "",
-  "sizePrices": {},
-  "comfortColors": [],
-  "description": "She is an upcycled Jean jacket. Ruby Lee loves her gold brooches and bright ribbon trims mixed with red and clear beaded dangles of crystals. She has flowers of red burgundy and cream roses all appliqu\u00e9d on her back. And a matching burgundy mesh peplum of mermaid sequins at the waist. Cuffs are turned up and pockets are removed for more embellishments. A lower long narrow pocket was added with a butterfly brooch. Keeping with her rustic nature, the denim is very soft but her bougie attitude shows off ivory fringe and multiple laces. A red plaid buck brings it all together. Definitely Adirondack Chic! Where she lives.",
+  "createdAt": "2026-07-09T19:54:26.604Z",
   "customProperties": [],
+  "description": "She is an upcycled Jean jacket. Ruby Lee loves her gold brooches and bright ribbon trims mixed with red and clear beaded dangles of crystals. She has flowers of red burgundy and cream roses all appliqu\u00e9d on her back. And a matching burgundy mesh peplum of mermaid sequins at the waist. Cuffs are turned up and pockets are removed for more embellishments. A lower long narrow pocket was added with a butterfly brooch. Keeping with her rustic nature, the denim is very soft but her bougie attitude shows off ivory fringe and multiple laces. A red plaid buck brings it all together. Definitely Adirondack Chic! Where she lives.",
+  "filters": [],
+  "freeShipping": true,
+  "imageWrapper": "image-frame",
+  "importantNotes": "",
+  "maker": "",
+  "meta": [
+    "Price: $264",
+    "Size: M/L",
+    "Free shipping"
+  ],
+  "name": "Ruby Lee",
+  "noBlingDescription": "",
+  "noBlingPrice": null,
+  "outOfStock": false,
   "photos": [
     "/uploads/ruby-lee-picture-01.webp",
     "/uploads/ruby-lee-picture-02.webp",
     "/uploads/ruby-lee-picture-03.webp"
   ],
   "price": 264,
-  "hasBlingOptions": false,
-  "blingPrice": null,
   "shippingCost": 0,
-  "freeShipping": true,
-  "outOfStock": false,
-  "quantity": 88,
+  "shoeTypes": [],
+  "size": "",
   "sortOrder": 1,
-  "legacyId": 4,
-  "meta": [
-    "Price: $264",
-    "Size: M/L",
-    "Free shipping"
+  "subCollectionId": null,
+  "updatedAt": "2026-11-11T14:47:44.603Z",
+  "videoPosters": [
+    "/uploads/ruby-lee-video-poster-01.webp"
   ],
   "videos": [
     "/uploads/ruby-lee-video-01.webm"
   ],
-  "videoPosters": [
-    "/uploads/ruby-lee-video-poster-01.webp"
-  ],
-  "noBlingPrice": null,
-  "noBlingDescription": "",
-  "generalDescription": "",
-  "maker": "",
-  "bagTypes": [],
-  "filters": [],
-  "shoeTypes": [],
-  "imageWrapper": "image-frame",
-  "createdAt": "2026-07-09T19:54:26.604Z",
-  "updatedAt": "2026-11-11T14:47:44.603Z",
-  "__v": 0
+  "quantity": 88,
+  "beltSize": "",
+  "blingPrice": null,
+  "hasBlingOptions": false,
+  "sizePrices": {},
+  "sweatshirtSize": "",
+  "shoeSize": "",
+  "hidden": false,
+  "additionalCollections": []
 }

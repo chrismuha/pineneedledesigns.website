@@ -1,14 +1,14 @@
 {
   "_id": "6a4ffc74f950512905f2313b",
-  "name": "Limited-Time Collection",
   "slug": "limited-time",
-  "sortOrder": 10,
-  "isSystem": false,
-  "description": "A small-batch limited-time collection coming soon.",
+  "__v": 0,
   "cardImage": "",
-  "hidden": false,
-  "showWhenEmpty": false,
   "createdAt": "2026-07-09T19:54:28.805Z",
-  "updatedAt": "2026-11-11T14:47:44.631Z",
-  "__v": 0
+  "description": "A small-batch limited-time collection coming soon.",
+  "hidden": false,
+  "isSystem": false,
+  "name": "Limited-Time Collection",
+  "showWhenEmpty": false,
+  "sortOrder": 10,
+  "updatedAt": "2026-11-11T14:47:44.631Z"
 }

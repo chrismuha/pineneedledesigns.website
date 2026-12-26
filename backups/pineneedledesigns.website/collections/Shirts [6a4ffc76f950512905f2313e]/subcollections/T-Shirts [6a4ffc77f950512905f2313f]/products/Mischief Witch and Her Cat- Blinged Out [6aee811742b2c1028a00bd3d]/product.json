@@ -3,17 +3,6 @@
   "name": "Mischief Witch and Her Cat- Blinged Out",
   "collectionId": "6a4ffc76f950512905f2313e",
   "subCollectionId": "6a4ffc77f950512905f2313f",
-  "additionalCollections": [
-    {
-      "collectionId": "6af47d7ef950512905f231c1",
-      "subCollectionId": "6af47d7ef950512905f231c4"
-    },
-    {
-      "collectionId": "6af47d7ff950512905f231c7",
-      "subCollectionId": "6af47d7ff950512905f231ca"
-    }
-  ],
-  "hidden": false,
   "color": "Pink, Prism peach, Natural, White, Gray, Sand",
   "size": "Small, Medium, Large, XL, 2X, 3X",
   "sweatshirtSize": "",
@@ -46,5 +35,16 @@
   "imageWrapper": "",
   "createdAt": "2026-11-07T01:38:32.313Z",
   "updatedAt": "2026-11-11T14:47:44.603Z",
-  "__v": 0
+  "__v": 0,
+  "additionalCollections": [
+    {
+      "collectionId": "6af47d7ef950512905f231c1",
+      "subCollectionId": "6af47d7ef950512905f231c4"
+    },
+    {
+      "collectionId": "6af47d7ff950512905f231c7",
+      "subCollectionId": "6af47d7ff950512905f231ca"
+    }
+  ],
+  "hidden": false
 }
