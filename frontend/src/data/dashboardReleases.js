@@ -7,6 +7,7 @@ export const dashboardReleases = [
     summary: 'Dashboard updates and a clear history of what changed.',
     sources: ['7e0f926', 'e8aa219', '24fb444', 'c6da375', '47e8448'],
     categories: [
+      {"title": "Accessibility", "icon": "bi-keyboard", "bullets": ["Standardized keyboard focus with a white inset indicator, dark contrast backing, visible custom-control frames, and operating-system high-contrast colors."]},
       { title: 'App updates', icon: 'bi-arrow-repeat', bullets: [
         'App update prompts now follow changes to the dashboard and its shared app code, instead of appearing after every website deployment.',
         'Storefront changes, catalog content, backups, and deployment timestamps no longer create dashboard app updates.',

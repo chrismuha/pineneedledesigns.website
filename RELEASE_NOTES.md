@@ -2,6 +2,11 @@
 
 ## TBD
 
+### Accessibility
+
+- Standardized keyboard focus with a white inset indicator, dark contrast backing, visible custom-control frames, and operating-system high-contrast colors.
+
+
 ### App updates
 
 - App update prompts now follow changes to the dashboard and its shared app code, instead of appearing after every website deployment.

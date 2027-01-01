@@ -1,3 +1,4 @@
+import './suite-keyboard-focus.css';
 import { createApp } from 'vue'
 import { installCsrfFetch } from './api/csrf.js'
 import { isDashboardBusy } from './utils/dashboardActivity.js'
